@@ -12,3 +12,7 @@ A Borehole is the generalized term for any narrow shaft drilled in the ground, e
 |DIGGS|Borehole| |
 
 # Properties
+
+# Discussion related issue
+https://github.com/opengeospatial/Geotech/issues/10
+
