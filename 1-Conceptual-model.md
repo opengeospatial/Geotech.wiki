@@ -1,5 +1,7 @@
 # What is the conceptual model about?
 
+A conceptual schema or conceptual data model is a map of concepts and their relationships. This describes the semantics of a domain and represents a series of assertions about its nature. Specifically, it describes the things of significance to a domain (entity classes), about which it is inclined to collect information, and its characteristics (attributes) and the associations between pairs of those things of significance (relationships). This model’s perspective is independent of any underlying data format or application.
+
 The Conceptual Model propose:
 - Definition and properties for relevant concepts identified by the geotechnical community,
 - Mapping with existing standards
