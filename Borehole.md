@@ -13,7 +13,7 @@ A Borehole is the generalized term for any narrow shaft drilled in the ground, e
 
 # Properties
 
-# FAQ and Github issue
+# FAQ
 
 ## What about Borehole core?
 A borehole core is considered as a MaterialSample.
