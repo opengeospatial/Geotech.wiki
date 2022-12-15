@@ -54,10 +54,19 @@ Contributors from DIGGS includes:
 
 ### ISSMGE TC222
 
- The International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) is the pre-eminent professional body representing the interests and activities of Engineers, Academics and Contractors all over the world that actively participate in geotechnical engineering. The aim of the International Society is the promotion of international co-operation amongst engineers and scientists for the advancement and dissemination of knowledge in the field of Geotechnics, and its engineering and environmental applications. 
+The International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) is the pre-eminent professional body representing the interests and activities of Engineers, Academics and Contractors all over the world that actively participate in geotechnical engineering. The aim of the International Society is the promotion of international co-operation amongst engineers and scientists for the advancement and dissemination of knowledge in the field of Geotechnics, and its engineering and environmental applications. 
 
 Contributors from ISSMGE TC222 includes:
 - Mats Kalstrom
+
+### ITA WG22
+
+The International Tunnelling and Underground Space Association (ITA) aims are to encourage the use of the subsurface for the benefit of public, environment and sustainable development and to promote advances in planning, design, construction, maintenance and safety of tunnels and underground space, by bringing together information thereon and by studying questions related thereto.
+
+WG22 is the Working Group dedicated to information modeling in tunelling.
+
+Contributors from ITA WG22 includes:
+- Florent Robert
 
 ### MINnD
 
