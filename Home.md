@@ -63,6 +63,7 @@ Contributors from DIGGS includes:
 The International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) is the pre-eminent professional body representing the interests and activities of Engineers, Academics and Contractors all over the world that actively participate in geotechnical engineering. The aim of the International Society is the promotion of international co-operation amongst engineers and scientists for the advancement and dissemination of knowledge in the field of Geotechnics, and its engineering and environmental applications. 
 
 Contributors from ISSMGE TC222 includes:
+- Magnus Romoen, ISSMGE TC222 Chairman
 - Mats Kalstrom
 
 ## ITA WG22
