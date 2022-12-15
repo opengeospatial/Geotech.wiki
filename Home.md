@@ -29,22 +29,22 @@ OGC is an international industry consortium participating in a consensus process
 GeoSciML. The geoscience standards also rely on the ISO19156 standard that is a cross domain model for Observations, Measurements and Sampling.
 
 Contributors from OGC includes:
-- Scott Simmons
-- Mickael Beaufils
+- Scott Simmons, OGC Chief Standards Officer
+- Mickael Beaufils, GeoScienceDWG Chairman, GeotechIE Leader
 
 ## buildingSmart International
 
 bSI is an international organization committed to creating and developing open digital ways of working for the built asset industry. buildingSMART standards help asset owners and the entire supply chain work more efficiently and collaboratively through the entire project and asset lifecycle.The Industry Foundation Classes (IFC), ISO 16739, are the official standards for OpenBIM. Major evolutions have been made on them, especially with IFC v4.x, to extend their capacities: IFC 4.0 introduces the extension of IFC from building to infrastructure. IFC 4.3 is having another step forward in the direction of environmental modeling. It introduces the capacity of describing non-man-made objects and also georeferencing. Two major and necessary improvements to envisage the description of geotechnical objects or even earthworks. The IFC Common Schema is identified to offer a cross-infrastructure support to address those domains. Major evolutions in that direction are made through the IFC Tunnel project.
 
 Contributors from bSI includes:
-- Jonas Weil
+- Jonas Weil, IFC Tunnel Geo-Subgroup Leader
 - Rie Wada
 
 ## AGS
 AGS is the association of geotechnical and geoenvironmental Specialists based in UK. In 1991, the AGS set up a method for transferring data between industry organizations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements. AGSi is an extension of AGS for the exchange of ground model and interpreted data in the ground domain.
 
 Contributors from AGS includes:
-- Neil Chadwick
+- Neil Chadwick, AGS Data Management Working group
 - Tony Daly
 
 ## DIGGS
@@ -53,7 +53,7 @@ Data Interchange for Geotechnical and Geoenvironmental Specialists. DIGGS is use
 conventions. It is currently being expanded to handle other types of geotechnical data from sources such as pile load testing, performance monitoring instrumentation, and geo-environmental site monitoring.
 
 Contributors from DIGGS includes:
-- Dan Ponti
+- Dan Ponti, DIGGS Steering Comitee
 - Derrick Dasenbrock
 
 # Supporting community
@@ -72,7 +72,7 @@ The International Tunnelling and Underground Space Association (ITA) aims are to
 WG22 is the Working Group dedicated to information modeling in tunelling.
 
 Contributors from ITA WG22 includes:
-- Florent Robert
+- Florent Robert, ITA WG22 Animator
 
 ## MINnD
 
@@ -81,3 +81,7 @@ The MINnD National Project in France is since its creation in 2014 is the French
 Contributors from MINnD includes:
 - Isabelle Halfon
 - Sylvie Bretelle
+- Elodie Vautherin
+- Pierre Garnier
+- Alexis Serieys
+
