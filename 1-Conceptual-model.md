@@ -31,7 +31,7 @@ More details here: https://www.ogc.org/standards/gwml2
 
 IFC is a standardized, digital description of the built asset industry. It is an open, international standard ([ISO 16739-1:2018](https://www.iso.org/standard/70303.html)) and promotes vendor-neutral, or agnostic, and usable capabilities across a wide range of hardware devices, software platforms, and interfaces for many different use cases. More about IFC, its uses and adoption may be found [here](https://technical.buildingsmart.org/standards/ifc).
 
-While Geotechnics was firstly addressed in IFC4.3, major changes happened in IFC4.4 in the context of the IFC Tunnel project.
+While Geotechnics was first addressed in IFC4.3, major changes happened in IFC4.4 in the context of the IFC Tunnel project.
 The mapping that are described in those pages in only valid with the IFC4.4 + version and do not apply to IFC4.3.
 
 ## AGS 4
