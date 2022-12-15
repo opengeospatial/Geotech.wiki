@@ -75,6 +75,14 @@ WG22 is the Working Group dedicated to information modeling in tunelling.
 Contributors from ITA WG22 includes:
 - Florent Robert, ITA WG22 Animator
 
+## CGI-IUGS
+
+The Commission for the Management and Application of Geoscience Information (CGI) is a working subcommittee of the International Union of Geological Sciences. Its mission is to enable the global exchange of knowledge about geoscience information and systems. CGI is the governing body responsible for the XML-based exchange languages Geoscience Markup Language (GeoSciML - in collaboration with the Open Geospatial Consortium) and EarthResource Markup Language (EarthResourceML). The CGI and its members also play a significant role in the OneGeology initiative.
+
+Contributors from ITA WG22 includes:
+- Harvey Thorleifson, CGI-IUGS Chairman
+- Edd Lewis
+
 ## MINnD
 
 The MINnD National Project in France is since its creation in 2014 is the French initiative to push openBIM extensions for infrastructure description. Majors contributions from MINnD have been brought to the development of IFC Bridge, IFC Road, IFC Rail. IFC Tunnel is largely influenced by the work made by the MINnD Tunnel (WG1-4) and MINnD Geotechnics (WG1-5) projects, that are themselves part of the wider MINnD Underground Infrastructure. MINnD Geotechnics emphasized the importance of building on and connecting existing standards.
