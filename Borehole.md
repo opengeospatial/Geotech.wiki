@@ -9,8 +9,8 @@ A Borehole is the generalized term for any narrow shaft drilled in the ground, e
 |OGC GeoSciML|Borehole|A Borehole is the generalized term for any narrow shaft drilled in the ground, either vertically, horizontally, or inclined.|
 |IFC|Borehole|Same as OGC GeoSciML|
 |AGS|HOLE| |
-|DIGGS|Borehole| |
-|DIGGS|Sounding| |
+|DIGGS|Borehole|A sampling feature feature that is a deep, narrow excavation made by drilling and/or extraction of earth material. Boreholes are constructed typically for the purpose of investigating subsurface geologic or geotechnical conditions, exploring for water or oil, for installation of wells or other downhole monitoring installations.|
+|DIGGS|Sounding|A sampling feature that is created by a measurement or construction activity through insertion of a probe or tool into the ground.|
 
 # Properties
 
