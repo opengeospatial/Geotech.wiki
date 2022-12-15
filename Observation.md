@@ -12,7 +12,7 @@ The observation could be considered to carry “property-level” instance metad
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|OGC OMS|Borehole|An observation is an act associated with a discrete time instant or period through which a number, term or other symbol is assigned to a characteristic. This act involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. The result of an observation is an estimate of the value of a property of some feature; an observation is a property-value-provider for a feature-of-interest. Use of a common model allows observation data using different procedures to be combined unambiguously.|
+|OGC OMS|Observation|An observation is an act associated with a discrete time instant or period through which a number, term or other symbol is assigned to a characteristic. This act involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. The result of an observation is an estimate of the value of a property of some feature; an observation is a property-value-provider for a feature-of-interest. Use of a common model allows observation data using different procedures to be combined unambiguously.|
 |IFC|||
 |AGS|| |
 |DIGGS|Observation|An interval or region defined at a sampling feature that contains qualitative observations or interpretations.|
