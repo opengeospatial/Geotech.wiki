@@ -15,6 +15,11 @@ A Borehole is the generalized term for any narrow shaft drilled in the ground, e
 
 # FAQ
 
+## What about Trial Pit?
+Despite a lot of similarities with borehole, the Trial Pit is proposed as a different concept.
+
+See https://github.com/opengeospatial/Geotech/wiki/TrialPit for its description.
+
 ## What about Borehole core?
 A borehole core is considered as a MaterialSample.
 
