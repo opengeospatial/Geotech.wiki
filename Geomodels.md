@@ -7,6 +7,11 @@ A simplified view of a Model. A model is defined as the result of geoscience dat
 - Hydrogeological model
 - Geotechnical model
 
+# Realization
+
+
+# Properties
+
 # FAQ
 
 ## Github issue
