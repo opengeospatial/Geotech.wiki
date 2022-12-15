@@ -6,7 +6,7 @@ The Conceptual Model propose:
 
 # Which standards and versions were considered in this conceptual model?
 
-## ISO 19156: Observations, Measurements and Samples
+## OGC / ISO 19156: Observations, Measurements and Samples
 
 This standard specifies an XML implementation for the OGC and ISO Observations and Measurements (O&M) conceptual model (OGC Observations and Measurements v2.0 also published as ISO/DIS 19156), including a schema for Sampling Features. This encoding is an essential dependency for the OGC Sensor Observation Service (SOS) Interface Standard. More specifically, this standard defines XML schemas for observations, and for features involved in sampling when making observations. These provide document models for the exchange of information describing observation acts and their results, both within and between different scientific and technical communities.
 
@@ -27,7 +27,7 @@ This standard describes a conceptual and logical model for the exchange of groun
 More details here: https://www.ogc.org/standards/gwml2
 
 
-## IFC 4.4
+## bSI IFC 4.4
 
 IFC is a standardized, digital description of the built asset industry. It is an open, international standard ([ISO 16739-1:2018](https://www.iso.org/standard/70303.html)) and promotes vendor-neutral, or agnostic, and usable capabilities across a wide range of hardware devices, software platforms, and interfaces for many different use cases. More about IFC, its uses and adoption may be found [here](https://technical.buildingsmart.org/standards/ifc).
 
