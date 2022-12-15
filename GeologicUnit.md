@@ -11,6 +11,8 @@ Conceptually, a GeologicUnit may represent a body of material in the Earth whose
 
 # Properties
 
-# Discussion related issue
+# FAQ and Github issue
+
+## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/7
 
