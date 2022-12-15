@@ -20,6 +20,6 @@ https://github.com/opengeospatial/Geotech/issues/10
 A borehole core is considered as a MaterialSample.
 See https://github.com/opengeospatial/Geotech/wiki/MaterialSample for its description.
 
-# What about Borehole Logs and Observations
+# What about Borehole Logs and Observations?
 All observations, measurements and test description from a Borehole are considered as Observations.
 See https://github.com/opengeospatial/Geotech/wiki/Observations for their description.
