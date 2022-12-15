@@ -5,23 +5,32 @@
 
 ### Open Geospatial Consortium
 
+OGC is an international industry consortium participating in a consensus process to develop publicly available interface standards. The geoscience standards, especially GeoSciML have been designed jointly with CGI-IUGS, giving them the status of reference standards for geology. Efforts from OGC have also been made to extend those standards to address the topic of hydrogeology. The result was the standard GroundwaterML2 that is an extension of 
+GeoSciML. The geoscience standards also rely on the ISO19156 standard that is a cross domain model for Observations, Measurements and Sampling.
+
 Contributors from OGC includes:
 - Scott Simmons
 - Mickael Beaufils
 
 ### buildingSmart International
 
+bSI is an international organization committed to creating and developing open digital ways of working for the built asset industry. buildingSMART standards help asset owners and the entire supply chain work more efficiently and collaboratively through the entire project and asset lifecycle.The Industry Foundation Classes (IFC), ISO 16739, are the official standards for OpenBIM. Major evolutions have been made on them, especially with IFC v4.x, to extend their capacities: IFC 4.0 introduces the extension of IFC from building to infrastructure. IFC 4.3 is having another step forward in the direction of environmental modeling. It introduces the capacity of describing non-man-made objects and also georeferencing. Two major and necessary improvements to envisage the description of geotechnical objects or even earthworks. The IFC Common Schema is identified to offer a cross-infrastructure support to address those domains. Major evolutions in that direction are made through the IFC Tunnel project.
+
 Contributors from bSI includes:
 - Jonas Weil
 - Rie Wada
 
 ### AGS
+AGS is the association of geotechnical and geoenvironmental Specialists based in UK. In 1991, the AGS set up a method for transferring data between industry organizations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements. AGSi is an extension of AGS for the exchange of ground model and interpreted data in the ground domain.
 
 Contributors from AGS includes:
 - Neil Chadwick
 - Tony Daly
 
 ### DIGGS
+
+Data Interchange for Geotechnical and Geoenvironmental Specialists. DIGGS is used in the United States. It has been based on the AGS data format, yet using IT technologies like XML and GML. DIGGS supports any language, and any unit system and it can reference any codes, units, or language 
+conventions. It is currently being expanded to handle other types of geotechnical data from sources such as pile load testing, performance monitoring instrumentation, and geo-environmental site monitoring.
 
 Contributors from DIGGS includes:
 - Dan Ponti
@@ -31,10 +40,14 @@ Contributors from DIGGS includes:
 
 ### ISSMGE TC222
 
+ The International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) is the pre-eminent professional body representing the interests and activities of Engineers, Academics and Contractors all over the world that actively participate in geotechnical engineering. The aim of the International Society is the promotion of international co-operation amongst engineers and scientists for the advancement and dissemination of knowledge in the field of Geotechnics, and its engineering and environmental applications. 
+
 Contributors from ISSMGE TC222 includes:
 - Mats Kalstrom
 
 ### MINnD
+
+The MINnD National Project in France is since its creation in 2014 is the French initiative to push openBIM extensions for infrastructure description. Majors contributions from MINnD have been brought to the development of IFC Bridge, IFC Road, IFC Rail. IFC Tunnel is largely influenced by the work made by the MINnD Tunnel (WG1-4) and MINnD Geotechnics (WG1-5) projects, that are themselves part of the wider MINnD Underground Infrastructure. MINnD Geotechnics emphasized the importance of building on and connecting existing standards.
 
 Contributors from MINnD includes:
 - Isabelle Halfon
