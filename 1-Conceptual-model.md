@@ -36,10 +36,10 @@ IFC is a standardized, digital description of the built asset industry. IFC4.3 i
 While Geotechnics was first addressed in IFC4.3, major changes happened in IFC4.4 in the context of the IFC Tunnel project.
 The mapping that are described in those pages in only valid with the IFC4.4 + version and do not apply to IFC4.3.
 
-## AGS 4
+## AGS 4.1
 
 
-## DIGGS
+## DIGGS 2.5.a
 
 
 # How 
