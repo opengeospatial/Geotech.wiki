@@ -23,7 +23,7 @@ See https://github.com/opengeospatial/Geotech/wiki/MaterialSample for its descri
 ## What about Borehole Logs and Observations?
 All observations, measurements and test description from a Borehole are considered as Observations.
 
-See https://github.com/opengeospatial/Geotech/wiki/Observations for their description.
+See https://github.com/opengeospatial/Geotech/wiki/Observation for their description.
 
 ## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/10
