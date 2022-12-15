@@ -1,0 +1,36 @@
+# What is an Observation?
+
+An observation is an act associated with a discrete time instant or period through which a number, term or other symbol is assigned to a characteristic. This act involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. The result of an observation is an estimate of the value of a property of some feature; an observation is a property-value-provider for a feature-of-interest. Use of a common model allows observation data using different procedures to be combined unambiguously.
+
+In conventional measurement theory (e.g.[12], [15], [16], [17], [19], [24]) the term “measurement” is used. However, a distinction between measurement and category-observation has been adopted in more recent work[13], [18], [25] so the term “observation” is used here for the general concept. “Measurement” may be reserved for cases where the result is a numerical quantity.
+
+The observation itself is also a feature, since it has properties and identity.
+Observation details are important for data discovery and for data quality estimation.
+The observation could be considered to carry “property-level” instance metadata, which complements the dataset-level and feature-level metadata commonly provided via catalogue services (e.g. ISO 19115 or other community agreed one).
+
+# Realizations
+
+|Data model|Concept name|Definition|
+|-|-|-|
+|OGC OMS|Borehole|An observation is an act associated with a discrete time instant or period through which a number, term or other symbol is assigned to a characteristic. This act involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. The result of an observation is an estimate of the value of a property of some feature; an observation is a property-value-provider for a feature-of-interest. Use of a common model allows observation data using different procedures to be combined unambiguously.|
+|IFC|||
+|AGS|| |
+|DIGGS|Observation|An interval or region defined at a sampling feature that contains qualitative observations or interpretations.|
+|DIGGS|Measurement|An act or event whose results are quantitative estimates of the values of properties of the target of an investigation. DIGGS currently has three specialized measurement objects, 1) a Test, which is a measurement made over a spatial domain, such as laboratory tests on samples collected in the field, or in-situ tests where measurements are made directly on site, 2) monitoring activities, which are measurements made over a temporal domain, such as water level measurements or inclinometer readings, and 3) a Material Test, which is for measurements made on material samples that are manufactured such that the result pertains only to the sample and not to any associated location. |
+
+# Properties
+
+# FAQ
+
+## What about Borehole core?
+A borehole core is considered as a MaterialSample.
+
+See https://github.com/opengeospatial/Geotech/wiki/MaterialSample for its description.
+
+## What about Borehole Logs and Observations?
+All observations, measurements and test description from a Borehole are considered as Observations.
+
+See https://github.com/opengeospatial/Geotech/wiki/Observation for their description.
+
+## GitHub issue
+https://github.com/opengeospatial/Geotech/issues/10
