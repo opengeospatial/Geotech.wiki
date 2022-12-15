@@ -6,11 +6,11 @@ The Conceptual Model propose:
 
 # Which standards were considered in this conceptual model?
 
-- OGC GeoSciML 4.1
-- OGC GroundWaterML 2.2
-- IFC 4.4
-- AGS 4
-- DIGGS
+## OGC GeoSciML 4.1
+## OGC GroundWaterML 2.2
+## IFC 4.4
+## AGS 4
+## DIGGS
 
 
 # How 
