@@ -1,6 +1,6 @@
 # Origin
 
-In order to separate the factual data from the reconnaissance phases, the analysis/interpretation documents and the design documents, the AFTES (French Tun-nel and Underground Space Association), initially instituted in the recommenda-tion GT32R1F1 of 2004 (then in the recommendation GT32R3F1 of 2016 which abrogates GT32R1F1), the structuring of the Tendering Documents, around three successive sub-folders or "books", using the results of the previous one.
+In order to separate the factual data from the reconnaissance phases, the analysis/interpretation documents and the design documents, the AFTES (French Tunnel and Underground Space Association), initially instituted in the recommenda-tion GT32R1F1 of 2004 (then in the recommendation GT32R3F1 of 2016 which abrogates GT32R1F1), the structuring of the Tendering Documents, around three successive sub-folders or "books", using the results of the previous one.
 
 # Definition
 
