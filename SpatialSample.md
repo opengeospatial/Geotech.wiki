@@ -20,5 +20,5 @@ A physical object or feature on which some observations and/or measurements can 
 
 # Properties
 
-
-
+# Discussion related issue
+https://github.com/opengeospatial/Geotech/issues/12
