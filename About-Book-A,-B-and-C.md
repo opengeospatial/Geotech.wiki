@@ -7,16 +7,16 @@ In order to separate the factual data from the reconnaissance phases, the analy-
 ## Book A: 
 
 Factual Data Collection: This is a non-binding compilation of project-specific data and results. It is further divided into three sub-books:
-•	A1 - Geotechnical input data,
-•	A2 - Input data for neighbouring buildings,
-•	A3 - Input data natural and human environment.
+- A1: Geotechnical input data,
+- A2:Input data for neighbouring buildings,
+- A3: Input data natural and human environment.
 
 ## Book B
 
 Geotechnical report: this contractual document gives the interpretation of the project manager on the whole of the data of the book A. It is also sub-divided into three sub-books:
-•	B1 - Geotechnical synthesis memorandum, 
-•	B2 - Sensitivity memorandum for neighbouring constructions, 
-•	B3 - Comments on environmental constraints. 
+- B1: Geotechnical synthesis memorandum, 
+- B2: Sensitivity memorandum for neighbouring constructions, 
+- B3: Comments on environmental constraints. 
 
 ## Book C
 
