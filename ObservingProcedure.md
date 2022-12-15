@@ -2,5 +2,5 @@
 
 # Realizations
 
-# ObservingProcedure typology
+# A list of ObservingProcedure for geotechnics
 
