@@ -12,3 +12,7 @@ A relatively shallow excavation into the earth's surface, dug either manually or
 |DIGGS|TrialPit|A relatively shallow excavation into the earth's surface, dug either manually or by a mechanical excavator. Samples,observations and tests in the trial pit are referenced in a linear referencing system only (1D). This is a legacy sampling feature to support AGS trial pit constructs. The trench wall sampling feature should be used to represent more detail on walls of pits or trenches in 2D.|
 
 # Properties
+
+# FAQ
+## Github issue:
+https://github.com/opengeospatial/Geotech/issues/18
