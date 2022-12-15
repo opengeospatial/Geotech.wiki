@@ -1,4 +1,4 @@
-# Welcome to the Geotech
+# Welcome to the Geotech IE wiki!
 
 
 ## Participating standard communities
