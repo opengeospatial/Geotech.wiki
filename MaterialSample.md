@@ -2,6 +2,8 @@
 
 A MaterialSample is a physical, tangible Sample.
 
+## What about Specimen?
+
 # Realizations
 
 |Data model|Concept name|Definition|
