@@ -1,13 +1,23 @@
 # Origin
 
-AFTES (French Association for Tunnels and Underground Spaces)
-
-GT32
+In order to separate the factual data from the reconnaissance phases, the analy-sis/interpretation documents and the design documents, the AFTES (French Tun-nel and Underground Space Association), initially instituted in the recommenda-tion GT32R1F1 of 2004 (then in the recommendation GT32R3F1 of 2016 which abrogates GT32R1F1), the structuring of the Tendering Documents, around three successive sub-folders or "books", using the results of the previous one.
 
 # Definition
 
-## Book A
+## Book A: 
+
+Factual Data Collection: This is a non-binding compilation of project-specific data and results. It is further divided into three sub-books:
+•	A1 - Geotechnical input data,
+•	A2 - Input data for neighbouring buildings,
+•	A3 - Input data natural and human environment.
 
 ## Book B
 
+Geotechnical report: this contractual document gives the interpretation of the project manager on the whole of the data of the book A. It is also sub-divided into three sub-books:
+•	B1 - Geotechnical synthesis memorandum, 
+•	B2 - Sensitivity memorandum for neighbouring constructions, 
+•	B3 - Comments on environmental constraints. 
+
 ## Book C
+
+Design brief: this explanatory and non-contractual document explains and justifies the design of the civil engineering works, the execution methods and the sizing of the works.
