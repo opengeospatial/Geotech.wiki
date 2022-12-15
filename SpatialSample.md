@@ -1,15 +1,15 @@
 # What is a SpatialSample?
 
-A Borehole is the generalized term for any narrow shaft drilled in the ground, either vertically, horizontally, or inclined.
+A physical object or feature on which some observations and/or measurements can be done.
 
 # Realizations
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|OGC GeoSciML|Borehole|A Borehole is the generalized term for any narrow shaft drilled in the ground, either vertically, horizontally, or inclined.|
-|IFC|Borehole|Same as OGC GeoSciML|
-|AGS|Hole| |
-|DIGGS|Borehole| |
+|OGC OMS|SpatialSample|A physical object or feature on which some observations and/or measurements can be done|
+|IFC|||
+|AGS|| |
+|DIGGS|SamplingFeature|A physical object or location through which we observe or measure properties of an investigation target or perform some type of activity.|
 
 # Specializations
 
