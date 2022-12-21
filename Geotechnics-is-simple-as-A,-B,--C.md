@@ -11,13 +11,19 @@ Factual Data Collection: This is a non-binding compilation of project-specific d
 - A2:Input data for neighbouring buildings,
 - A3: Input data natural and human environment.
 
+Its organization and composition is described here: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components
+
 ## Book B: Models and their components
 
 Geotechnical report: this contractual document gives the interpretation of the project manager on the whole of the data of the book A. It is also sub-divided into three sub-books:
 - B1: Geotechnical synthesis memorandum, 
 - B2: Sensitivity memorandum for neighbouring constructions, 
-- B3: Comments on environmental constraints. 
+- B3: Comments on environmental constraints.
+
+Its organization and composition is described here: https://github.com/opengeospatial/Geotech/wiki/Book-B-organization-and-components
 
 ## Book C: Design report
 
 Design brief: this explanatory and non-contractual document explains and justifies the design of the civil engineering works, the execution methods and the sizing of the works.
+
+Its organization and composition is described here: https://github.com/opengeospatial/Geotech/wiki/Book-C-organization-and-components
