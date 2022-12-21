@@ -2,17 +2,20 @@
 
 The Book B is organized in Geomodel which themselves are composents of different Features based on their thematic:
 
-GeologicalFeatures:
-- GeologicUnit
-- Fault
-- Contact
-- Fold
+GeologicalFeature are common components of Geological Models: 
+They include:
+- GeologicUnit: https://github.com/opengeospatial/Geotech/wiki/GeologicUnit
+- Fault: https://github.com/opengeospatial/Geotech/wiki/Fault
+- Contact: https://github.com/opengeospatial/Geotech/wiki/Contact
+- Fold: https://github.com/opengeospatial/Geotech/wiki/Fold
 
-HydrogeologicalFeatures:
-- HydroGeoUnit
-- FluidBody
-- WaterBody
+HydrogeologicalFeatures are common components of Hydrogeological Models:
+They include:
+- HydroGeoUnit: https://github.com/opengeospatial/Geotech/wiki/HydroGeoUnit
+- FluidBody: https://github.com/opengeospatial/Geotech/wiki/FluidBody
+- WaterBody: https://github.com/opengeospatial/Geotech/wiki/WaterBody
 
-GeotechnicalFeatures:
+GeotechnicalFeatures are common components of Geotechnical Models:  
+They include:
 - GeotechnicalUnit
 - DiscreteDiscontinuity
