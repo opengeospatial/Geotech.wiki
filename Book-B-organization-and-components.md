@@ -17,5 +17,5 @@ They include:
 
 GeotechnicalFeatures are common components of Geotechnical Models:  
 They include:
-- GeotechnicalUnit
-- DiscreteDiscontinuity
+- GeotechnicalUnit: https://github.com/opengeospatial/Geotech/wiki/GeotechnicalUnit
+- DiscreteDiscontinuity: https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity
