@@ -7,5 +7,5 @@ That include:
 - TrialPit: https://github.com/opengeospatial/Geotech/wiki/TrialPit
 - MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample
 
-That enable to provide:
+That are common sampling features for making:
 - Observations & Measurements: https://github.com/opengeospatial/Geotech/wiki/Observation
