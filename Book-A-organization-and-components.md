@@ -1,6 +1,6 @@
 # Concepts list
 
-SpatialSamples
+SpatialSamples: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
 
 That include:
 - Borehole: https://github.com/opengeospatial/Geotech/wiki/Borehole
