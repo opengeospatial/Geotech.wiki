@@ -1,6 +1,8 @@
 # Concepts list
 
 MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample
+- Borehole core
+- Specimen
 
 SpatialSamples: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
 
