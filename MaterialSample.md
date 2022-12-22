@@ -12,5 +12,5 @@ A MaterialSample is a physical, tangible Sample.
 |DIGGS|Sample|A material sample, either solid, fluid, or gas, that results from a sampling activity for the purpose of observation and/or testing.|
 
 # Properties
-
-# What about Specimen?
+# FAQ
+## What about Specimen?
