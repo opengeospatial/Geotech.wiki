@@ -11,10 +11,48 @@ Conceptually, a GeologicUnit may represent a body of material in the Earth whose
 
 # Specializations (Types of GeologicUnit)
 
-https://data.geoscience.fr/ncl/GeolUnitType
+|Source|Type|Link|Definition|
+|-|-|-|-|
+|BRGM|Registry|https://data.geoscience.fr/ncl/GeolUnitType|This register lists all the geologic units.|
+|CGI|Registry|https://cgi.vocabs.ga.gov.au/object?uri=http%3A//resource.geosciml.org/classifier/cgi/geologicunittype|This register lists all the geologic units.|
 
-- LithologicUnit
-- LithoStratigraphicUnit
+- allostratigraphic unit
+
+- alteration unit
+
+- artificial ground
+
+- biostratigraphic unit
+
+- chronostratigraphic unit
+
+- deformation unit
+
+- excavation unit
+
+- geomorphologic unit
+
+- geophysical unit
+
+- lithodemic unit
+
+- lithogenetic unit
+
+- lithologic unit
+
+- lithostratigraphic unit
+
+- lithotectonic unit
+
+- magnetostratigraphic unit
+
+- mass movement unit
+
+- pedoderm
+
+- pedostratigraphic unit
+
+- polarity chronostratigraphic unit
 
 # Properties
 
