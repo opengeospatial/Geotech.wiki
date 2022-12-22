@@ -2,10 +2,10 @@
 
 # Realizations
 
-|Source|Concept name|Definition|
+|Source|Type|Link|Definition|
 |-|-|-|
-|BRGM|https://data.geoscience.fr/ncl/Proc|This register lists the different methods and processes that can be used to acquire knowledge.|
-|DIGGS|||
+|BRGM|Registry|https://data.geoscience.fr/ncl/Proc|This register lists the different methods and processes that can be used to acquire knowledge.|
+|DIGGS||||
 
 
 # A non-exhaustive list of ObservingProcedure for geotechnics includes
