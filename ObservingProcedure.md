@@ -2,6 +2,12 @@
 
 # Realizations
 
+|Source|Concept name|Definition|
+|-|-|-|
+|BRGM|https://data.geoscience.fr/ncl/Proc|This register lists the different methods and processes that can be used to acquire knowledge.|
+|DIGGS|||
+
+
 # A non-exhaustive list of ObservingProcedure for geotechnics includes
 
  - Particle size distribution'@en\|'Analyse granulométrique'@fr
