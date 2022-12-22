@@ -10,6 +10,9 @@ Conceptually, a GeologicUnit may represent a body of material in the Earth whose
 |IFC|GeologicUnit|Same as OGC GeoSciML|
 
 # Specializations (Types of GeologicUnit)
+
+https://data.geoscience.fr/ncl/GeolUnitType
+
 - LithologicUnit
 - LithoStratigraphicUnit
 
