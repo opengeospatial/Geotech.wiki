@@ -10,6 +10,7 @@ A MaterialSample is a physical, tangible Sample.
 |IFC|MaterialSample|Same as OGC GeoSciML|
 |AGS|SAMP|Sample Reference Information|
 |DIGGS|Sample|A material sample, either solid, fluid, or gas, that results from a sampling activity for the purpose of observation and/or testing.|
+|DIGGS|Specimen||
 
 # Properties
 # FAQ
