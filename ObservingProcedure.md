@@ -4,7 +4,7 @@
 
 # A non-exhaustive list of ObservingProcedure for geotechnics includes
 
-Particle size distribution'@en\|'Analyse granulométrique'@fr
+ - Particle size distribution'@en\|'Analyse granulométrique'@fr
 
  - Cone penetration test'@en\|'Essai de pénétration statique au cône'@fr
 
