@@ -21,5 +21,7 @@ The first one is generally called Sample, while the second(s) is/are called Spec
 
 Here in this conceptual model, the term MaterialSample is generic and can be used for both conditions. Attributes can be used to explain the lineage between two (or more) MaterialSample.
 
+Standards like DIGGS yet propose an explicit terminology.
+
 ## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/11
