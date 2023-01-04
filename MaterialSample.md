@@ -15,3 +15,6 @@ A MaterialSample is a physical, tangible Sample.
 # Properties
 # FAQ
 ## What about Specimen?
+
+## GitHub issue
+https://github.com/opengeospatial/Geotech/issues/11
