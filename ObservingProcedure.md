@@ -138,3 +138,9 @@ Description of steps performed in order to determine the value of an observableP
  - Correlation'@en\|'Corrélation'@fr
 
  - Back analysis'@en\|'Calcul de calage, méthode inverse'@fr
+
+
+# FAQ
+
+## GitHub issue
+https://github.com/opengeospatial/Geotech/issues/34
