@@ -1,5 +1,8 @@
 # What is an ObservingProcedure?
 
+Description of steps performed in order to determine the value of an observableProperty by an Observer.
+
+
 # Realizations
 
 |Source|Type|Link|Definition|
