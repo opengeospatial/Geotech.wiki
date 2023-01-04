@@ -26,9 +26,9 @@ The observation could be considered to carry “property-level” instance metad
 
 Several distinctions can be made between Observations and Measurements. The most common being that Observations enable to get qualitative results whereas Measurements enable to get quantitative results.
 
-The proposed conceptual model does not enter such distinction. Yet soft typing can be made if this distinction is made necessary.
+The proposed conceptual model does not enter such distinction. Yet soft typing can be applied if this distinction is made necessary.
 
-The DIGGS standard propose an explicit distinction between observations and measurements.
+The DIGGS standard propose an explicit distinction between Observations and Measurements.
 
 ## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/19
