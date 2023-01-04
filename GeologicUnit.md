@@ -58,6 +58,10 @@ Conceptually, a GeologicUnit may represent a body of material in the Earth whose
 
 # FAQ
 
+## What about Hydrogeologic Units?
+
+They are a type of GeologicUnit and are described in https://github.com/opengeospatial/Geotech/wiki/HydrogeoUnit
+
 ## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/7
 
