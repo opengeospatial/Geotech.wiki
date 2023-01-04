@@ -6,11 +6,11 @@ Observations & Measurements (https://github.com/opengeospatial/Geotech/wiki/Obse
 
 The following objects are common proxies that are used for the realization of the Observation & Measurements.
 
-- SpatialSamples: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
+SpatialSamples: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
 - Borehole: https://github.com/opengeospatial/Geotech/wiki/Borehole
 - TrialPit: https://github.com/opengeospatial/Geotech/wiki/TrialPit
 
-- MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample
+MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample
 - Borehole core
 - Specimen
 
