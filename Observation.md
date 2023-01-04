@@ -30,7 +30,20 @@ The proposed conceptual model does not enter such distinction. Yet soft typing c
 
 The DIGGS standard propose an explicit distinction between Observations and Measurements.
 
+
 ## How to deal with multiple Observations / measurements?
+
+It is very common for a procedures or test (especially for measurements) to provide a result composed of multiple values. This includes time series, z-series.
+
+The proposed conceptual model offers a fine granularity which aims at being able to get any value separately. Each single observation or measurement (eg. at a specific time of a timeserie and/or at a specific location of a z-serie) is then contextualized and associated to its procedure and other metadata.
+
+
+## I don't want to retrieve single observations / measurements but have them grouped
+
+Grouping of observations and measurements having some similarities is basic functions that Observation APIs shall be able to manage.
+
+Common grouping criteria includes: ObservingProcedure, ObservedProperty, Time, Location and/or FeatureOfInterest.
+
 
 
 
