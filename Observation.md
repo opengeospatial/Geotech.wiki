@@ -44,7 +44,7 @@ Grouping of observations and measurements having some similarities is basic func
 
 Common grouping criteria includes: ObservingProcedure, ObservedProperty, Time, Location and/or FeatureOfInterest.
 
-
+OGC APIs like SensorThingAPI offer such capacity.
 
 
 ## GitHub issue
