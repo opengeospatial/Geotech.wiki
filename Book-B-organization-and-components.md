@@ -17,6 +17,7 @@ HydrogeologicalFeatures are common components of Hydrogeological Models:
 They include:
 - HydroGeoUnit: https://github.com/opengeospatial/Geotech/wiki/HydroGeoUnit
 - FluidBody: https://github.com/opengeospatial/Geotech/wiki/FluidBody
+- FluidBodySurface: https://github.com/opengeospatial/Geotech/wiki/FluidBodySurface
 - WaterBody: https://github.com/opengeospatial/Geotech/wiki/WaterBody
 
 GeotechnicalFeatures are common components of Geotechnical Models:  
