@@ -1,5 +1,13 @@
 # Principles
 
+In their tentative to appreciate the environment of a projected infrastructure, geotechnical engineers pay attention to several aspects:
+- Geology,
+- HydroGeology,
+- Geotechnics,
+- Surrounding constructions,
+- Environmental impact (polluted site).
+
+Models are built in order to reflect an understanding of this environment.
 
 
 # Concepts list
