@@ -11,7 +11,5 @@ SpatialSamples: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
 - TrialPit: https://github.com/opengeospatial/Geotech/wiki/TrialPit
 
 MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample
-- Borehole core
-- Specimen
 
-Those MaterialSample are obtained through Sampling (https://github.com/opengeospatial/Geotech/wiki/Sampling)
+Those MaterialSamples are obtained through Sampling (https://github.com/opengeospatial/Geotech/wiki/Sampling)
