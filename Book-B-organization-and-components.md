@@ -15,7 +15,7 @@ Models are built in order to reflect an understanding of this environment.
 
 The Book B is organized in Geomodel which themselves are composents of different Features based on their thematic:
 
-## Primary models
+## Primary models and their components
 
 Including geology, hydrogeology and geotechnics.
 
