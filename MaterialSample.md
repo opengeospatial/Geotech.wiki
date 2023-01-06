@@ -17,9 +17,9 @@ A MaterialSample is a physical, tangible Sample.
 ## What about Specimen?
 
 In geotechnics, a distinction may appear between the MaterialSample collected on the field and another MaterialSample made from it by sub-sampling.
-The first one is generally called Sample, while the second(s) is/are called Specimen(s).
+The first one is often called Sample, while the second(s) is/are often called Specimen(s).
 
-Here in this conceptual model, the term MaterialSample is generic and can be used for both conditions. Attributes can be used to explain the lineage between two (or more) MaterialSample.
+Here in this conceptual model, the term MaterialSample is generic and can be used for both. Attributes can be used to explain the lineage between two (or more) MaterialSample.
 
 Standards like DIGGS yet propose an explicit terminology.
 
