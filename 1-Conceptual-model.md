@@ -9,6 +9,7 @@ The Conceptual Model propose:
 # How is the conceptual model organized?
 
 The Conceptual model is relying on the Book A, B and C decomposition.
+
 More details about it can be found here: https://github.com/opengeospatial/Geotech/wiki/Geotechnics-is-simple-as-A,-B,--C
 
 
