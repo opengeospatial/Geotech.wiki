@@ -1,6 +1,6 @@
 # Principles
 
-The main idea of the Book A phasis is to collect factual data.
+The main idea of the Book A phasis is to collect factual data and express their content.
 
 ## Acts
 
