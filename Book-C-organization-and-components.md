@@ -1,9 +1,10 @@
 # Principles
 
-The book C is infrastructure focused. This mean the information that are provided are deeply linked to the targeted infrastructures. Changes on the project may considerably alter the validity of the results that are provided.
+The book C is infrastructure focused. It provides a summary of the expected conditions and possible risks that may occur during the project construction.
+
+The information that are provided are deeply linked to the targeted infrastructure and its design. Changes on those aspects may considerably alter the validity of the results that are provided.
 
 Remembering AFTES guidelines are tunnel focused, slight adaptation were adopeted to make the proposal suitable for other kind of infrastructure.
-
 
 # Concepts list
 
