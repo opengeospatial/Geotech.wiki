@@ -39,4 +39,10 @@ GeohazardFeatures are common components of Geohazard Models:
 They include:
 - HazardArea: https://github.com/opengeospatial/Geotech/wiki/HazardArea
 
-Surrounding constructions can be any kind of existing construction (building, tunnel, bridge). GeotechIE only introduce properties that should be determined and associated to those constructions to express their vulnerability.
+Surrounding constructions can be any kind of existing construction from the built environment.
+They include:
+- Building,
+- Bridge,
+- Tunnel.
+- Road,
+- Railway.
