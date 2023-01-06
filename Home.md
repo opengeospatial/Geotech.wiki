@@ -4,9 +4,9 @@ This wiki provide an overview of the vision that is built in this Interoperabili
 
 **Please notice this is a work and progress and adjustments may happen.**
 
-For more information about the initiative, please have a look to : https://www.ogc.org/projects/initiatives/geotechie
-
 Most pages of this wiki are associated to a GitHub issue that you can use for providing feedback.
+
+For more information about the initiative, please have a look to : https://www.ogc.org/projects/initiatives/geotechie
 
 ## Introduction
 
