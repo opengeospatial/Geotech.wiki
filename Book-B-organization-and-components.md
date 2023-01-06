@@ -5,6 +5,7 @@ In their tentative to appreciate the environment of a projected infrastructure, 
 - HydroGeology,
 - Geotechnics,
 - Surrounding constructions,
+- Geohazards,
 - Environmental impact (polluted site).
 
 Models are built in order to reflect an understanding of this environment.
@@ -32,3 +33,10 @@ GeotechnicalFeatures are common components of Geotechnical Models:
 They include:
 - GeotechnicalUnit: https://github.com/opengeospatial/Geotech/wiki/GeotechnicalUnit
 - DiscreteDiscontinuity: https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity
+- Void: https://github.com/opengeospatial/Geotech/wiki/Void
+
+GeohazardFeatures are common components of Geohazard Models:
+They include:
+- HazardArea: https://github.com/opengeospatial/Geotech/wiki/HazardArea
+
+Surrounding constructions can be any kind of existing construction (building, tunnel, bridge). GeotechIE only introduce properties that should be determined and associated to those constructions to express their vulnerability.
