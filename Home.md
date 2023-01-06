@@ -40,15 +40,15 @@ GeoSciML. The geoscience standards also rely on the ISO19156 standard that is a 
 
 Contributors from OGC include:
 - Scott Simmons, OGC Chief Standards Officer
-- Mickael Beaufils, GeoScienceDWG Chairman, GeotechIE Leader
+- Mickael Beaufils, GeoScienceDWG Chairman, GeotechIE Leader, BRGM
 
 ## buildingSmart International
 
 bSI is an international organization committed to creating and developing open digital ways of working for the built asset industry. buildingSMART standards help asset owners and the entire supply chain work more efficiently and collaboratively through the entire project and asset lifecycle.The Industry Foundation Classes (IFC), ISO 16739, are the official standards for OpenBIM. Major evolutions have been made on them, especially with IFC v4.x, to extend their capacities: IFC 4.0 introduces the extension of IFC from building to infrastructure. IFC 4.3 is having another step forward in the direction of environmental modeling. It introduces the capacity of describing non-man-made objects and also georeferencing. Two major and necessary improvements to envisage the description of geotechnical objects or even earthworks. The IFC Common Schema is identified to offer a cross-infrastructure support to address those domains. Major evolutions in that direction are made through the IFC Tunnel project.
 
 Contributors from bSI include:
-- Jonas Weil, IFC Tunnel Geo-Subgroup Leader
-- Rie Wada
+- Jonas Weil, IFC Tunnel Geo-Subgroup Leader, IC Group
+- Rie Wada, Oyo Company
 
 ## AGS
 AGS is the association of geotechnical and geoenvironmental Specialists based in UK. In 1991, the AGS set up a method for transferring data between industry organizations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements. AGSi is an extension of AGS for the exchange of ground model and interpreted data in the ground domain.
@@ -73,8 +73,8 @@ Contributors from DIGGS include:
 The International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) is the pre-eminent professional body representing the interests and activities of Engineers, Academics and Contractors all over the world that actively participate in geotechnical engineering. The aim of the International Society is the promotion of international co-operation amongst engineers and scientists for the advancement and dissemination of knowledge in the field of Geotechnics, and its engineering and environmental applications. 
 
 Contributors from ISSMGE TC222 include:
-- Magnus Romoen, ISSMGE TC222 Chairman
-- Mats Kalstrom
+- Magnus Romoen, ISSMGE TC222 Chairman, NGI
+- Mats Kalstrom, NGI
 
 ## ITA WG22
 
@@ -83,7 +83,7 @@ The International Tunnelling and Underground Space Association (ITA) aims are to
 WG22 is the Working Group dedicated to information modeling in tunelling.
 
 Contributors from ITA WG22 include:
-- Florent Robert, ITA WG22 Animator
+- Florent Robert, ITA WG22 Animator, CETU
 
 ## CGI-IUGS
 
@@ -91,17 +91,25 @@ The Commission for the Management and Application of Geoscience Information (CGI
 
 Contributors from ITA WG22 include:
 - Harvey Thorleifson, CGI-IUGS Chairman
-- Edd Lewis
+- Edd Lewis, BGS
+
+## EGS UGEG
+
+The Urban Geology Expert Group (UGEG) from EuroGeoSurvey (EGS) delivers high quality scientific information and expertise to the EU’s urban decision-makers and European Institutions in the areas of sustainable urban development, urban resilience, future climate proofing of cities, SMART cities and safe construction.
+
+Contributors from EGS UGEG include:
+- Philip Wehrens, SwissTopo
+- Teemu Linqvist, GTK
 
 ## MINnD
 
 The MINnD National Project in France is since its creation in 2014 is the French initiative to push openBIM extensions for infrastructure description. Majors contributions from MINnD have been brought to the development of IFC Bridge, IFC Road, IFC Rail. IFC Tunnel is largely influenced by the work made by the MINnD Tunnel (WG1-4) and MINnD Geotechnics (WG1-5) projects, that are themselves part of the wider MINnD Underground Infrastructure. MINnD Geotechnics emphasized the importance of building on and connecting existing standards.
 
 Contributors from MINnD include:
-- Isabelle Halfon
-- Sylvie Bretelle
-- Elodie Vautherin
-- Pierre Garnier
-- Alexis Serieys
-- François Robida
+- Isabelle Halfon, BRGM
+- Sylvie Bretelle, ANTEA
+- Elodie Vautherin, Fondasol
+- Pierre Garnier, WSP
+- Alexis Serieys, SETEC Terrasol
+- François Robida, MINnD
 
