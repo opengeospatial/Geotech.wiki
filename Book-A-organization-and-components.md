@@ -12,7 +12,9 @@ Geotechnical engineers and team can perform several acts in order to better unde
 
 O&M activities are applied on features of interest that act as proxies.
 
-Some proxies can be in-situ, they are called SpatialSample: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
+Some proxies can be in-situ, they are called:
+- SpatialSample: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
+
 This includes:
 - Borehole: https://github.com/opengeospatial/Geotech/wiki/Borehole
 - TrialPit: https://github.com/opengeospatial/Geotech/wiki/TrialPit
