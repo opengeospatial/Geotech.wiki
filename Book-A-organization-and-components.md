@@ -32,6 +32,7 @@ Note: A borehole is considered as a MaterialSample.
 All kind of observation, measurements that can be performed.
 
 This include:
+- Geological observations,
 - Geotech in-situ tests,
 - Geotech laboratory tests,
 - Environmental analysis,
