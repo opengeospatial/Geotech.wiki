@@ -23,5 +23,9 @@ Here in this conceptual model, the term MaterialSample is generic and can be use
 
 Standards like DIGGS yet propose an explicit terminology.
 
+## What about Sampling?
+
+The sampling activity can be described with https://github.com/opengeospatial/Geotech/wiki/Sampling
+
 ## GitHub issue
 https://github.com/opengeospatial/Geotech/issues/11
