@@ -2,8 +2,6 @@
 
 The main idea of the Book A phasis is to collect factual data.
 
-## Acts vs results
-
 Geotechnical engineers and team can perform several acts in order to better understand the environment:
 - Observations & Measurements (O&M): https://github.com/opengeospatial/Geotech/wiki/Observation
 - Sampling: https://github.com/opengeospatial/Geotech/wiki/Sampling
