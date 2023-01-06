@@ -27,6 +27,16 @@ Note: A borehole is considered as a MaterialSample.
 
 # FAQ
 
+## What do O&M include?
+
+All kind of observation, measurements that can be performed.
+
+This include:
+- Geotech in-situ tests,
+- Geotech laboratory tests,
+- Environmental analysis,
+- Geophysics.
+
 ## Why focusing on acts and not just providing results?
 
 The proposed conceptual model follow the principles of ISO 19156 for Observations, Measurements and Samples.
