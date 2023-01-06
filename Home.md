@@ -99,7 +99,7 @@ The Urban Geology Expert Group (UGEG) from EuroGeoSurvey (EGS) delivers high qua
 
 Contributors from EGS UGEG include:
 - Philip Wehrens, SwissTopo
-- Teemu Linqvist, GTK
+- Teemu Lindqvist, GTK
 
 ## MINnD
 
