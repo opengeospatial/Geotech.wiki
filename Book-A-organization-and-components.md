@@ -2,9 +2,13 @@
 
 The main idea of the Book A phasis is to collect factual data.
 
+## Acts
+
 Geotechnical engineers and team can perform several acts in order to better understand the environment:
 - Observations & Measurements (O&M): https://github.com/opengeospatial/Geotech/wiki/Observation
 - Sampling: https://github.com/opengeospatial/Geotech/wiki/Sampling
+
+## Proxies
 
 O&M activities are applied on features of interest that act as proxies.
 
@@ -16,9 +20,9 @@ This includes:
 Some proxies can be collected on the field, to be studied elsewhere (eg. in a laboratory), they are called MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample and are obtained from a Sampling activity.
 
 
-## FAQ
+# FAQ
 
-### Why focusing on acts and not just providing results?
+## Why focusing on acts and not just providing results?
 
 Geotech IE follow the principles of ISO 19156 for Observations, Measurements and Samples.
 
