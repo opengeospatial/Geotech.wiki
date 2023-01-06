@@ -24,7 +24,7 @@ Some proxies can be collected on the field, to be studied elsewhere (eg. in a la
 
 ## Why focusing on acts and not just providing results?
 
-Geotech IE follow the principles of ISO 19156 for Observations, Measurements and Samples.
+The proposed conceptual model follow the principles of ISO 19156 for Observations, Measurements and Samples.
 
 In geotechnics and in many other domains results must be contextualized and can only be used in a specific context.
 
