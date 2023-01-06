@@ -20,6 +20,8 @@ This includes:
 Some proxies can be collected on the field, to be studied elsewhere (eg. in a laboratory), they are called:
 - MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample and are obtained from a Sampling activity.
 
+Note: A borehole is considered as a MaterialSample.
+
 
 # FAQ
 
