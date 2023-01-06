@@ -46,3 +46,7 @@ They include:
 - Tunnel.
 - Road,
 - Railway.
+
+Environmental impact can be assessed on any natural environment object.
+- Surface water,
+- Land.
