@@ -1,5 +1,13 @@
 # Welcome to the Geotech IE wiki!
 
+This wiki provide an overview of the vision that is built in this Interoperability Experiment.
+
+**Please notice this is a work and progress and adjustments may happen.**
+
+For more information about the initiative, please have a look to : https://www.ogc.org/projects/initiatives/geotechie
+
+## Introduction
+
 BIM, GIS & Digital Twins introduce or emphasize several requirements regarding the data. This mostly concern the built environment but also orientate the way the geoscience data are expected to be delivered.
 
 ## Semantic coherence for Geotechnics and the necessity of models federation
