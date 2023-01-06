@@ -15,6 +15,10 @@ Models are built in order to reflect an understanding of this environment.
 
 The Book B is organized in Geomodel which themselves are composents of different Features based on their thematic:
 
+## Primary models
+
+Including geology, hydrogeology and geotechnics.
+
 GeologicalFeature are common components of Geological Models: 
 They include:
 - GeologicUnit: https://github.com/opengeospatial/Geotech/wiki/GeologicUnit
@@ -34,6 +38,10 @@ They include:
 - GeotechnicalUnit: https://github.com/opengeospatial/Geotech/wiki/GeotechnicalUnit
 - DiscreteDiscontinuity: https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity
 - Void: https://github.com/opengeospatial/Geotech/wiki/Void
+
+## Secondary models and their components
+
+Including mutual impacts on / from the infrastructure and its environment. 
 
 GeohazardFeatures are common components of Geohazard Models:
 They include:
