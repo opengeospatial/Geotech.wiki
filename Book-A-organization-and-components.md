@@ -31,5 +31,7 @@ Those MaterialSamples are obtained through Sampling (https://github.com/opengeos
 ### Why focusing on acts and not just providing results?
 
 Geotech IE follow the principles of ISO 19156 for Observations, Measurements and Samples.
+
 In geotechnics and in many other domains results must be contextualized and can only be used in a specific context.
+
 Acts of observation, measurement or sampling provide this context and the necessary metadata to enable the use and reuse of the data.
