@@ -9,8 +9,8 @@ Remembering AFTES guidelines are tunnel focused, slight adaptation were adopeted
 # Concepts list
 
 The core of Book C is:
-- GeotechSynthesisModel: https://github.com/opengeospatial/Geotech/issues/45
+- GeotechSynthesisModel: https://github.com/opengeospatial/Geotech/wiki/GeotechSynthesisModel
 
 It is mainly composed of:
-- TypicalDesignArea: https://github.com/opengeospatial/Geotech/issues/46
-- RiskZone: https://github.com/opengeospatial/Geotech/issues/48
+- TypicalDesignArea: https://github.com/opengeospatial/Geotech/wiki/TypicalDesignArea
+- RiskZone: https://github.com/opengeospatial/Geotech/wiki/RiskZone
