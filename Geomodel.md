@@ -6,6 +6,7 @@ A simplified view of a Model. A model is defined as the result of geoscience dat
 - Geological model
 - Hydrogeological model
 - Geotechnical model
+- GeotechSynthesis model
 
 # Realization
 |Data model|Concept name|Definition|
