@@ -103,4 +103,5 @@ Contributors from MINnD include:
 - Elodie Vautherin
 - Pierre Garnier
 - Alexis Serieys
+- François Robida
 
