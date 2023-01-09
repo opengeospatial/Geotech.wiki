@@ -2,17 +2,16 @@
 - [Welcome](home)
 - [Conceptual model](ConceptualModel)
 - [Introduction to Book A, B and C](2-Geotechnics-is-simple-as-A,-B,--C)
-- [About Book A](Book-A-organization-and-components)
-- [About Book B](Book-B-organization-and-components)
-- [About Book C](Book-C-organization-and-components)
 
 # Book A concepts
+- [About Book A](Book-A-organization-and-components)
 - [SpatialSample](SpatialSample)
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
 
 # Book B concepts
+- [About Book B](Book-B-organization-and-components)
 - [Geomodel](Geomodel)
 #### For Geological Modeling
 - [GeologicUnit](GeologicUnit)
@@ -25,3 +24,6 @@
 - [FluidBodySurface](FluidBodySurface)
 - [WaterBody](WaterBody)
 #### For Geotechnical Modeling
+
+# Book C concepts
+- [About Book C](Book-C-organization-and-components)
