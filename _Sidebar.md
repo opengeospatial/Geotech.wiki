@@ -13,10 +13,10 @@
 
 # Book B concepts
 - [Geomodel](Geomodel)
-#### Geological Modeling
+#### For Geological Modeling
 - [GeologicUnit](GeologicUnit)
 - [Fault](Fault)
 - [Contact](Contact)
 - [Fold](Fold)
-## Hydrogeological Modeling
-## Geotechnical Modeling
+## For Hydrogeological Modeling
+## For Geotechnical Modeling
