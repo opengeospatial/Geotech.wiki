@@ -10,3 +10,13 @@
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
+
+# Book B concepts
+- [Geomodel](Geomodel)
+## Geological Modeling
+- [GeologicUnit](GeologicUnit)
+- [Fault](Fault)
+- [Contact](Contact)
+- [Fold](Fold)
+## Hydrogeological Modeling
+## Geotechnical Modeling
