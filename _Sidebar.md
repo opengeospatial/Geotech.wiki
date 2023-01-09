@@ -13,7 +13,7 @@
 
 # Book B concepts
 - [Geomodel](Geomodel)
-## Geological Modeling
+#### Geological Modeling
 - [GeologicUnit](GeologicUnit)
 - [Fault](Fault)
 - [Contact](Contact)
