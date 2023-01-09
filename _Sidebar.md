@@ -20,4 +20,8 @@
 - [Contact](Contact)
 - [Fold](Fold)
 #### For Hydrogeological Modeling
+- [HydrogeoUnit](HydroGeoUnit)
+- [FluidBody](FluidBody)
+- [FluidBodySurface](FluidBodySurface)
+- [WaterBody](WaterBody)
 #### For Geotechnical Modeling
