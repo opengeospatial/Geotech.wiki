@@ -18,5 +18,5 @@
 - [Fault](Fault)
 - [Contact](Contact)
 - [Fold](Fold)
-## For Hydrogeological Modeling
-## For Geotechnical Modeling
+#### For Hydrogeological Modeling
+#### For Geotechnical Modeling
