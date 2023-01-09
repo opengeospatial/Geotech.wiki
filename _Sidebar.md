@@ -3,3 +3,9 @@
 - [Introduction to Book A, B and C](2-Geotechnics-is-simple-as-A,-B,--C)
 - [About Book A](Book-A-organization-and-components)
 - [About Book B](Book-B-organization-and-components)
+
+# Book A concepts
+- [SpatialSample](SpatialSample)
+- [Borehole](Borehole)
+- [TrialPit](TrialPit)
+- [MaterialSample](MaterialSample)
