@@ -12,7 +12,7 @@
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
 
-#### For the activity of observations and its results
+#### For the activity of observation and its results
 - [Observations & Measurements](Observation)
 - [ObservingProcedure](ObservingProcedure)
 
