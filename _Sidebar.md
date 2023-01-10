@@ -5,10 +5,20 @@
 
 # Book A concepts
 - [About Book A](Book-A-organization-and-components)
+
+#### Studied objects
 - [SpatialSample](SpatialSample)
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
+
+#### For the observation activity
+- [Observations & Measurements](Observation)
+- [ObservingProcedure](ObservingProcedure)
+
+#### For the sampling activity
+- [MaterialSample](MaterialSample)
+- [SamplingProcedure](SamplingProcedure)
 
 # Book B concepts
 - [About Book B](Book-B-organization-and-components)
