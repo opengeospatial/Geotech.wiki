@@ -17,8 +17,8 @@
 - [ObservingProcedure](ObservingProcedure)
 
 #### For the activity of sampling
-- [MaterialSample](MaterialSample)
 - [SamplingProcedure](SamplingProcedure)
+- [PreparationProcedure](PreparationProcedure)
 
 # Book B concepts
 - [About Book B](Book-B-organization-and-components)
