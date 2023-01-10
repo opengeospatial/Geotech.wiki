@@ -7,7 +7,6 @@
 - [About Book A](Book-A-organization-and-components)
 
 #### Studied objects
-- [SpatialSample](SpatialSample)
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
