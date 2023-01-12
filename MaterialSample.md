@@ -8,7 +8,7 @@ A MaterialSample is a physical, tangible Sample.
 |-|-|-|
 |OGC OMS|MaterialSample|A MaterialSample is a physical, tangible Sample.|
 |IFC 4.4+|MaterialSample|Same as OGC GeoSciML|
-|AGS|SAMP|Sample Reference Information|
+|AGS|SAMP|SAMP includes information for both the sample and the sampling activity|
 |DIGGS|Sample|A material sample, either solid, fluid, or gas that is obtained as a result of a sampling activity, for the purpose of observation and/or testing. This is a concrete representation of AbstractSample, which serves as the head of a substitution group for this and other sample specialties.|
 |DIGGS|TrialGroutBatch|A specialization of Sample that also contains properties describing the characteristics of a batch of grout developed for testing to determine a grout design mix.|
 |DIGGS|GroutBatch|A specialization of Sample that contains properties describing the characteristics of a batch of grout used for production purposes. This object must reference a DesignGroutMix object defined within the GroutingProgram feature.|
