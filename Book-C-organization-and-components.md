@@ -8,7 +8,7 @@ Remembering AFTES guidelines are tunnel focused, slight adaptation were adopted 
 
 # Concepts list
 
-The core of Book C is the GeotechSynthesisMode, which is a type of
+The core of Book C is the GeotechSynthesisModel, which is a type of
 - Geomodel: https://github.com/opengeospatial/Geotech/wiki/GeoModel
 
 That is is mainly composed of:
