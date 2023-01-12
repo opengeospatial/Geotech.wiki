@@ -7,7 +7,7 @@ A surface on a fluid body within a local or regional area, e.g. piezometric, pot
 |Data model|Concept name|Definition|
 |-|-|-|
 |OGC GWML2|FluidBodySurface|A surface on a fluid body within a local or regional area, e.g. piezometric, potentiometric, water table, salt wedge, etc.|
-|IFC 4.4+|FluidBodySurface|Same as OGC GWML2|
+|IFC 4.4+|PiezometricWaterLevel|Same as OGC GWML2|
 
 # Properties
 
