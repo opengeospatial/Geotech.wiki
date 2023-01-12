@@ -7,7 +7,7 @@ Sampling is an act applying a SamplingProcedure (https://github.com/opengeospati
 |Data model|Concept name|Definition|
 |-|-|-|
 |OGC OMS|Sampling|Sampling is an act applying a SamplingProcedure to create or transform one or more Sample(s).|
-|DIGGS|SamplingActivity|The action taken to obtain or produce a physical sample, although the activity may not produce a sample (eg. a core run that produces no recovery). This activity typically occurs at a location on a sampling feature, or could occur elsewhere (eg. a laboratory) in the case of test or blank samples, or can produce aggregate samples where the location of the samples produced have no meaning. All Sample features must refer to a SamplingActivity feature. |
+|DIGGS|SamplingActivity|The action taken to obtain or produce material samples even if the activity fails to produce a sample (eg. a core run that produces no recovery). The activity type must be specified, and indicates if the produced sample(s) are a result of collection at a sampling feature, sub-sampling, aggregation of two or more samples, or a sample created as a test or blank sample. All samples must refer to a SamplingActivity feature.|
 
 
 # Properties
