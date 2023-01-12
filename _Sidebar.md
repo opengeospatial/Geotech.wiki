@@ -1,7 +1,7 @@
 # Introduction
 - [Welcome](home)
 - [Conceptual model](Conceptual-model)
-- [Introduction to Book A, B and C](2-Geotechnics-is-simple-as-A,-B,--C)
+- [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
 # Book A concepts
 - [About Book A](Book-A-organization-and-components)
