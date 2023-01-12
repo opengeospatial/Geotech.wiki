@@ -51,11 +51,14 @@ Contributors from bSI include:
 - Rie Wada, Oyo Company
 
 ## AGS
-AGS is the association of geotechnical and geoenvironmental Specialists based in UK. In 1991, the AGS set up a method for transferring data between industry organizations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements. AGSi is an extension of AGS for the exchange of ground model and interpreted data in the ground domain.
+AGS is the Association of Geotechnical and Geoenvironmental Specialists, a UK based trade association established to improve the profile and quality of geotechnical and geoenvironmental engineering.
+In 1991, the AGS set up a method for transferring data between industry organizations. This is known to many simply as ‘AGS format’ or ‘AGS data format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements. 
+The AGS format has been improved and enhanced over the years and is now widely used in the UK. It has also been adopted and adapted for use in Hong Kong, Singapore, Australia, New Zealand and parts of the Middle East. 
+More recently, AGS has developed and released AGSi, a new data format for the exchange of ground model and interpreted data in the ground domain. Work is also being carried out on a new format for piling data. 
 
 Contributors from AGS include:
-- Neil Chadwick, AGS Data Management Working group
-- Tony Daly
+- Neil Chadwick, AGS Data Management Working Group
+- Tony Daly, AGS Data Management Working Group
 
 ## DIGGS
 
