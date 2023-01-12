@@ -6,7 +6,7 @@ A surface or a volume in which the mechanical behaviour and other design-relevan
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|IFC 4.4+|GeotechUnit|A surface or a volume in which the mechanical behaviour and other design-relevant characteristics are characterized using the same geotechnical parameters values. Several alternative classifications (=GeotechModels) can be required in a project for different design tasks.|
+|[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|GeotechUnit|A surface or a volume in which the mechanical behaviour and other design-relevant characteristics are characterized using the same geotechnical parameters values. Several alternative classifications (=GeotechModels) can be required in a project for different design tasks.|
 |OGC GeoSciML|GeotechUnit (as a GeologicUnit with Type = GeotechnicalUnit)|Same as IFC 4.4+|
 |DIGGS|GeoUnitObservation|A geotechnical unit defined within a project and generally identified by one or more characteristic physical or engineering properties.|
 
