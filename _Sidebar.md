@@ -16,6 +16,7 @@
 - [ObservingProcedure](ObservingProcedure)
 
 #### For the activity of sampling
+- [Sampling](Sampling)
 - [SamplingProcedure](SamplingProcedure)
 - [PreparationProcedure](PreparationProcedure)
 
