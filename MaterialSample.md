@@ -9,9 +9,14 @@ A MaterialSample is a physical, tangible Sample.
 |OGC OMS|MaterialSample|A MaterialSample is a physical, tangible Sample.|
 |IFC 4.4+|MaterialSample|Same as OGC GeoSciML|
 |AGS|SAMP|Sample Reference Information|
-|DIGGS|Sample|A material sample, either solid, fluid, or gas, that results from a sampling activity for the purpose of observation and/or testing.|
-|DIGGS|Specimen||
-
+|DIGGS|Sample|A material sample, either solid, fluid, or gas that is obtained as a result of a sampling activity, for the purpose of observation and/or testing. This is a concrete representation of AbstractSample, which serves as the head of a substitution group for this and other sample specialties.|
+|DIGGS|TrialGroutBatch|A specialization of Sample that also contains properties describing the characteristics of a batch of grout developed for testing to determine a grout design mix.|
+|DIGGS|GroutBatch|A specialization of Sample that contains properties describing the characteristics of a batch of grout used for production purposes. This object must reference a DesignGroutMix object defined within the GroutingProgram feature.|
+|DIGGS|AbstractSpecimen|AbstractSpecimen serves as the head of a substitution group for specimen specializations based on state or type: eg. soil, liquid, gas, rock. A specimen derives from one or more samples, is created as part of a test procedure, and exists only in the context of the test procedure that creates it.|
+|DIGGS|GroutSpecimen|A specialization of a specimen that describes the physical conditions of a grout or concrete sample subjected to testing.|
+|DIGGS|FluidSpecimen|A specialization of a specimen that describes the physical conditions of a fluid sample or samples subjected to testing.|
+|DIGGS|RockSpecimen|A specialization of a specimen that describes the physical conditions of a rock sample or samples subjected to testing.|
+|DIGGS|SoilSpecimen|A specialization of a specimen that describes the physical conditions of a soil sample or samples subjected to testing.|
 # Properties
 # FAQ
 ## What about Specimen?
