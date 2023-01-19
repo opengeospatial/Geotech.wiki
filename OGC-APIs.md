@@ -11,8 +11,6 @@ GeotechIE is proposing to rely on:
 - OGC SensorThings API for the provision of Observations, Measurements and Sampling description.
 - OGC API Features for the provision of observed features like Borehole, TrialPit, MaterialSample, but also interpreted featured like a GeologicUnit, Fault, HydrogeoUnit,  etc...
 
-Although those APIs have been assessed as suitable to implement the INSPIRE Directive. See https://doi.org/10.3390/geosciences8060221 for more details.
-
 ## OGC SensorThings API
 
 The OGC SensorThings API provides an open, geospatial-enabled and unified way to interconnect the Internet of Things (IoT) devices, data, and applications over the Web. At a high level the OGC SensorThings API provides two main functionalities and each function is handled by a part. The two parts are the Sensing part and the Tasking part. The Sensing part provides a standard way to manage and retrieve observations and metadata from heterogeneous IoT sensor systems. The Tasking part is planned as a future work activity and will be defined in a separate document as the Part II of the SensorThings API.
@@ -25,8 +23,12 @@ The OGC API Features specifies the fundamental API building blocks for interacti
 
 See https://ogcapi.ogc.org/features/ for more details.
 
-# OGCAPI4INSPIRE
+# OGCAPI & INSPIRE
 
+Both OGC SensorThingsAPI and OGC API Features have been assessed as suitable to implement the INSPIRE Directive.
 
+See:
+- The [Kotsev &al, 2018](https://www.semanticscholar.org/paper/Extending-INSPIRE-to-the-Internet-of-Things-through-Kotsev-Schleidt/6e578f99d221ee937c0ee91073e63d66fc7df888) publication about it.
+- Also additional materials are available at https://datacoveeu.github.io/API4INSPIRE
 
 
