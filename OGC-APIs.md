@@ -23,7 +23,7 @@ The OGC API Features specifies the fundamental API building blocks for interacti
 
 See https://ogcapi.ogc.org/features/ for more details.
 
-# OGCAPI & INSPIRE
+# OGC APIs & INSPIRE
 
 Both OGC SensorThingsAPI and OGC API Features have been assessed as suitable to implement the INSPIRE Directive.
 
