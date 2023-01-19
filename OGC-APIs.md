@@ -25,23 +25,7 @@ GeotechIE is proposing to rely on:
 - SensorThings API for the provision of Observations, Measurements and Sampling description.
 - OGC API Features for the provision of observed features like Borehole, TrialPit, MaterialSample, but also interpreted featured like a GeologicUnit, Fault, HydrogeoUnit,  etc...
 
-# Demonstration
-
-Those two OGC APIs have been successfully implemented for various use cases.
-A non exhaustive of implementations include:
-
-[Airy Austria](https://datacoveeu.github.io/API4INSPIRE/datanests/airy-austria.html)
-- Air Transport Network plus Meteorological Conditions
-- Air Quality via SensorThings
-- Compare and merge OGC API - Features and SensorThings API
-
-[Urban Data Plattform Hamburg](https://datacoveeu.github.io/API4INSPIRE/datanests/hamburg.html)
-- Lots of sensor and geo data on the bottom, cool applications on the top, and some juicy APIs in between.
-- One possible use-case here is combining the locations of the electro rollers with the road network data, i.e. determine the fastest route to a juicy burger.
-
-[Franco-Germanic Flows](https://datacoveeu.github.io/API4INSPIRE/datanests/franco-germanic-flow.html)
-- Cross-border Water data providing alternative perspectives on the Rhine
-- Various other complementary French data sources
+# OGCAPI4INSPIRE
 
 
 
