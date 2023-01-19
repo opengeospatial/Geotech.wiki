@@ -1,0 +1,34 @@
+# What are APIs?
+
+OGC API standards define modular API building blocks to spatially enable Web APIs in a consistent way.
+The OGC API family of standards is organized by resource type.
+
+See https://ogcapi.ogc.org/ for more details.
+
+# Which OGC APIs are you considering for geotechnics?
+
+## OGC SensorThings API
+
+The OGC SensorThings API provides an open, geospatial-enabled and unified way to interconnect the Internet of Things (IoT) devices, data, and applications over the Web. At a high level the OGC SensorThings API provides two main functionalities and each function is handled by a part. The two parts are the Sensing part and the Tasking part. The Sensing part provides a standard way to manage and retrieve observations and metadata from heterogeneous IoT sensor systems. The Tasking part is planned as a future work activity and will be defined in a separate document as the Part II of the SensorThings API.
+
+See https://ogcapi.ogc.org/sensorthings/ for more details.
+
+## OGC API Features
+
+The OGC API Features specifies the fundamental API building blocks for interacting with features. The spatial data community uses the term ‘feature’ for things in the real world that are of interest.
+
+See https://ogcapi.ogc.org/features/ for more details.
+
+# Which API for what?
+
+The main proposal of GeotechIE is to rely on:
+- SensorThings API for the provision of Observations, Measurements and Samples description.
+- OGC API Features for the provision of "proxies" elements like Boreholes, TrialPits, GeologicUnit, etc...
+
+# Demonstration
+
+Those two OGC APIs have been successfully implemented for various use cases.
+
+
+
+
