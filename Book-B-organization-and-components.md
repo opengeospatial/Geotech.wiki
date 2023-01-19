@@ -10,6 +10,7 @@ In their tentative to appreciate the environment of a projected infrastructure, 
 
 Models are built in order to reflect an understanding of this environment.
 
+Each book B ends with a register of uncertainties: what we know, what we do not know.
 
 # Concepts list
 
