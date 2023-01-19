@@ -22,8 +22,8 @@ See https://ogcapi.ogc.org/features/ for more details.
 # Which API for what?
 
 The main proposal of GeotechIE is to rely on:
-- SensorThings API for the provision of Observations, Measurements and Samples description.
-- OGC API Features for the provision of elements like Borehole, TrialPit, GeologicUnit, etc...
+- SensorThings API for the provision of Observations, Measurements and Sampling description.
+- OGC API Features for the provision of observed features like Borehole, TrialPit, MaterialSample, but also interpreted featured like a GeologicUnit, Fault, HydrogeoUnit,  etc...
 
 # Demonstration
 
