@@ -23,7 +23,7 @@ See https://ogcapi.ogc.org/features/ for more details.
 
 The main proposal of GeotechIE is to rely on:
 - SensorThings API for the provision of Observations, Measurements and Samples description.
-- OGC API Features for the provision of "proxies" elements like Boreholes, TrialPits, GeologicUnit, etc...
+- OGC API Features for the provision of elements like Borehole, TrialPit, GeologicUnit, etc...
 
 # Demonstration
 
