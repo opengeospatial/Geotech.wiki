@@ -7,6 +7,12 @@ See https://ogcapi.ogc.org/ for more details.
 
 # Which OGC APIs are you considering for geotechnics?
 
+GeotechIE is proposing to rely on:
+- SensorThings API for the provision of Observations, Measurements and Sampling description.
+- OGC API Features for the provision of observed features like Borehole, TrialPit, MaterialSample, but also interpreted featured like a GeologicUnit, Fault, HydrogeoUnit,  etc...
+
+Although those APIs have been assessed as suitable to implement the INSPIRE Directive. See https://doi.org/10.3390/geosciences8060221 for more details.
+
 ## OGC SensorThings API
 
 The OGC SensorThings API provides an open, geospatial-enabled and unified way to interconnect the Internet of Things (IoT) devices, data, and applications over the Web. At a high level the OGC SensorThings API provides two main functionalities and each function is handled by a part. The two parts are the Sensing part and the Tasking part. The Sensing part provides a standard way to manage and retrieve observations and metadata from heterogeneous IoT sensor systems. The Tasking part is planned as a future work activity and will be defined in a separate document as the Part II of the SensorThings API.
@@ -18,12 +24,6 @@ See https://ogcapi.ogc.org/sensorthings/ for more details.
 The OGC API Features specifies the fundamental API building blocks for interacting with features. The spatial data community uses the term ‘feature’ for things in the real world that are of interest.
 
 See https://ogcapi.ogc.org/features/ for more details.
-
-# Which API for what?
-
-GeotechIE is proposing to rely on:
-- SensorThings API for the provision of Observations, Measurements and Sampling description.
-- OGC API Features for the provision of observed features like Borehole, TrialPit, MaterialSample, but also interpreted featured like a GeologicUnit, Fault, HydrogeoUnit,  etc...
 
 # OGCAPI4INSPIRE
 
