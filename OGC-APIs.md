@@ -1,4 +1,4 @@
-# What are APIs?
+# What are OGC APIs?
 
 OGC API standards define modular API building blocks to spatially enable Web APIs in a consistent way.
 The OGC API family of standards is organized by resource type.
