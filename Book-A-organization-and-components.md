@@ -1,6 +1,6 @@
 # Principles
 
-The main idea of the Book A phasis is to collect factual data and express their content.
+The main idea of the Book A phasis is to collect factual data and express their content. In the Book A, we will find all the documents produced in the past on the studied area (geological maps, collection of geologists, etc.). Generally, it is necessary to complete these elements with specific investigations.
 
 ## Acts
 
