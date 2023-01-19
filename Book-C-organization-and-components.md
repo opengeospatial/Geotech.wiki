@@ -1,11 +1,14 @@
 # Definition
 
 Book C starts with a detailed description of the feedback (in civil engineering terms) from prior structures built near or adjacent to similar terrain.
+
 Book C then goes on to summarize the decisive elements – among all those set out in Books B – that have dictated the foundational design choices. 
+
 Book C also details the recommended execution methods for each part of the structure 
 ‘Book C’ should also include details of the overall strategy suggested by the project manager for all matters relating to excavated materials 
 A specific chapter should be devoted to neighbouring structures 
 Lastly, Book C should present a broad overview of the monitoring methods.
+
 Book C end with the Risk register resulting from the intersection between the uncertainties listed in Book B and the envisaged construction methods.
 
 # Application
