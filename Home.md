@@ -2,7 +2,7 @@
 
 This wiki provide an overview of the vision that is built in this Interoperability Experiment.
 
-**Please notice this is a work and progress and adjustments may happen.**
+**Please notice this is a work and progress and adjustments are very prone to happen.**
 
 Most pages of this wiki are associated to a GitHub issue that you can use for providing feedback.
 
