@@ -1,9 +1,12 @@
 # Introduction
 - [Welcome](home)
-- [Conceptual model](Conceptual-model)
+- [About the conceptual model](Conceptual-model)
+- [About the use of OGC APIs](OGC-APIs)
+
+# Conceptual model
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
-# Book A concepts
+## Book A concepts
 - [About Book A](Book-A-organization-and-components)
 
 #### Studied objects
@@ -20,7 +23,7 @@
 - [SamplingProcedure](SamplingProcedure)
 - [PreparationProcedure](PreparationProcedure)
 
-# Book B concepts
+## Book B concepts
 - [About Book B](Book-B-organization-and-components)
 - [Geomodel](Geomodel)
 #### For Geological Modeling
@@ -37,5 +40,5 @@
 - [GeotechUnit](GeotechUnit)
 - [DiscreteDiscontinuity](DiscreteDiscontinuity)
 
-# Book C concepts
+## Book C concepts
 - [About Book C](Book-C-organization-and-components)
