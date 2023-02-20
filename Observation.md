@@ -2,7 +2,7 @@
 
 An observation is an act associated with a discrete time instant or period through which a number, term or other symbol is assigned to a characteristic. This act involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. The result of an observation is an estimate of the value of a property of some feature; an observation is a property-value-provider for a feature-of-interest. Use of a common model allows observation data using different procedures to be combined unambiguously.
 
-In conventional measurement theory (e.g.[12], [15], [16], [17], [19], [24]) the term “measurement” is used. However, a distinction between measurement and category-observation has been adopted in more recent work[13], [18], [25] so the term “observation” is used here for the general concept. “Measurement” may be reserved for cases where the result is a numerical quantity.
+In conventional measurement theory the term “measurement” is used. However, a distinction between measurement and category-observation has been adopted in more recent work so the term “observation” is used here for the general concept. “Measurement” may be reserved for cases where the result is a numerical quantity.
 
 The observation itself is also a feature, since it has properties and identity.
 Observation details are important for data discovery and for data quality estimation.
