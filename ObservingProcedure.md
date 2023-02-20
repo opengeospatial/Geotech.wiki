@@ -2,6 +2,10 @@
 
 Description of steps performed in order to determine the value of an observableProperty by an Observer.
 
+# A typology of ObservingProcedure
+
+- In-situ and remote observing procedure: the observation is made on the field, either directly or remotely.
+- Ex-situ observing procedure: a sample is collected on the field and studied in a different place, generally a laboratory. 
 
 # Realizations
 
