@@ -9,7 +9,7 @@
 ### Book A concepts
 - [About Book A](Book-A-organization-and-components)
 
-#### Studied objects
+#### Studied objects (Sampling Features)
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
 - [MaterialSample](MaterialSample)
