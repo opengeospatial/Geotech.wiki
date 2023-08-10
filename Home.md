@@ -27,7 +27,7 @@ On the OGC side, this project is identified as the main contributor to leverage 
 # Geotech IE deliverables
 
 - Conceptual model (Work in Progress): https://github.com/opengeospatial/Geotech/wiki/1-Conceptual-model
-- Guidance for the use of OGC APIs (TBD)
+- Guidance for the use of OGC APIs (TBD): https://github.com/opengeospatial/Geotech/wiki/OGC-APIs
 - Guidance for the display of geotech information in software (TBD)
 
 
