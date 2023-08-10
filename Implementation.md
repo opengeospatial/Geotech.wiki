@@ -12,6 +12,16 @@ As a reknown solution to expose observations & measurements on the web, it was d
 
 ## Which geotech data were considered?
 
+This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
+
+The study mainly focused on in-situ tests, including:
+- Cone Penetration Test (CPT),
+- Standard Penetration Test (SPT),
+- Menard Pressuremeter Test.
+
+It also addresses laborartory tests, including discussions about:
+- Aterberg limit test.
+
 ## How should I map my geotech data to the STA data model?
 
 **Test (geotechnical in-situ)**
