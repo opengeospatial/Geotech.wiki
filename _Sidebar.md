@@ -44,4 +44,4 @@
 - [About Book C](Book-C-organization-and-components)
 
 # API for Geotech
-- [OGC APIs](OGC-APIs)
+- [About OGC APIs](OGC-APIs)
