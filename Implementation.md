@@ -24,6 +24,12 @@ It also addresses laborartory tests, including discussions about:
 
 ## How should I map my geotech data to the STA data model?
 
+### SensorThingsAPI data model versus O&M data model
+
+
+
+### Finally
+
 **Test (geotechnical in-situ)**
 
 Act (Sensor) carried out as part of a (Project)
