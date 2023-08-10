@@ -8,8 +8,6 @@ In data modeling, this means tools and technical solutions are provided in order
 
 GeotechIE identified the OGC SensorThingsAPI as relevant to deliver some geotechnical data.
 
-As a reknown solution to expose observations & measurements on the web, it was decided to study this standard for the geotech observations.
-
 ## Which geotech data were considered?
 
 This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
