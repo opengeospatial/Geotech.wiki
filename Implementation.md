@@ -18,6 +18,10 @@ As a reknown solution to expose observations & measurements on the web, it was d
 
 ## What is FROST?
 
+The FRaunhofer Opensource SensorThings-Server (FROST) is an implementation of the [OGC SensorThings API](https://github.com/opengeospatial/sensorthings).
+
+More details here: https://github.com/FraunhoferIOSB/FROST-Server
+
 ## Can I test / download it?
 
 Yes: https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/
