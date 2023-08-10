@@ -1,6 +1,8 @@
-# STA for Geotech
-
 GeotechIE identified the OGC SensorThingsAPI as relevant to deliver some geotechnical data.
+
+A study was made on how to map geotech data to the OGC SensorThingsAPI.
+
+Several adjustements to OGC SensorThingsAPI were also proposed a nice fit then an implementation was made.
 
 ## Which geotech data were considered?
 
