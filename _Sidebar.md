@@ -42,6 +42,3 @@
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
-
-# API for Geotech
-- [About OGC APIs](OGC-APIs)
