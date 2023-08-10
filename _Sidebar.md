@@ -46,4 +46,4 @@
 # Implementation
 
 - [About the use of OGC APIs](OGC-APIs)
-- [API for geotech investigations](STA4Geotech)
+- [API for geotech investigations](STA-for-Geotech)
