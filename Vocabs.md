@@ -2,6 +2,16 @@
 
 Controled vocabularies enable to standardize geotech data description.
 
+Geotech recommended to rely on it for:
+
+- ObservingProcedure
+- SensorType
+
+
+# Registries
+
+Several registries already exist and may help you to describe the test you made.
+
 ## BRGM GeoScience Linked Data Registry
 
 https://data.geoscience.fr/ncl/?lang=en
