@@ -14,7 +14,7 @@ As a reknown solution to expose observations & measurements on the web, it was d
 ## How should I map my geotech data to the STA data model?
 
 
-# It works! FROST for Geotech: an implementation of STA for Geotech
+# FROST for Geotech: an implementation of STA for Geotech
 
 ## What is FROST?
 
