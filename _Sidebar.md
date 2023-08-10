@@ -2,7 +2,6 @@
 - [Welcome](home)
 - [About the conceptual model](Conceptual-model)
 - [About implementation](Implementation)
-- [About the use of OGC APIs](OGC-APIs)
 
 # Conceptual model
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
@@ -43,3 +42,8 @@
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
+
+# Implementation
+
+- [About the use of OGC APIs](OGC-APIs)
+- [API for geotech investigations](STA4Geotech)
