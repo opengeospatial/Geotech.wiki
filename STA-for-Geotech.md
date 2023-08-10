@@ -4,6 +4,8 @@ A study was made on how to map geotech data to the OGC SensorThingsAPI.
 
 Several adjustements to OGC SensorThingsAPI were also proposed a nice fit then an implementation was made.
 
+# Context
+
 ## Which geotech data were considered?
 
 This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
