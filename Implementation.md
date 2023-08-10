@@ -23,7 +23,7 @@ Associated with a borehole (BhCollarThing) that follows a trajectory (BhTrajecto
 
 Obtained during a test (Sensor)
 
-A parameter value (ObservedProperty) measured at a given location (FeatureOfInterest)
+One or more parameter value(s) (ObservedProperty) measured at a given location (FeatureOfInterest)
 
 These given locations are defined by sampling (BhSampling) along the trajectory (BhTrajectoryThing)
 
