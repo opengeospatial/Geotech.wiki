@@ -13,6 +13,15 @@ As a reknown solution to expose observations & measurements on the web, it was d
 
 ## How should I map my geotech data to the STA data model?
 
+**Test (geotechnical in-situ)**
+Act (Sensor) carried out as part of a (Project)
+Associated with a borehole (BhCollarThing) that follows a trajectory (BhTrajectoryThing)
+
+**Observation / observation group**
+Obtained during a test (Sensor)
+A parameter value (ObservedProperty) measured at a given location (FeatureOfInterest)
+These given locations are defined by sampling (BhSampling) along the trajectory (BhTrajectoryThing)
+
 
 # FROST for Geotech: an implementation of STA for Geotech
 
