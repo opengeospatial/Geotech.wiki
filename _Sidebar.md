@@ -47,3 +47,4 @@
 
 - [About the use of OGC APIs](OGC-APIs)
 - [API for geotech investigations](STA-for-Geotech)
+- [Geotech vocabularies and codelists](Vocabs)
