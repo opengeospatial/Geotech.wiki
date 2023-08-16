@@ -14,7 +14,7 @@ For those who are familiar with ISO 19156 (aka OGC OMS), you will find those dat
 
 The main difference rely in the fact that STA introduce the DataStream concept as a way to group observations that "come together".
 
-The is very common with repeated measures like timeseries, or measurements made along a trajectory. The datastream enable to group those observations and avoid repeating parameters that remain unchanged like the Sensor or Observed Property.
+This is very common with repeated measures like timeseries, or measurements made along a trajectory. The datastream enable to group those observations and avoid repeating parameters that remain unchanged like the Sensor or Observed Property.
 
 Going further with a video: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
