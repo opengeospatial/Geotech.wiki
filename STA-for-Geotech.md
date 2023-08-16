@@ -12,7 +12,7 @@ Here is a diagram showing the different classes from OGC SensorThings API Part 1
 
 For those who are familiar with ISO 19156 (aka OGC OMS), you will find those data models have a lot in common.
 
-The main class to consider is the Observation that enables to declare the result that was obtained at a specific date, location, following a particular procedure. The ObservedProperty, Sensor, Thing and FeatureOfInterest enable to characterize those parameters and also help to specify that several observations may have those same parameters.
+The main class to consider is the Observation that enables to declare the result that was obtained at a specific date, location, following a particular procedure. The ObservedProperty, Sensor, Thing and FeatureOfInterest enable to characterize those parameters.
 
 The main difference with OMS rely in the fact that STA introduce the DataStream concept as a way to group observations that "come together".
 
