@@ -2,7 +2,7 @@ GeotechIE identified the OGC SensorThingsAPI as relevant to deliver some geotech
 
 A study was made on how to map geotech data to the OGC SensorThingsAPI.
 
-Several adjustements to OGC SensorThingsAPI were also proposed a nice fit then an implementation was made.
+Several adjustements to OGC SensorThingsAPI were also proposed then an implementation was made.
 
 # Context
 
