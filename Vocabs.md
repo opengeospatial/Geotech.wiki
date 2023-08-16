@@ -1,11 +1,11 @@
 # Semantics for geotech
 
-Controled vocabularies enable to standardize geotech data description.
+Controled vocabularies are a key component of interoperability to ensure each terms are non ambiguous.
 
-Geotech recommended to rely on it for:
-
-- ObservingProcedure
-- SensorType
+In geotechnics, multiple controled vocabularies can be set. This includes:
+- Procedure: this is to indicate a particular method or technic that have been applied to get a result,
+- Observable Property: this is to indicate which parameter was measured or observed,
+- Units of measurements: this is to characterize the (generally numerical) value that come with the result.
 
 
 # Registries
