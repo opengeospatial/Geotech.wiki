@@ -22,11 +22,14 @@ Going further with a video: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
 Going further with the OGC Specs: https://docs.ogc.org/is/18-088/18-088.html 
 
-## Data model
-
 # Extending STA for Geotech
 
-## Extended data model
+As you can see on the data model, thanks to the DataStream concept, STA suits pretty well use cases where repeated observations and measurements are made.
+
+The support of timeseries is native and is the essence of STA. When it comes to address measurements along a trajectory, one can see it as very close to a timeserie, except the variable is space and not time.
+
+In practice, measurements along a trajectory are a timeserie because the results are obtained one after the other. The difference here is that the time parameter is not taken into account and the location prefered to it.
+
 
 ## Which geotech data were considered?
 
