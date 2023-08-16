@@ -30,26 +30,12 @@ The support of timeseries is native and is the essence of STA. When it comes to 
 
 In practice, measurements along a trajectory are a timeserie because the results are obtained one after the other. The difference here is that the time parameter is are not recorded or taken into account and the location parameter is prefered to identify each measurement.
 
+## Extended data model
 
-## Which geotech data were considered?
-
-This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
-
-The study mainly focused on in-situ tests, including:
-- Cone Penetration Test (CPT),
-- Standard Penetration Test (SPT),
-- Menard Pressuremeter Test.
-
-It also addresses laborartory tests, including discussions about:
-- Aterberg limit test.
-
-## How should I map my geotech data to the STA data model?
-
-### SensorThingsAPI data model versus O&M data model
 
 
 
-### Finally
+## How should I map my geotech data to the STA data model?
 
 **Test (geotechnical in-situ)**
 
@@ -73,6 +59,18 @@ These given locations are defined by sampling (BhSampling) along the trajectory 
 The FRaunhofer Opensource SensorThings-Server (FROST) is an implementation of the [OGC SensorThings API](https://github.com/opengeospatial/sensorthings).
 
 More details here: https://github.com/FraunhoferIOSB/FROST-Server
+
+## Which geotech data were considered?
+
+This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
+
+The study mainly focused on in-situ tests, including:
+- Cone Penetration Test (CPT),
+- Standard Penetration Test (SPT),
+- Menard Pressuremeter Test.
+
+It also addresses laborartory tests, including discussions about:
+- Aterberg limit test.
 
 ## Can I test / download it?
 
