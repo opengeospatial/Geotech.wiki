@@ -32,6 +32,7 @@ In practice, measurements along a trajectory are a timeserie because the results
 
 ## Extended data model
 
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/138676d1-8d9a-4694-92eb-c6e006092f79)
 
 
 
