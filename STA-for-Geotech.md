@@ -28,7 +28,7 @@ As you can see on the data model, thanks to the DataStream concept, STA suits pr
 
 The support of timeseries is native and is the essence of STA. When it comes to address measurements along a trajectory, one can see it as very close to a timeserie, except the variable is space and not time.
 
-In practice, measurements along a trajectory are a timeserie because the results are obtained one after the other. The difference here is that the time parameter is not taken into account and the location prefered to it.
+In practice, measurements along a trajectory are a timeserie because the results are obtained one after the other. The difference here is that the time parameter is are not recorded or taken into account and the location parameter is prefered to identify each measurement.
 
 
 ## Which geotech data were considered?
