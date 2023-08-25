@@ -1,6 +1,5 @@
 # Introduction
 - [Welcome](home)
-- [About the domain requirements](Domain-requirements)
 - [About the conceptual model](Conceptual-model)
 - [About implementation](Implementation)
 
