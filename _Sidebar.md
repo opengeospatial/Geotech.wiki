@@ -17,7 +17,8 @@
 
 #### For the activity of observation and its results
 - [Observations & Measurements](Observation)
-- [ObservingProcedure](ObservingProcedure)
+- [Methods and Procedures in geotech](ObservingProcedure)
+- [Observable Properties in geotech](ObservableProperties)
 
 #### For the activity of sampling
 - [Sampling](Sampling)
