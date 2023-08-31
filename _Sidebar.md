@@ -9,6 +9,7 @@
 
 ### Book A concepts
 - [About Book A](Book-A-organization-and-components)
+- [Geotech tests and observations](GeotechInvestigations)
 
 #### Studied objects (Sampling Features)
 - [Borehole](Borehole)
@@ -16,7 +17,7 @@
 - [MaterialSample](MaterialSample)
 
 #### For the activity of observation and its results
-- [Observations & Measurements](Observation)
+- [Observations](Observation)
 - [Methods and Procedures in geotech](ObservingProcedure)
 - [Observable Properties in geotech](ObservableProperties)
 
