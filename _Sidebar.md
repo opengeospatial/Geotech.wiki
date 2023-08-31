@@ -4,7 +4,7 @@
 - [About the conceptual model](Conceptual-model)
 - [About implementation](Implementation)
 
-# Domain requirements and Conceptual model
+# Conceptual model
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
 ### Book A concepts
