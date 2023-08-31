@@ -23,5 +23,5 @@ Codelist for Observable Properties: https://data.geoscience.fr/ncl/ObsProp?lang=
 
 ## GeoScience EU Registry
 
-https://data.geoscience.earth/
+https://data.geoscience.earth/ncl/
 
