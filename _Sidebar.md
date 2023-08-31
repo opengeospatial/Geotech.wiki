@@ -9,7 +9,6 @@
 
 ### Book A concepts
 - [About Book A](Book-A-organization-and-components)
-- [Geotech tests and observations](GeotechInvestigations)
 
 #### Studied objects (Sampling Features)
 - [Borehole](Borehole)
