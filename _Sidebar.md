@@ -1,5 +1,6 @@
 # Introduction
 - [Welcome](home)
+- [Participants](Participants)
 - [About the conceptual model](Conceptual-model)
 - [About implementation](Implementation)
 
