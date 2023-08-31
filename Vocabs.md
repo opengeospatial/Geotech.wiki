@@ -19,3 +19,9 @@ https://data.geoscience.fr/ncl/?lang=en
 Codelist for Methods: https://data.geoscience.fr/ncl/Proc?lang=en
 
 Codelist for Observable Properties: https://data.geoscience.fr/ncl/ObsProp?lang=en
+
+
+## GeoScience EU Registry
+
+https://data.geoscience.earth/
+
