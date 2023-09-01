@@ -1,10 +1,9 @@
 # Introduction
 - [Welcome](home)
 - [Participants](Participants)
-- [About the conceptual model](Conceptual-model)
-- [About implementation](Implementation)
 
 # Conceptual model
+- [About the conceptual model](Conceptual-model)
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
 ### Book A concepts
@@ -46,7 +45,7 @@
 - [About Book C](Book-C-organization-and-components)
 
 # Implementation
-
+- [About implementation](Implementation)
 - [About the use of OGC APIs](OGC-APIs)
 - [API for geotech investigations](STA-for-Geotech)
 - [Geotech vocabularies and codelists](Vocabs)
