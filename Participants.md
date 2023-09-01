@@ -11,6 +11,8 @@ GeoSciML. The geoscience standards also rely on the ISO19156 standard that is a 
 Contributors from OGC include:
 - Scott Simmons, OGC Chief Standards Officer
 - Mickael Beaufils, GeoScienceDWG Chairman, GeotechIE Leader, BRGM
+- Kathi Schleidt, OMS SWG co-chair, DataCove
+- Hylke van der Schaaf, SensorThingsAPI SWG co-chair, Fraunhofer IOSB
 
 ## buildingSmart International
 
