@@ -1,6 +1,14 @@
 # Observable Properties
 
 
+# Realizations
+
+|Source|Type|Link|Definition|
+|-|-|-|-|
+|BRGM|Registry|https://data.geoscience.fr/ncl/ObsProp|This register contains the observable properties.|
+|DIGGS||||
+
+
 # A non-exhaustive list of ObservingProcedure for geotechnics includes
 
 Name | Definition EN | Definition FR
