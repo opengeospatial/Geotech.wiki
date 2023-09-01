@@ -1,6 +1,8 @@
 # Observable Properties
 
 
+# A non-exhaustive list of ObservingProcedure for geotechnics includes
+
 Name | Definition EN | Definition FR
 -- | -- | --
 Natural water content | Ratio   of the mass of free water to the mass of dry soil | Rapport   de la masse d'eau sur la masse sèche
