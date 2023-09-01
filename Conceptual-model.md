@@ -45,6 +45,9 @@ The mapping that is described in those pages is based on this discussed proposal
 
 ## AGS 4.1
 
+.ags is a text file format used to transfer data reliably, between organisations in the site investigation industry, independent of software, hardware or operating system.
+
+In 1991, the AGS set up a method for transferring data between industry organisations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements.
 
 ## DIGGS 2.5.a
 
