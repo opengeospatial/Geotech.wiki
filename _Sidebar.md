@@ -46,6 +46,11 @@
 
 # Implementation
 - [About implementation](Implementation)
-- [About the use of OGC APIs](OGC-APIs)
-- [API for geotech investigations](STA-for-Geotech)
+- [About OGC APIs](OGC-APIs)
+
+### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
+
+### Exposing geotech investigation data with OGC SensorThings API
+- [About STA](STA-for-Geotech)
+- [Mapping AGS and DIGGS to STA](Mapping)
