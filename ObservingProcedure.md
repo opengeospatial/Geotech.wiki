@@ -68,53 +68,164 @@ td
 .xl67
 	{color:red;
 	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl68
+	{color:red;
+	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:none;
 	border-bottom:.5pt solid windowtext;
 	border-left:none;
 	white-space:normal;}
-.xl68
+.xl69
+	{font-weight:700;}
+.xl70
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl71
+	{font-weight:700;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl72
 	{color:windowtext;
 	border:.5pt solid black;}
-.xl69
+.xl73
+	{font-weight:700;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl74
+	{font-weight:700;
+	text-align:center;
+	background:#00B0F0;
+	mso-pattern:black none;}
+.xl75
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl76
+	{color:windowtext;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl77
 	{color:windowtext;
 	vertical-align:middle;
 	border:.5pt solid black;}
-.xl70
+.xl78
+	{vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;
+	white-space:normal;}
+.xl79
+	{font-weight:700;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl80
+	{vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl81
+	{vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl82
 	{color:windowtext;
 	vertical-align:middle;
 	border-top:none;
 	border-right:.5pt solid black;
 	border-bottom:.5pt solid black;
 	border-left:.5pt solid black;}
-.xl71
+.xl83
+	{vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:none;
+	white-space:normal;}
+.xl84
 	{color:windowtext;
 	vertical-align:middle;
 	border-top:.5pt solid black;
 	border-right:none;
 	border-bottom:.5pt solid black;
 	border-left:.5pt solid black;}
-.xl72
+.xl85
+	{color:windowtext;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;}
+.xl86
+	{font-weight:700;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:none;}
+.xl87
 	{color:windowtext;
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:none;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;}
-.xl73
+.xl88
+	{color:windowtext;
+	vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;}
+.xl89
 	{color:red;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl74
+.xl90
+	{font-weight:700;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:white;
+	mso-pattern:black none;}
+.xl91
 	{color:windowtext;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:black none;}
-.xl75
+.xl92
+	{color:windowtext;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl93
+	{vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl94
 	{color:windowtext;
 	vertical-align:middle;
 	border-top:none;
@@ -123,7 +234,7 @@ td
 	border-left:.5pt solid black;
 	background:white;
 	mso-pattern:black none;}
-.xl76
+.xl95
 	{color:red;
 	vertical-align:middle;
 	border-top:none;
@@ -133,13 +244,22 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl77
+.xl96
+	{vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl97
 	{color:windowtext;
 	vertical-align:middle;
 	border:.5pt solid black;
 	background:white;
 	mso-pattern:black none;}
-.xl78
+.xl98
 	{color:red;
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
@@ -148,6 +268,40 @@ td
 	border-left:none;
 	background:white;
 	mso-pattern:black none;
+	white-space:normal;}
+.xl99
+	{vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl100
+	{color:windowtext;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;
+	background:white;
+	mso-pattern:black none;}
+.xl101
+	{color:red;
+	font-weight:700;
+	border:.5pt solid windowtext;}
+.xl102
+	{color:windowtext;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl103
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
 </style>
@@ -157,19 +311,27 @@ td
 
 
 
-Pr1 | Numérique | MPa
--- | -- | --
-Pr15 | Numérique | MPa
-Pr30 | Numérique | MPa
-Pr60 | Numérique | MPa
-Vr1 | Numérique | cm3
-Vr15 | Numérique | cm3
-Vr30 | Numérique | cm3
-Vr60 | Numérique | cm3
-P | Numérique | MPa
-V | Numérique | cm3
-mi | Numérique | cm3/MPa
-DeltaV(60-30) | Numérique | cm3
+ObsPressioBrut |  
+-- | --
+AttributeName | Type champ | Unité de ref | Liste unités possibles | AttributeDefinition | Commentaire
+Id | Numérique |   |   |   |  
+IdBorehole | Numérique |   |   |   |  
+NumPressio | Numérique |   |   |   |  
+NumPalier | Numérique | - |   | Numéro de palier |  
+Date | Timestamp | - |   | Date et heure de réalisation du palier |  
+NbPalier | Numérique | - |   | Nombre de paliers dans l'essai |  
+Pr1 | Numérique | MPa | Mpa, Bars, Kpa | Pression   appliquée au terrain à t = 1s | pour   chaque palier n de pression (de n = 1 à NbPalier)
+Pr15 | Numérique | MPa | Mpa, Bars, Kpa | Pression appliquée au terrain à   t = 15s
+Pr30 | Numérique | MPa | Mpa, Bars, Kpa | Pression   appliquée au terrain à t = 30s
+Pr60 | Numérique | MPa | Mpa, Bars, Kpa | Pression   appliquée au terrain à t = 60s
+Vr1 | Numérique | cm3 | cm3 | Volume injecté   dans la sonde à t = 1 s
+Vr15 | Numérique | cm3 | cm3 | Volume injecté   dans la sonde à t = 15 s
+Vr30 | Numérique | cm3 | cm3 | Volume injecté   dans la sonde à t = 30 s
+Vr60 | Numérique | cm3 | cm3 | Volume injecté   dans la sonde à t = 60 s
+P | Numérique | MPa | Mpa, Bars, Kpa | pression   corrigée appliquée au terrain (correction due à la dilatation propre et à   l'étalonnage de la sonde)
+V | Numérique | cm3 | cm3 | Volume injecté   corrigé à t = 60 s (correction due à la dilatation propre et à l'étalonnage   de la sonde)
+mi | Numérique | cm3/MPa | cm3/MPa, cm3/Bars,   cm3/KPa | pente du segment   de ligne droite entre le palier n et n+1
+DeltaV(60-30) | Numérique | cm3 | cm3 | Fluage   (variation de volume injecté entre 30 et 60s, au cours du palier)
 
 
 
