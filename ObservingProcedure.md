@@ -127,12 +127,6 @@ Piezometric   level | Upper   level of the static liquid column that balances th
 
 
 
-</body>
-
-</html>
-
-
-
  - Particle size distribution'@en\|'Analyse granulométrique'@fr
 
  - Cone penetration test'@en\|'Essai de pénétration statique au cône'@fr
