@@ -11,7 +11,7 @@ A quality (property, characteristic) of the feature-of-interest that can be obse
 |DIGGS||||
 
 
-# A non-exhaustive list of ObservingProcedure for geotechnics includes
+# A non-exhaustive list of Observable Properties for geotechnics includes
 
 Name | Definition EN | Definition FR
 -- | -- | --
