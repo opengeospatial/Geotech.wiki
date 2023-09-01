@@ -1,4 +1,6 @@
-# Observable Properties
+# What is an Observable Property?
+
+A quality (property, characteristic) of the feature-of-interest that can be observed.
 
 
 # Realizations
