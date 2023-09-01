@@ -12,5 +12,4 @@ We here distinguish the capacity of exposing:
 
 - observations, measurements and features description.
 
-
 GeotechIE propose to experiment some OGC APIs to provide geotech data: https://github.com/opengeospatial/Geotech/wiki/OGC-APIs
