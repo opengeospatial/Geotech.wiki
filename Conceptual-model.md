@@ -49,6 +49,8 @@ The mapping that is described in those pages is based on this discussed proposal
 
 In 1991, the AGS set up a method for transferring data between industry organisations. This is known to many simply as ‘AGS Format’ or ‘AGS Data Format’ and provides a standard way to transfer ground investigation, laboratory testing and monitoring data between the contributing parties of a project which involves geotechnical or geoenvironmental elements.
 
+More details here: https://www.ags.org.uk/data-format/ags4-data-format/ags-4-1/
+
 ## DIGGS 2.5.a
 
 
