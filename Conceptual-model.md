@@ -53,4 +53,5 @@ More details here: https://www.ags.org.uk/data-format/ags4-data-format/ags-4-1/
 
 ## DIGGS 2.5.a
 
+More details here: https://www.geoinstitute.org/special-projects/diggs/schema-tools
 
