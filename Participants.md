@@ -1,5 +1,8 @@
 # Participating standard communities
 
+This GeotechIE project is operated thanks to the collaboration of people from multiple communities.
+
+
 ## Open Geospatial Consortium
 
 OGC is an international industry consortium participating in a consensus process to develop publicly available interface standards. The geoscience standards, especially GeoSciML have been designed jointly with CGI-IUGS, giving them the status of reference standards for geology. Efforts from OGC have also been made to extend those standards to address the topic of hydrogeology. The result was the standard GroundwaterML2 that is an extension of 
