@@ -46,6 +46,11 @@
 
 # Implementation
 - [About implementation](Implementation)
+- [Borehole Data Model](https://github.com/opengeospatial/Geotech/wiki/Borehole-Data-Model)
+  - [Bringing OMS (ISO 19156) and Linear Referencing (ISO 19148) together](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
+  - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
+  - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
+  - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 - [About OGC APIs](OGC-APIs)
 
 ### Vocabulary and codelist for geotech
