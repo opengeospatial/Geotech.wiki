@@ -7,6 +7,9 @@ In the example provided with 19148, a wildlife fence is located at a specific po
 
 ![Figure E.1 Feature event example](https://info.datacove.eu/GeoTech/Figure%20E.1%20Feature%20event%20example.png "Figure E.1 Feature event example")
 
+![Figure E 1 Feature event example](https://github.com/opengeospatial/Geotech/assets/11915304/f8801e18-aa42-4b8f-a607-1db76a48287c  "Figure E.1 Feature event example")
+
+
 In a first step, the same structure was used, but the classes from the example were replaced by examples relating to boreholes and sampling a segment of this borehole. In addition, where relevant, Interfaces from the OMS model were added, in order to show the alignment between the interfaces from Linear Referencing with those from OMS.
 Class replacements were as follows:
 - FT Road: BH_Trajectory
