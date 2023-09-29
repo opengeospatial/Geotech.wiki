@@ -1,8 +1,8 @@
 # STA Borehole Model
 Based on the Conceptual Borehole Model, a physical STA-based model has been derived. In the diagram below, you see both the core STA data model as well as the various extensions proposed for the GeoTech IE.
 
-![Borehole_STA](uploads/d51c2311a3366a37144c8c16844df5c7/Borehole_STA.png)
+![Borehole_STA](https://github.com/opengeospatial/Geotech/assets/11915304/5e0fe711-745e-4ba1-a8f6-ed7c0ec09b62)
 
 In order to understand how this physical model has been created from the Conceptual Borehole Model, the following diagram sets the STA classes into their conceptual context, indicating which STA classes realize which classes from the Conceptual Borehole Model.
 
-![Borehole_STA_Complete](uploads/d79464f3f742b83188397353436c0bf6/Borehole_STA_Complete.png)
+![Borehole_STA_Complete](https://github.com/opengeospatial/Geotech/assets/11915304/579af5ce-fa66-4021-a8d9-d66b0ed0dca1)
