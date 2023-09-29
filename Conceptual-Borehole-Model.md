@@ -18,11 +18,11 @@ _Note 2: Point and Segment FoIs are sampled from the BH_Trajectory, not the enti
 
 In addition, the diagram below still shows the dataTypes providing the EventLocation, namely AtLocation and FromToLocation. However, the relevant attributes have already been shifted to the BH_Point and BH_Segment featureTypes respectively, valid due to 1:1 associations between these types.
 
-![BoreholeSampling](uploads/339c415bbafe5ef475d9faf78f46935e/BoreholeSampling.png)
+![BoreholeSampling](https://github.com/opengeospatial/Geotech/assets/11915304/ff8f114d-eb97-4e52-b040-71bcbdec89bd)
 
 ## Conceptual Borehole Model with Interfaces
 In addition, we provide the same image including the relevant interfaces from the Linear Referencing and OMS Standards.
-![BoreholeSampling_w._Interfaces](uploads/522c54ecab86d1b9f03b1ff33e62e92b/BoreholeSampling_w._Interfaces.png)
+![BoreholeSampling w  Interfaces](https://github.com/opengeospatial/Geotech/assets/11915304/01cb8929-3b38-464d-aed5-a7360cec306e)
 
 # Conceptual Borehole Model with all Sampling Classes
 In order to provide detailed information on how the Samples have been created, as well as any additional processing steps performed on these samples, the additional featureTypes from the OMS Sampling model have also been added. The following classes have been added to the diagram below:
@@ -31,6 +31,7 @@ In order to provide detailed information on how the Samples have been created, a
 - BH_PreparationStep: an individual step pertaining to a PreparationProcedure.
 - BH_PreparationProcedure: description of preparation steps performed on a Sample. 
 
-![BoreholeSamplingComplete](uploads/508900c3ac1186512da9fa5c4c4716f2/BoreholeSamplingComplete.png)
+![BoreholeSamplingComplete](https://github.com/opengeospatial/Geotech/assets/11915304/966da38a-6822-485e-96ef-614cd8612f11)
+
 
 
