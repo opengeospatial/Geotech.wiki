@@ -5,8 +5,6 @@ When specifying a feature located along a linear feature, 19148 utilizes the Fea
 - the linearly referenced feature, located along the linear feature. Association role: locatedFeature
 In the example provided with 19148, a wildlife fence is located at a specific position along a road (from meter 0 to meter 5), leading to the following UML:
 
-![Figure E.1 Feature event example](https://info.datacove.eu/GeoTech/Figure%20E.1%20Feature%20event%20example.png "Figure E.1 Feature event example")
-
 ![Figure E 1 Feature event example](https://github.com/opengeospatial/Geotech/assets/11915304/f8801e18-aa42-4b8f-a607-1db76a48287c  "Figure E.1 Feature event example")
 
 
@@ -17,11 +15,12 @@ Class replacements were as follows:
 
 This brings us to the following UML:
 
-![LinearSampling](https://info.datacove.eu/GeoTech/LinearSampling.png "Linear Sampling")
+![LinearSampling](https://github.com/opengeospatial/Geotech/assets/11915304/5edd49a6-9ce5-4047-a066-7fb7cf63d49e "Linear Sampling")
+
 
 In this diagram, the parallel between the linear referencing FeatureEvent and the OMS Sampling become apparent, as well as the fact that the linear referencing locatedFeature corresponds with the OMS Sample. In addition, the location information is related to the OMS SamplingProcedure.
 
 However, when dealing with boreholes, it is common to provide information on the borehole collar, to indicate the start of the borehole (as well as to provide additional information on the borehole). The linear referencing model foresees the Referent Interface to provide the origin of the linear feature. Integrating a BH_Collar featureType into the model above leads us to the following final level of the conceptual linear borehole model:
 
-![LinearSamplingReferent](https://info.datacove.eu/GeoTech/LinearSamplingReferent.png "Linear Sampling Referent")
+![LinearSamplingReferent](https://github.com/opengeospatial/Geotech/assets/11915304/0496e94e-63d5-4886-83f1-e44775e05d21 "Linear Sampling Referent")
 
