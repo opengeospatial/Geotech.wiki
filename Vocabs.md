@@ -25,3 +25,8 @@ Codelist for Observable Properties: https://data.geoscience.fr/ncl/ObsProp?lang=
 
 https://data.geoscience.earth/ncl/
 
+
+# DIGGS Codelist
+
+
+# AGS Codelist
