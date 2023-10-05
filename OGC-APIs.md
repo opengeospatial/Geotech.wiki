@@ -5,7 +5,7 @@ The OGC API family of standards is organized by resource type.
 
 See https://ogcapi.ogc.org/ for more details.
 
-# Which OGC APIs are we considering for geotechnics?
+# Which OGC APIs is GeotechIE considering for geotechnics?
 
 GeotechIE is proposing to rely on:
 - OGC SensorThings API for the provision of Observations, Measurements and Sampling description.
