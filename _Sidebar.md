@@ -44,6 +44,37 @@
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
 
+# Reuse and extension of existing ISO TC211 and OGC standards
+### Geometry considerations
+
+### ISO19148 and ISO19156
+- About Borehole IE
+- A brief introduction to ISO 19148
+- A brief introduction to ISO 19156
+- Enabling linear referencing based observations
+
+### SensorThingsAPI datamodel
+- A brief introduction to the SensorThingsAPI data model
+- STA extension for geotech
+
+### GeoSciML
+- A brief introduction of GeoSciML
+- Extending gsml:GeologicUnit
+- Extending gsml:ShearStructureDisplacement
+- Extending gsml:Fold
+- Extending gsml:Contact
+- Adding gsml:GeotechUnit
+- Adding gsml:DiscreteDiscontinuity
+
+### GroundWaterML2
+- Extending gwml2:HydroGeoUnit
+- Extending gwml2:FluidBody
+- Extending gwml2:HydroGeoVoid
+
+### EPOS WP15
+- A brief introduction to EPOS
+- Extending gsmlp:modelview
+
 # Implementation
 - [About implementation](Implementation)
 - [Borehole Data Model](https://github.com/opengeospatial/Geotech/wiki/Borehole-Data-Model)
