@@ -68,7 +68,7 @@
 - Adding gsml:DiscreteDiscontinuity
 
 ### GroundWaterML2
-- A bried introduction to GroundWaterML2
+- A brief introduction to GroundWaterML2
 - Extending gwml2:HydroGeoUnit
 - Extending gwml2:FluidBody
 - Extending gwml2:HydroGeoVoid
