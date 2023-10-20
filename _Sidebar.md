@@ -47,6 +47,8 @@
 # Reuse and extension of existing ISO TC211 and OGC standards
 ### Geometry considerations
 
+### Features properties vs observations
+
 ### ISO19148 and ISO19156
 - About Borehole IE
 - A brief introduction to ISO 19148 and ISO 19156
