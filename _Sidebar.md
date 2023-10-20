@@ -49,8 +49,7 @@
 
 ### ISO19148 and ISO19156
 - About Borehole IE
-- A brief introduction to ISO 19148
-- A brief introduction to ISO 19156
+- A brief introduction to ISO 19148 and ISO 19156
 - Enabling linear referencing based observations
 
 ### SensorThingsAPI datamodel
