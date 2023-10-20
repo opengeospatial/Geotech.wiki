@@ -77,7 +77,7 @@
 - A brief introduction to EPOS
 - Extending gsmlp:modelview
 
-# Implementation
+# Implementation guide, resources and examples
 - [About implementation](Implementation)
 - [Borehole Data Model](https://github.com/opengeospatial/Geotech/wiki/Borehole-Data-Model)
   - [Bringing OMS (ISO 19156) and Linear Referencing (ISO 19148) together](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
