@@ -57,7 +57,7 @@
 
 
 ### SensorThingsAPI datamodel
-- A brief introduction to the SensorThingsAPI data model
+- [A brief introduction to the SensorThingsAPI data model](Introduction_to_SensorThingsAPI_data_model)
 - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
 - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 
