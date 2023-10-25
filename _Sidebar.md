@@ -50,13 +50,16 @@
 ### Features properties vs observations
 
 ### ISO19148 and ISO19156
-- About Borehole IE
-- A brief introduction to ISO 19148 and ISO 19156
-- Enabling linear referencing based observations
+[About Borehole IE](Borehole_IE)
+[A brief introduction to ISO 19148 and ISO 19156](ISO19148_and_ISO19156_intro)
+[Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
+[Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
+
 
 ### SensorThingsAPI datamodel
 - A brief introduction to the SensorThingsAPI data model
-- STA extension for geotech
+- [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
+- [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 
 ### GeoSciML
 - A brief introduction to GeoSciML
@@ -79,11 +82,7 @@
 
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
-- [Borehole Data Model](https://github.com/opengeospatial/Geotech/wiki/Borehole-Data-Model)
-  - [Bringing OMS (ISO 19156) and Linear Referencing (ISO 19148) together](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
   - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
-  - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
-  - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 - [About OGC APIs](OGC-APIs)
 
 ### Vocabulary and codelist for geotech
