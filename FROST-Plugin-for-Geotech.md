@@ -35,8 +35,6 @@ One or more parameter value(s) (ObservedProperty) measured at a given location (
 These given locations are defined by sampling (BhSampling) along the trajectory (BhTrajectoryThing)
 
 
-# FROST for Geotech: an implementation of STA for Geotech
-
 ## Which geotech data were considered?
 
 This implementation is for delivering observations & measurements (aka Book A data. See: https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components for more details).
