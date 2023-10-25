@@ -95,6 +95,6 @@
 
 
 # Usage of OGC APIs and Digital Continuity
-- [Main principles](Main principles)
+- [Main principles](Main_principles)
 - [Meaningful requests to FROST for Geotech](Play_with_the_FROST_plugin_for_geotech)
-- [Result representation](Result representation)
+- [Result representation](Result_representation)
