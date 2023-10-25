@@ -1,6 +1,6 @@
 # A short intro to the OGC SensorThingsAPI data model
 
-For those who are not familiar with OGC SensorThings
+For those who are not (yet) familiar with the data model from the OGC SensorThingsAPI, please visit: https://github.com/opengeospatial/Geotech/wiki/Introduction_to_SensorThingsAPI_data_model for a brief introduction.
 
 
 # Extending STA for Geotech
