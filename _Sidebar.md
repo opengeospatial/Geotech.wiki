@@ -51,7 +51,7 @@
 
 ### ISO19148 and ISO19156
 - [About Borehole IE](Borehole_IE)
-- [A brief introduction to ISO 19148 and ISO 19156](ISO19148_and_ISO19156_intro)
+- [A brief introduction to ISO 19148 and ISO 19156](ISO19148-and-ISO19156-intro)
 - [Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
 
@@ -95,6 +95,6 @@
 
 
 # Usage of OGC APIs and Digital Continuity
-- [Main principles](Main_principles)
+- [Main principles](Main-principles)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
-- [Result representation](Result_representation)
+- [Result representation](Result-representation)
