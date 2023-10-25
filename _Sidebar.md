@@ -82,12 +82,13 @@
 
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
-  - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
 - [About OGC APIs](OGC-APIs)
+
+### Exposing geotech investigation data with OGC SensorThings API
+- [About FROST](FROST)
+- [FROST plugin for Geotech](STA-for-Geotech)
+- [Mapping AGS and DIGGS to STA](Mapping)
+
 
 ### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
-
-### Exposing geotech investigation data with OGC SensorThings API
-- [About STA](STA-for-Geotech)
-- [Mapping AGS and DIGGS to STA](Mapping)
