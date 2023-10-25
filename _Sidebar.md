@@ -88,9 +88,10 @@
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
 - [Mapping principles](Mapping)
-- [AGS and DIGGS mapping for CPT](Mapping-CPT)
-- [AGS and DIGGS mapping for SPT](Mapping-SPT)
-- [AGS and DIGGS mapping for Geology observations](Mapping-Geol)
+- [Application to CPT](Mapping-CPT)
+- [Application to SPT](Mapping-SPT)
+- [Application to geology logs](Mapping-Geology-logs)
+- [Application to Aterberg limits](Mapping-Aterberg)
 
 
 ### Vocabulary and codelist for geotech
