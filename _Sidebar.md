@@ -87,7 +87,10 @@
 ### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
-- [Mapping AGS and DIGGS to STA](Mapping)
+- [Mapping principles](Mapping)
+- [AGS and DIGGS mapping for CPT](Mapping-CPT)
+- [AGS and DIGGS mapping for SPT](Mapping-SPT)
+- [AGS and DIGGS mapping for Geology observations](Mapping-Geol)
 
 
 ### Vocabulary and codelist for geotech
