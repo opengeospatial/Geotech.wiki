@@ -1,5 +1,7 @@
 # Plans for Future Work
 
+## Endorsement of the proposed extensions by the differents SWGs
+
 ## JSON-LD Context for properties
 
 ## Thing vs. FeatureOfInterest
