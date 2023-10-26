@@ -86,6 +86,7 @@
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
 - [About OGC APIs](OGC-APIs)
+- [Data Sources](DataSources)
 
 ### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
