@@ -45,9 +45,12 @@
 - [About Book C](Book-C-organization-and-components)
 
 # Reuse and extension of existing ISO TC211 and OGC standards
-### Geometry considerations
+### General considerations
 
-### Features properties vs observations
+#### Geometry considerations
+#### Features properties vs observations
+#### Result Types
+
 
 ### ISO19148 and ISO19156
 - [About Borehole IE](Borehole_IE)
@@ -87,6 +90,7 @@
 ### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
+- [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
 - [Mapping principles](Mapping)
 - [AGS and DIGGS mapping for CPT](Mapping-AGS-and-DIGGS-CPT)
 - [AGS and DIGGS mapping for SPT](Mapping-AGS-and-DIGGS-SPT)
@@ -97,11 +101,6 @@
 ### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
 
-
-# Usage of OGC APIs and Digital Continuity
-- [Main principles](Main-principles)
-- [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
-- [Result representation](Result-representation)
 
 # Conclusions
 
