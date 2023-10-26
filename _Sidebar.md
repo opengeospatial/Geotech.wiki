@@ -43,7 +43,7 @@
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
 
-# Reuse and extension of existing ISO TC211 and OGC standards
+# GeoTech Model 
 - [About the conceptual model](Conceptual-model)
 
 ### General considerations
