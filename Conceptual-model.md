@@ -6,13 +6,6 @@ The Conceptual Model propose:
 - Definition and properties for relevant concepts identified by the geotechnical community,
 - Mapping with existing standards
 
-# How is the conceptual model organized?
-
-The Conceptual model is relying on the Book A, B and C decomposition.
-
-More details about it can be found here: https://github.com/opengeospatial/Geotech/wiki/Geotechnics-is-simple-as-A,-B,--C
-
-
 # Which standards and versions were considered in this conceptual model?
 
 ## OGC Observations, Measurements and Samples / ISO 19156 v2
