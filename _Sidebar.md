@@ -2,8 +2,7 @@
 - [Welcome](home)
 - [Participants](Participants)
 
-# Conceptual model
-- [About the conceptual model](Conceptual-model)
+# Geotech concepts
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
 ### Book A concepts
@@ -45,6 +44,8 @@
 - [About Book C](Book-C-organization-and-components)
 
 # Reuse and extension of existing ISO TC211 and OGC standards
+- [About the conceptual model](Conceptual-model)
+
 ### General considerations
 - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 - [Geometry considerations](GeometryConsiderations)
