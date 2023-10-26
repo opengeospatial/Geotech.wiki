@@ -105,4 +105,4 @@
 
 # Conclusions
 
-## [Future work](https://github.com/opengeospatial/Geotech/wiki/Future-Work)
+- [Future work](https://github.com/opengeospatial/Geotech/wiki/Future-Work)
