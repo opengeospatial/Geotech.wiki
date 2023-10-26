@@ -1,4 +1,5 @@
 # Plans for Future Work
+"Paths are made by walking" - Franz Kafka
 
 ## Endorsement of the proposed extensions by the differents SWGs
 
