@@ -8,3 +8,4 @@ This chapter propose to expose how to map AGS and DIGGS data to the OGC SensorTh
 
 ## Mapping information
 Mapping from the various AGS and DIGGS formats to the harmonized GeoTech Model are available from Annex XXX
+Include information on the color coding of the mapping sheets here
