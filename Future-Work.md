@@ -13,3 +13,6 @@
 Trial pit, trench walls
 
 ## 3D subsurface models
+
+## Semantic transposition
+Approach for providing geometry & number, simple views on STA data
