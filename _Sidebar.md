@@ -46,11 +46,9 @@
 
 # Reuse and extension of existing ISO TC211 and OGC standards
 ### General considerations
-
 - [Geometry considerations](GeometryConsiderations)
 - [Features properties vs observations](FeaturesProperties_vs_Observations)
 - [Result Types](ResultTypes)
-
 - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 
 ### ISO19148 and ISO19156
