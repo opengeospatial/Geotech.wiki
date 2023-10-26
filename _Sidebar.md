@@ -95,6 +95,7 @@
 - [Approach for geology logs](Mapping-AGS-and-DIGGS-Geology-logs)
 - [Approach for Aterberg limits](Mapping-AGS-and-DIGGS-Aterberg)
 - [Mapping principles](Mapping)
+- [EndPoints](STA-endpoints)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
 
 ### Vocabulary and codelist for geotech
