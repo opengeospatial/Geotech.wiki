@@ -51,6 +51,7 @@
 - [Features properties vs observations](FeaturesProperties_vs_Observations)
 - [Result Types](ResultTypes)
 
+- [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 
 ### ISO19148 and ISO19156
 - [About Borehole IE](Borehole_IE)
@@ -58,11 +59,9 @@
 - [Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
 
-
 ### SensorThingsAPI datamodel
 - [A brief introduction to the SensorThingsAPI data model](Introduction_to_SensorThingsAPI_data_model)
 - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
-- [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 
 ### GeoSciML
 - A brief introduction to GeoSciML
