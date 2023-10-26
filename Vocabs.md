@@ -16,9 +16,9 @@ Several registries already exist and may help you to describe the test you made.
 
 https://data.geoscience.fr/ncl/?lang=en
 
-Codelist for Methods: https://data.geoscience.fr/ncl/Proc?lang=en
+Codelist for Methods, as described in [ObservingProcedure](https://github.com/opengeospatial/Geotech/wiki/ObservingProcedure): https://data.geoscience.fr/ncl/Proc?lang=en
 
-Codelist for Observable Properties: https://data.geoscience.fr/ncl/ObsProp?lang=en
+Codelist for Observable Properties, as described in [ObservableProperties](https://github.com/opengeospatial/Geotech/wiki/ObservableProperties): https://data.geoscience.fr/ncl/ObsProp?lang=en
 
 
 ## GeoScience EU Registry
