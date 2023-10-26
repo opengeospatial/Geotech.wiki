@@ -1,3 +1,5 @@
+For the data modelling on the GeoTech IE, in addition to the basic OGC geospatial standards, the following two standards where of core interest, strongly guiding the final data model.
+
 ### ISO19148 
 
 Linear Referencing Systems enable the specification of positions along linear objects. The approach is
