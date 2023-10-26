@@ -28,7 +28,7 @@ See https://ogcapi.ogc.org/features/ for more details.
 Both OGC SensorThingsAPI and OGC API Features have been assessed as suitable to implement the INSPIRE Directive.
 
 See:
-- The [[Kotsev &al, 2018]](https://www.semanticscholar.org/paper/Extending-INSPIRE-to-the-Internet-of-Things-through-Kotsev-Schleidt/6e578f99d221ee937c0ee91073e63d66fc7df888) publication about it.
+- [Extending INSPIRE to the Internet of Things through SensorThings API](https://www.semanticscholar.org/paper/Extending-INSPIRE-to-the-Internet-of-Things-through-Kotsev-Schleidt/6e578f99d221ee937c0ee91073e63d66fc7df888)
 - [INSPIRE SensorThings API Good Practice](https://inspire.ec.europa.eu/good-practice/ogc-sensorthings-api-inspire-download-service)
 - Also additional materials are available at https://datacoveeu.github.io/API4INSPIRE
 
