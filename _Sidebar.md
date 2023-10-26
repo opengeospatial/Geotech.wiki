@@ -102,3 +102,7 @@
 - [Main principles](Main-principles)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
 - [Result representation](Result-representation)
+
+# Conclusions
+
+## [Future work](https://github.com/opengeospatial/Geotech/wiki/Future-Work)
