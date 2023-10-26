@@ -6,11 +6,4 @@ This chapter propose to expose how to map AGS and DIGGS data to the OGC SensorTh
 
 ## Overview of the DIGGS format / data organization
 
-# Application to CPT
-
-# Application to SPT
-
-# Application to Atterberg Limits
-
-# Application to Compaction Test
 
