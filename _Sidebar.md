@@ -47,9 +47,9 @@
 # Reuse and extension of existing ISO TC211 and OGC standards
 ### General considerations
 
-- Geometry considerations
-- Features properties vs observations
-- Result Types
+- [Geometry considerations](GeometryConsiderations)
+- [Features properties vs observations](FeaturesProperties_vs_Observations)
+- [Result Types](ResultTypes)
 
 
 ### ISO19148 and ISO19156
