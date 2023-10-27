@@ -90,11 +90,11 @@
 ### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
-- [Approach for CPT](Mapping-AGS-and-DIGGS-CPT)
-- [Approach for SPT](Mapping-AGS-and-DIGGS-SPT)
-- [Approach for geology logs](Mapping-AGS-and-DIGGS-Geology-logs)
-- [Approach for Aterberg limits](Mapping-AGS-and-DIGGS-Aterberg)
-- [Mapping principles](Mapping)
+- [Approach for CPT](Approach-for-DIGGS-CPT)
+- [Approach for SPT](Approach-for-DIGGS-SPT)
+- [Approach for geology logs](Approach-for-Geology-logs)
+- [Approach for Aterberg limits](Approach-for-Aterberg)
+- [Mappings from AGS and DIGGS](Mapping)
 - [EndPoints](STA-endpoints)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
 
