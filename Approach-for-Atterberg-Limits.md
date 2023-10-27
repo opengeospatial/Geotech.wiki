@@ -1,8 +1,8 @@
-# What are Aterberg Limits?
+# What are Atterberg Limits?
 
 
 
-# Exposing Aterberg limits with the FROST Geotech Plugin
+# Exposing Atterberg limits with the FROST Geotech Plugin
 
 ### Sensor
 
