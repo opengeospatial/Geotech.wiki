@@ -93,7 +93,7 @@
 - [Approach for CPT](Approach-for-CPT)
 - [Approach for SPT](Approach-for-SPT)
 - [Approach for geology logs](Approach-for-Geology-logs)
-- [Approach for Aterberg limits](Approach-for-Aterberg)
+- [Approach for Atterberg limits](Approach-for-Atterberg)
 - [Mappings from AGS and DIGGS](Mapping)
 - [EndPoints](STA-endpoints)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
