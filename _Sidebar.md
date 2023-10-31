@@ -65,8 +65,8 @@
 - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
 
 ### GeoSciML
-- A brief introduction to GeoSciML
-- Extending gsml:GeologicUnit
+- [A brief introduction to GeoSciML](About-GeoSciML)
+- [Extending gsml:GeologicUnit](gsml:GeologicUnit)
 - Extending gsml:ShearStructureDisplacement
 - Extending gsml:Fold
 - Extending gsml:Contact
