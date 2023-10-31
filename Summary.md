@@ -4,10 +4,9 @@ This wiki is organized this way:
 
 # List of the pages
 
-[Summary - ReadMe first](Summary): this is where you are now :-)
-
 ## Introduction
-- [Welcome](home): 
+- [Welcome](home): a brief introduction to the Geotech IE initiative
+- [Summary](Summary): this is where you are now :-)
 - [Participants](Participants): a list of the participants and contributors to this effort
 
 ## Geotech concepts
