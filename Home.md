@@ -37,4 +37,6 @@ On the OGC side, this project is identified as the main contributor to leverage 
 
 # Tour operator
 
-Want to have an overview of all the things you can find in this wiki? Follow us: https://github.com/opengeospatial/Geotech/wiki/Summary
+Want to have an overview of all the things you can find in this wiki?
+
+Follow us: https://github.com/opengeospatial/Geotech/wiki/Summary
