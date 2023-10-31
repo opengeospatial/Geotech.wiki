@@ -1,6 +1,6 @@
 # Introduction
 - [Welcome](home)
-- [Summary](Summary)
+- [Summary - Wiki overview](Summary)
 - [Participants](Participants)
 
 # Geotech concepts
