@@ -54,7 +54,7 @@
 
 
 ### ISO19148 and ISO19156
-- [About Borehole IE](Borehole_IE)
+- [About Borehole IE](Borehole-IE)
 - [A brief introduction to ISO 19148 and ISO 19156](ISO19148-and-ISO19156-intro)
 - [Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
