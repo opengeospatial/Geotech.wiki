@@ -1,7 +1,6 @@
-[Summary - Read Me first](Summary)
-
 # Introduction
 - [Welcome](home)
+- [Summary](Summary)
 - [Participants](Participants)
 
 # Geotech concepts
