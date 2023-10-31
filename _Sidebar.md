@@ -1,4 +1,4 @@
-[Summary - ReadMe first](Summary)
+[Summary - Read Me first](Summary)
 
 # Introduction
 - [Welcome](home)
