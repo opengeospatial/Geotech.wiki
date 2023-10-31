@@ -35,6 +35,6 @@ On the OGC side, this project is identified as the main contributor to leverage 
 - Guidance for the display of geotech information in software (TBD)
 
 
-# About the participant and supporting communities
+# Tour operator
 
-- https://github.com/opengeospatial/Geotech/wiki/Participants
+Want to have an overview of all the things you can find in this wiki? Follow us: https://github.com/opengeospatial/Geotech/wiki/Summary
