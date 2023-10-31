@@ -66,7 +66,7 @@
 
 ### GeoSciML
 - [A brief introduction to GeoSciML](About-GeoSciML)
-- [Extending gsml:GeologicUnit](GeoSciML-GeologicUnit)
+- [Extending gsml:GeologicUnit](Extending-gsml-GeologicUnit)
 - Extending gsml:ShearStructureDisplacement
 - Extending gsml:Fold
 - Extending gsml:Contact
