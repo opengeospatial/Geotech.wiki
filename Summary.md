@@ -3,11 +3,11 @@ This wiki is organized this way:
 [Summary - ReadMe first](Summary): this is where you are now :-)
 
 # Introduction
-- [Welcome](home)
+- [Welcome](home): 
 - [Participants](Participants): a list of the participants and contributors to this effort
 
 # Geotech concepts
-- [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
+- [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C): explanations about the A, B, C classification we use to categorize geotech data.
 
 ### Book A concepts
 - [About Book A](Book-A-organization-and-components)
