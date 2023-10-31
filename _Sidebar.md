@@ -49,7 +49,7 @@
 ### General considerations
 - [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
 - [Geometry considerations](GeometryConsiderations)
-- [Features properties vs observations](FeaturesProperties-vs-Observations)
+- [Features properties vs observations](Features-properties-vs-Observations)
 - [Result Types](ResultTypes)
 
 
