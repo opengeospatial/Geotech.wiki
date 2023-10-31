@@ -1,4 +1,4 @@
-<font color="red">[Summary - Read Me first](Summary)</font>
+[Summary - Read Me first](Summary)
 
 # Introduction
 - [Welcome](home)
