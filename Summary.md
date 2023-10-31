@@ -2,7 +2,7 @@ This wiki is organized this way:
 
 
 
-# List of the pages
+# List and abstract of the pages
 
 ## Introduction
 - [Welcome](home): a brief introduction to the Geotech IE initiative
