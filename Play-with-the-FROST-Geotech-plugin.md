@@ -40,6 +40,10 @@ Get this same result in csv
 
 > Hylke's Magic Request 2
 
-Get the observations from CPT test that match this lithology
+Get the CPT tests in this perimeter that match this lithology
 
 > Hylke's Magic Request 3
+
+Get the results of those same CPT tests
+
+> Hylke's Magic Request 4
