@@ -8,11 +8,11 @@ GeoSciML provides a standard data structure for a suite of common geologic featu
 
 
 # Which concepts do we propose to reuse and extend for geotechnics?
-- GeologicUnit
-- ShearDisplacementStructure
-- Fold
-- Contact
+- [GeologicUnit](Extending-gsml-GeologicUnit)
+- [ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)
+- [Fold](Extending-gsml-Fold)
+- [Contact](Extending-gsml-Contact)
 
 # Which concepts do we propose to add for geotechnics?
-- GeotechUnit
-- DiscreteDiscontinuity
+- [GeotechUnit](Adding-gsml-GeotechUnit)
+- [DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
