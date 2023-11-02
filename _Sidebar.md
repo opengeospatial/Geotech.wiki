@@ -67,11 +67,11 @@
 ### GeoSciML
 - [A brief introduction to GeoSciML](About-GeoSciML)
 - [Extending gsml:GeologicUnit](Extending-gsml-GeologicUnit)
-- Extending gsml:ShearStructureDisplacement
-- Extending gsml:Fold
-- Extending gsml:Contact
-- Adding gsml:GeotechUnit
-- Adding gsml:DiscreteDiscontinuity
+- [Extending gsml:ShearStructureDisplacement](Extending-gsml-ShearDisplacementStructure)
+- [Extending gsml:Fold](Extending-gsml-Fold)
+- [Extending gsml:Contact](Extending-gsml-Contact)
+- [Adding gsml:GeotechUnit](Adding-gsml-GeotechUnit)
+- [Adding gsml:DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
 
 ### GroundWaterML2
 - A brief introduction to GroundWaterML2
