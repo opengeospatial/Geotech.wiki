@@ -7,7 +7,10 @@ Conceptually, a GeologicUnit may represent a body of material in the Earth whose
 
 # For which geotech concept do we want to use gsml:GeologicUnit?
 
-gsml:GeologicUnit is identified to realize the geotech concept called [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit)
+gsml:GeologicUnit is identified to realize the geotech concept called [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit).
 
+More specifically, gsml:GeologicUnit definition is large and enable to address different kind of units.
+
+In geotechnics, when speaking about a geologic unit, the most common understanding is "Lithostratigraphic Unit".
 
 # Proposed adjustements for geotech
