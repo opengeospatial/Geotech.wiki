@@ -25,7 +25,7 @@ Although, this project is the opportunity to align with other standards. A non-e
 On the OGC side, this project is identified as the main contributor to leverage the OGC based standards. For the moment, the IFC schema extension for Geotechnics is mainly supported by the GeoSubgroup of the IFC Tunnel but it aims to serve all the IFC infrastructure projects.
 
 
-![geotech ie|500px|thumb](https://github.com/opengeospatial/Geotech/assets/17067226/e0b84d58-49c4-4d7f-b12b-af36f1a36110)
+![geotech ie|150px|thumb](https://github.com/opengeospatial/Geotech/assets/17067226/e0b84d58-49c4-4d7f-b12b-af36f1a36110)
 
 
 # Geotech IE deliverables
