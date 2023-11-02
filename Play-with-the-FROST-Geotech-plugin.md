@@ -1,1 +1,33 @@
 This page is about relevant queries you may do with the FROST Geotech plugin
+
+# Simple queries
+
+Get a list of all the geotechTests in this STA (supposing the STA only contains Geotech tests) : 
+
+> https://[FrostGeotechServerAddress]/v1.1/Sensors
+
+Get a list of all the geotechTests that are of type CPT
+> https://[FrostGeotechServerAddress]/v1.1/Sensors?$filter=sensortype eq ‘https://data.geoscience.fr/ncl/Proc/86’
+
+Get the description of one test by ID: 
+
+> https://[FrostGeotechServerAddress]/v1.1/Sensors(xxx)
+
+
+
+# More complex queries
+
+Get the list of the available DataStreams associated to my Geotechtest
+
+> https://[FrostGeotechServerAddress]/v1.1/Sensors(xxx)/Datastreams
+
+Get the description of one DataStream associated to my Geotechtest
+
+> https://[FrostGeotechServerAddress]/v1.1/Datastreams(yyy)
+
+Get the observations from this DataStream
+
+> https://[FrostGeotechServerAddress]/v1.1/Datastreams(yyy)/Observations
+
+
+# More more complex queries
