@@ -34,8 +34,12 @@ Get the observations from this DataStream
 
 Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]
 
-> 
+> Hylke's Magic Request 1
 
 Get this same result in csv
 
-> 
+> Hylke's Magic Request 2
+
+Get the observations from CPT test that match this lithology
+
+> Hylke's Magic Request 3
