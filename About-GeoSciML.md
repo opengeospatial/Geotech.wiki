@@ -7,7 +7,7 @@ GeoSciML is an XML–based data transfer standard for the exchange of digital ge
 GeoSciML provides a standard data structure for a suite of common geologic features (eg, geologic units, structures, earth materials) and artefacts of geological investigations (eg, boreholes, specimens, measurements). Supporting objects such as the geologic timescale and vocabularies are also provided as linked resources, so that they can be used as classifiers for the primary objects in the GeoSciML standard.
 
 
-# Which concepts do we propose to reuse and extend for geotechnics?
+# Which existing concepts do we propose to reuse and extend for geotechnics?
 - [GeologicUnit](Extending-gsml-GeologicUnit)
 - [ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)
 - [Fold](Extending-gsml-Fold)
