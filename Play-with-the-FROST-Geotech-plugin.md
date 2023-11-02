@@ -31,3 +31,11 @@ Get the observations from this DataStream
 
 
 # More more complex queries
+
+Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]
+
+> 
+
+Get this same result in csv
+
+> 
