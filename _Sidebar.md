@@ -61,7 +61,7 @@
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
 
 ### SensorThingsAPI datamodel
-- [A brief introduction to the SensorThingsAPI data model](Introduction_to_SensorThingsAPI_data_model)
+- [A brief introduction to the SensorThingsAPI data model](Introduction-to-SensorThingsAPI-data-model)
 - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
 
 ### GeoSciML
