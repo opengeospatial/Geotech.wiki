@@ -16,4 +16,4 @@ Going further with a video: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
 Going further with the OGC Specs: https://docs.ogc.org/is/18-088/18-088.html
 
-An extension of this data model is proposed to accomodate the provision of borehole data. See [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
+GeotechIE propose to reuse and extend this data model to accomodate the provision of borehole data. See [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
