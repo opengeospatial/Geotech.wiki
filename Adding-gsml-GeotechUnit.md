@@ -6,6 +6,5 @@ The proposal is to add a Geologic Unit type entitled GeotechUnit which would fol
 
 - Geotechnical Unit: A geologic unit defined by its geotechnical properties
 
-
 # Geotechnical properties
 
