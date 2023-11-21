@@ -8,3 +8,7 @@ The proposal is to add a Geologic Unit type entitled GeotechUnit which would fol
 
 # Geotechnical properties
 
+A GeotechUnit being a GeologicUnit, it inherits of its properties.
+
+Additionnal properties specific to the Geotech Unit includes:
+
