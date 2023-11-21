@@ -80,7 +80,7 @@
 - Extending gwml2:HydroGeoVoid
 
 ### EPOS WP15
-- [A brief introduction to EPOS WP15](About-EPOS-WP15)
+- [A brief introduction to EPOS WP15](About-EPOS-TCS-GIM)
 - [Extending gsmlp:modelview](Extending-gsmlp-ModelView)
 
 # Implementation guide, resources and examples
