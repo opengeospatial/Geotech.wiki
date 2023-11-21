@@ -9,3 +9,4 @@ Within the EPOS initiative, the Thematic Core Service (TCS) Geological Informati
 
 # EPOS ModelView
 
+The ModelView concept developped for EPOS is intended to offer an abstract description of a 3D model.
