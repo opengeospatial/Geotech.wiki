@@ -83,3 +83,21 @@ There are some things to take into account when populating the data model:
     }
   }
   ```
+
+## Security Extension
+
+The security extension that is part of the FROST GeoTech Plugin adds powerful project-management related access control features. The extension adds four extra EntityTypes to the data model:
+- User
+- Role
+- Project
+- UserProjectRole
+
+The `User` entities represent users of the system. When combined with the BasicAuth authentication plugin (the Default in the docker image) users must be explicitly created with a username and a password. When combined with the KeyCloak plugin, User entities are automatically created, and don't have a password field. The password field can not be read by anyone, not even global admins.
+
+The `Project` entities represent a unit of management that ties Users in one or more Roles to Entities. Projects are directly linked to Sensors and Things. All other entities in the data model are indirectly linked to Projects through a Thing. For instance, Observations belong to the Project of the Thing of their Datastream (Project -> Thing -> Datastream -> Observation) and BhFeaturesOfInterest are linked to a Project through the Sampling (Project -> BhTrajectoryThing -> BhSampling -> BhFeatureOfInterest). ObservedProperties are shared among all Projects and can only be created or modified by a global server admin. Finally, Projects can be either public or private through the property `public`. If the `public` property of a Project is true, then all users of the system can read entities associated to the Project. If the `public` property is false, then only Users that have the `read` right on that Project, or have global `read` rights, can read Observations associated with that Project. 
+
+The `Role` entities represent rights that a User can have. Roles can be directly linked to a User, or indirectly through a UserProjectRole Entity for a given Project. Roles that are directly connected to a User apply to the entire service. Roles that are linked to a user for a Project only apply to Entites of that Project. For instance, a User that has the global Role `update` can modify all Entities in the service. A user that has the `update` role for a given Project can only modify those Entities that are related to that specific Project.
+
+A UserProjectRole entity gives a User a certain Role within a certain Project.
+
+A normal user can only read the `User` Entity that belongs to their user account. Users that have a project role of `admin` can read all User entities, since a project admin must be able to add Users to their Project. The password of a user (when BasicAuth is used) can only be changed by the User themselves, or by a global admin.
