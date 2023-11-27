@@ -84,6 +84,8 @@ There are some things to take into account when populating the data model:
   }
   ```
 
+A [demonstration Batch Request](https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/blob/main/scripts/BatchUploadTemplate.json) is available that creates examples of all entity types, with their relations, in the correct order.
+
 ## Security Extension
 
 The security extension that is part of the FROST GeoTech Plugin adds powerful project-management related access control features. The extension adds four extra EntityTypes to the data model:
