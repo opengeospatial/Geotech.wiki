@@ -101,3 +101,22 @@ The `Role` entities represent rights that a User can have. Roles can be directly
 A UserProjectRole entity gives a User a certain Role within a certain Project.
 
 A normal user can only read the `User` Entity that belongs to their user account. Users that have a project role of `admin` can read all User entities, since a project admin must be able to add Users to their Project. The password of a user (when BasicAuth is used) can only be changed by the User themselves, or by a global admin.
+
+The rights for the different user types:
+
+  | Admin (admin, c,r,u,d) | Geotech Expert (r,c,u,d) | Public (for open projects) | Public (for private projects) | Project manager (a,c,r,u,d) | Project contributor (r,c,u,d) | Project member (read)
+-- | -- | -- | -- | -- | -- | -- | --
+Project | CRUD | R | R |   | R | R | R
+User | CRUD | R (self) |   |   | R (all) | R (self) | R (self)
+Role | CRUD | R (self) |   |   | R (all) | R (self) | R (self)
+UserProjectRole | CRUD | R (self) |   |   | CRUD (project) | R (self) | R (self)
+ObsProp | CRUD | CRUD | R | R | R | R | R
+Sensor | CRUD | CRUD | R |   | CRUD | R | R
+Thing & Location | CRUD | CRUD | R |   | CRUD | R | R
+FOI, Sampling, Preparation | CRUD | CRUD | R |   | CRUD | CRUD | R
+DataStream | CRUD | CRUD | R |   | CRUD | CRUD | R
+Observation | CRUD | CRUD | R |   | CRUD | CRUD | R
+
+- The admin user type has global Admin, Create, Read, Update and Delete rights.
+- The Geotech Expert user type has global Create, Read, Update and Delete rights, and can thus create Observed Properties and access all data in the server, but not manage users.
+- The Project user types do not have any global roles, only project-related roles.
