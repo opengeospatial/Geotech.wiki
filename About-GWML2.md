@@ -2,7 +2,7 @@
 
 From the [dedicated page on the OGC Website](https://www.ogc.org/standard/gwml2/): 
 
-This standard describes a conceptual and logical model for the exchange of groundwater data, as well as a GML/XML encoding with examples.
+`This standard describes a conceptual and logical model for the exchange of groundwater data, as well as a GML/XML encoding with examples.`
 
 The latest version of the specifications of that OGC standard can be found here: https://docs.ogc.org/is/19-013/19-013.html
 
