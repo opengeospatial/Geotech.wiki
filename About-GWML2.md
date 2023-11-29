@@ -11,3 +11,4 @@ The latest version of the specifications of that OGC standard can be found here:
 - [HydroGeoUnit](Extending-gwml2-HydogeoUnit)
 - [FluidBody](Extending-gwml2-FluidBody)
 - [FluidBodysurface](Extending-gwml2-FluidBodySurface)
+- [HydroGeoVoid](Extending-gwml2-HydroGeoVoid)
