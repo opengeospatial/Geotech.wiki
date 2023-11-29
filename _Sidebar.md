@@ -75,9 +75,10 @@
 
 ### GroundWaterML2
 - [A brief introduction to GroundWaterML2](About-GWML2)
-- Extending gwml2:HydroGeoUnit
-- Extending gwml2:FluidBody
-- Extending gwml2:HydroGeoVoid
+- [HydroGeoUnit](Extending-gwml2-HydogeoUnit)
+- [FluidBody](Extending-gwml2-FluidBody)
+- [FluidBodysurface](Extending-gwml2-FluidBodySurface)
+- [HydroGeoVoid](Extending-gwml2-HydroGeoVoid)
 
 ### EPOS WP15
 - [A brief introduction to the EPOS TCS GIM](About-EPOS-TCS-GIM)
