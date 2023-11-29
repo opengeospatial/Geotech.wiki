@@ -7,11 +7,7 @@ Any soil or rock unit or zone that by virtue of its hydraulic properties has a d
 
 # For which geotech concept do we want to use gwml2:HydroGeoUnit?
 
-gsml:GeologicUnit is identified to realize the geotech concept called [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit).
-
-More specifically, gsml:GeologicUnit definition is large and enable to address different kind of units.
-
-In geotechnics, when speaking about a geologic unit, the most common understanding is "Lithostratigraphic Unit".
+gwml2:HydroGeotUnit is identified to realize the geotech concept called [HydrogeoUnit](https://github.com/opengeospatial/Geotech/wiki/HydroGeoUnit).
 
 
 # Proposed adjustements for geotech
