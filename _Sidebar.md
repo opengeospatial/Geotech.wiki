@@ -43,6 +43,8 @@
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
+- [TypicalDesignArea](TypicalDesignArea)
+- [RiskZone](RiskZone)
 
 # GeoTech Model 
 - [About the conceptual model](Conceptual-model)
