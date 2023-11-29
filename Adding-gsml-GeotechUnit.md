@@ -1,4 +1,4 @@
-# A Geologic Unit type
+# Connection to GeoSciML: a Geologic Unit type
 
 In GeoSciML, the concept of Geologic Unit is defined as "a package of earth material" (see: https://github.com/opengeospatial/Geotech/wiki/GeologicUnit). To offer some variations of the Geologic Unit concept, CGI introduced Geologic Unit types.
 
