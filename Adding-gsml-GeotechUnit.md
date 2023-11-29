@@ -4,7 +4,7 @@ In GeoSciML, the concept of Geologic Unit is defined as "a package of earth mate
 
 The proposal is to add a Geologic Unit type entitled GeotechUnit which would follow this definition:
 
-- Geotechnical Unit: A geologic unit defined by its geotechnical properties
+> A geologic unit defined by its geotechnical properties
 
 # Geotechnical properties
 
