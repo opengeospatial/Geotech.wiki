@@ -12,4 +12,4 @@ gwml2:HydroGeotUnit is identified to realize the geotech concept called [Hydroge
 
 # Proposed adjustements for geotech
 
-We recommend the addition of those properties:
+We recommend the addition of those optional properties:
