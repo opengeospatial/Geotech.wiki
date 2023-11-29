@@ -12,4 +12,4 @@ Within the EPOS initiative, the Thematic Core Service (TCS) **Geological Informa
 
 # EPOS ModelView
 
-The **ModelView** concept developped for EPOS is intended to offer an abstract description of a geoscience model.
+The ModelView approach is a creation by EPOS Thematic Core Service on Geological Information and Modelling aiming at providing descriptive information on 3D/4D models. It builds on GeoSciML Lite philosophy which is best thought of as a view of GeoSciML and O&amp;M data that denormalizes the data and concatenates complex property values into single, human-readable, labels and returns single, representative, values from controlled vocabularies for properties multi-valued properties that can be used when generating thematic maps, or portrayals, of the data. The rationale targetted for ModelView is to have a complete corresponding UML model describing 3D/4D Models based on Observations and Measurements and the ModelView being a simplified View to support discovery of 3D/4D Models. ModelView triggered to move the original GeoSciML Lite philosophy from SF-0 to SF-1 to allow some element to appear multiple time.
