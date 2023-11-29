@@ -1,6 +1,6 @@
 # What is GeoSciML?
 
-From the CGI-IUGS website: 
+From the [CGI-IUGS website](https://cgi-iugs.org/project/geosciml/): 
 
 GeoSciML is an XML–based data transfer standard for the exchange of digital geoscientific information. It accommodates the representation and description of features typically found on geological maps, as well as being extensible to other geoscience data such as drilling, sampling, and analytical data.
 
