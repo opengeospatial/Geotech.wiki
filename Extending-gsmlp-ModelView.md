@@ -1,16 +1,13 @@
-# What is a ModelView according to GeoSciML?
+# What is a ModelView according to the EPOS datamodel?
 
-From [EPOS](https://docs.ogc.org/is/16-008/16-008.html#48):
+From the [EPOS dedicated schema](https://data.geoscience.earth/def/eposl.xsd):
 
-> 
+> Simplified view of a Model. A model is defined as the result of geoscience data processing or interpretation. Proposing either a spatial distribution of geoscientific objects with properties of interest (feature) or attempt of retranscribing natural/man-made behaviour through mathematical functions or algorithms (process).
 
-# For which geotech concept do we want to use gsml:GeologicUnit?
+# For which geotech concept do we want to use eposl:ModelView?
 
-gsml:GeologicUnit is identified to realize the geotech concept called [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit).
+eposl:ModelView is intended as a realization of the [Geomodel](https://github.com/opengeospatial/Geotech/wiki/Geomodel) concept
 
-More specifically, gsml:GeologicUnit definition is large and enable to address different kind of units.
-
-In geotechnics, when speaking about a geologic unit, the most common understanding is "Lithostratigraphic Unit".
 
 # Proposed adjustements for geotech
 
