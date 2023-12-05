@@ -2,7 +2,7 @@
 
 From [GeoSciML v4.1](https://docs.ogc.org/is/16-008/16-008.html#84):
 
-> A contact is a general concept representing any kind of surface separating two geologic units, including primary boundaries such as depositional contacts, all kinds of unconformities, intrusive contacts, and gradational contacts, as well as faults that separate geologic units.
+> A **contact** is a general concept representing any kind of surface separating two geologic units, including primary boundaries such as depositional contacts, all kinds of unconformities, intrusive contacts, and gradational contacts, as well as faults that separate geologic units.
 
 # For which geotech concept do we want to use gsml:Contact?
 
