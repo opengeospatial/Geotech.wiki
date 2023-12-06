@@ -12,7 +12,7 @@ It notably proposes an explanation of what is an observation vs a property of a 
 
 > Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
 
-# Feature properties vs observations and when to use one or the other
+# Feature properties vs observations
 
 Feature properties are a direct way to associate an information to an object. The association is "absolute" in the sense that it is always true, no matter when, who/what is involved in describing the object. For example, the name of a person, its date of birth.
 
@@ -24,3 +24,4 @@ For those reasons one can see that:
 
 - observation is more adapted in domain where the knowledge is incomplete, or only a small part (either in terms of space or time) of an object is studied. This is typically the case in **science** where each information must be kept in its context before deducting a more general law or rule.
 
+# When to use one or the other in geotechnics
