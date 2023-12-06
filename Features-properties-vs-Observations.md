@@ -16,7 +16,7 @@ Observation: a dedicated object called the observation is set. It is more exactl
 
 Feature properties are a direct way to associate an information to an object. The association is "absolute" in the sense that it is always true, no matter when, who/what is involved in describing the object. For example, the name of a person, its date of birth.
 
-On the contrary, the observation concept offer the capacity to contextualize an information that is provided.
+On the contrary, the observation concept offer the capacity to contextualize an information that is provided. For example, the time, the location, the method, the observer: that is to say conditions in which the information was obtained.
 
 For those reasons one can see that:
 
