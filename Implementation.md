@@ -2,9 +2,7 @@
 
 Implementation is the state where concepts and ideas take a more concrete shape.
 
-In data modeling, this means tools and technical solutions are provided in order to realize the conceptual model.
-
-Here the goal is to be able to expose geotech data in an interoperable way.
+In data modeling, this means tools and technical solutions are provided in order to realize the conceptual model. Therefore implementation then participate in the validation of the conceptual model and of course enable to truly provide data (here geotech) in an interoperable way.
 
 We here distinguish the capacity of exposing:
 
