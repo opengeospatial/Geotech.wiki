@@ -9,11 +9,11 @@ The latest version of the specifications of that joint CGI-IUGS and OGC standard
 
 
 # Which existing concepts do we propose to reuse and extend for geotechnics?
-- [GeologicUnit](Extending-gsml-GeologicUnit)
-- [ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)
-- [Fold](Extending-gsml-Fold)
-- [Contact](Extending-gsml-Contact)
+- [gsml:GeologicUnit](Extending-gsml-GeologicUnit)
+- [gsml:ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)
+- [gsml:Fold](Extending-gsml-Fold)
+- [gsml:Contact](Extending-gsml-Contact)
 
 # Which concepts do we propose to add for geotechnics?
-- [GeotechUnit](Adding-gsml-GeotechUnit)
-- [DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
+- [gsml:GeotechUnit](Adding-gsml-GeotechUnit)
+- [gsml:DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
