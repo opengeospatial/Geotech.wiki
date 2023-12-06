@@ -8,7 +8,7 @@ The AGS format is a data transfer format for ground data that is routinely used 
 
 It was created and is maintained by the [Association of Geotechnical and Geoenvironmental Specialists](https://www.ags.org.uk/), a UK based industry organisation. Documentation can be found [here](https://www.ags.org.uk/data-format/ags4-data-format/).
 
-The scope of the AGS data transfer format is limited to factual ground investigation data (typically 'Book 1' data, adopting the terminology used in this Wiki). However, interpretative/design data and ground models are covered by [AGSi](https://ags-data-format-wg.gitlab.io/AGSi_Documentation/), a separate relatively new transfer format created by AGS.
+The scope of the AGS data transfer format is limited to factual ground investigation data (typically 'Book A' data, adopting the terminology used in this Wiki). However, interpretative/design data and ground models are covered by [AGSi](https://ags-data-format-wg.gitlab.io/AGSi_Documentation/), a separate relatively new transfer format created by AGS.
 
 The AGS data transfer format adopts a CSV-like format for output. The data structure does not adopt an object model approach as such, but is broadly comparable comprising Groups (--> objects / database tables) and Headings ( --> attributes / table fields) and utilising parent-child relationships between groups. The AGS 'data dictionary' is very comprehensive, covering almost all field and laboratory test data that may be published in a factual ground investigation report. There are about 150 Groups and over 2000 Headings.
 
@@ -36,15 +36,13 @@ For field observations/in situ tests:
 
 Note that BHSampling is used for both insitu and lab test, despite in situ tests not using sampling as such.
 
-There is an alternative approach where some of the data that provides information or metadata about the test or observation is mapped to Sensor:properties, to form a JSON object that uses the AGS Headings as keys. However, whilst this is technically more in keeping with the intent of SensorThings, in practice it will be difficult to achieve as a judgement will have to be made about what data goes where. For some data the destination may be obvious, but there is data where this is ambiguous and different users or application may adopt different approaches. Furthermore, this spilt cannot eb determined at present without considering a mapping each and every AGS group. it may also cause difficulties when interrogating the data if data is not found in the expected place.
+There is an alternative approach where some of the data that provides information or metadata about the test or observation is mapped to Sensor:properties, to form a JSON object that uses the AGS Headings as keys. However, whilst this is technically more in keeping with the intent of SensorThings, in practice it will be difficult to achieve as a judgement will have to be made about what data goes where. For some data the destination may be obvious, but there is data where this is ambiguous and different users or applications may adopt different approaches. Furthermore, this spilt cannot be determined at present without considering a mapping for each and every AGS group. It may also cause difficulties when interrogating the data if data is not found in the expected place.
 
-, rather thatn a test result/observation
+*Show how lab test is different (reconcile sample and specimen
 
-*We may want to show lab test separately?*
+*Also to consider test with 2 levels of data, e.g. compaction test - how can we best describe this?*
 
-*Need to consider test with 2 levels of data, e.g. compaction test - how can we best describe this?*
-
-
+*may also need to mention GEOL?
 
 
 
