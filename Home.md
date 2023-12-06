@@ -17,7 +17,6 @@ The main concern is about semantics. As also identified as the main criteria of 
 For that purpose, a federation of model is needed. Then OGC and bSI will derive logical models for OGC based and bSI based (IFC) standards.
 
 > **_This effort would fit into the ongoing collaboration between OGC initiatives and bSI projects on georeferencing, infrastructures alignments, procedural geometries, voxels, etc..._**
-
 > **_Richard Petrie (bSI), Scott Simmons (OGC)_**
 
 Although, this project is the opportunity to align with other standards. A non-exhaustive list of them include AGS/AGSi, DIGGS, Geo3DML, GeoValML, BoreholeML, ResqML...
