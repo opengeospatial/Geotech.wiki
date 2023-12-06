@@ -8,9 +8,9 @@ It notably proposes an explanation of what is an observation vs a property of a 
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/934bf40d-8098-42a3-b8e4-506bb47628af)
 
-Feature property: one object called the feature (here the smily face) is identified and is associated to a property (here Expression = Happy)
+> Feature property: one object called the feature (here the smily face) is identified and is associated to a property (here Expression = Happy)
 
-Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
+> Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
 
 # Feature properties vs observations and when to use one or the other
 
