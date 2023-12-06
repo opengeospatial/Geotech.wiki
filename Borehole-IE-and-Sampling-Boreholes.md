@@ -1,3 +1,15 @@
+# About the Borehole Interoperability Experiment
+
+Link to the Github: https://github.com/opengeospatial/boreholeie
+
+
+# Engineering report
+
+This document describes a conceptual model, logical model, and GML/XML encoding schema for the exchange of borehole related data and especially all the elements that are positioned along a borehole trajectory. In addition, this document provides GML/XML encoding instances documents for guidance
+
+Link to the OGC engineering report: https://hal.science/hal-03943388/
+
+
 # Sampling Boreholes
 
 Before we can provide data for various tests to be performed on boreholes, we must determine what spatial features must be defined to serve as features-of-interest for these tests. We start by differentiating between the Hole (the absence) and the Core in their entirety. Both the Hole and the Core can then be subdivided, either as Points or as Segments. Dedicated featureTypes have been created for all six of these variants, as illustrated in the diagram below.
