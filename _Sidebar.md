@@ -50,14 +50,13 @@
 - [About the conceptual model](Conceptual-model)
 
 ### General considerations
-- [Sampling Boreholes](https://github.com/opengeospatial/Geotech/wiki/Sampling-Boreholes)
+- [About the Borehole IE and Sampling Boreholes](Borehole-IE-and-Sampling-Boreholes)
 - [Geometry considerations](GeometryConsiderations)
 - [Features properties vs observations](Features-properties-vs-Observations)
 - [Result Types](ResultTypes)
 
 
 ### ISO19148 and ISO19156
-- [About Borehole IE](Borehole-IE)
 - [A brief introduction to ISO 19148 and ISO 19156](ISO19148-and-ISO19156-intro)
 - [Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
