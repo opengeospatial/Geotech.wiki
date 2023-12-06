@@ -20,7 +20,7 @@ On the contrary, the observation concept offer the capacity to contextualize an 
 
 For those reasons one can see that:
 
-- feature properties perfectly fit domain where the knowledge of the objects are well mastered. This is typically the case in industry that propose to build from hand made or machine made components.
+- feature properties perfectly fit domain where the knowledge of the objects are well mastered. This is typically the case in **industry** that propose to build from hand or machine made well known components.
 
-- observation is more adapted in domain where the knowledge is incomplete, or only a small part (either in terms of space or time) of an object is studied. This is typically the case in science where each information must be kept in its context before deducting a more general law or rule.
+- observation is more adapted in domain where the knowledge is incomplete, or only a small part (either in terms of space or time) of an object is studied. This is typically the case in **science** where each information must be kept in its context before deducting a more general law or rule.
 
