@@ -43,6 +43,7 @@
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
+- [GeotechSynthesisModel](GeotechSynthesisModel)
 - [TypicalDesignArea](TypicalDesignArea)
 - [RiskZone](RiskZone)
 
