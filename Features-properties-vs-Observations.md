@@ -10,7 +10,7 @@ It notably proposes an explanation of what is an observation vs a property of a 
 
 Feature property: one object called the feature (here the smily face) is identified and is associated to a property (here Expression = Happy)
 
-Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
+Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act. Here the information is that an observer called Kathi has 
 
 # Feature properties vs observations
 
