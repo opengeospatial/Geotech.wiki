@@ -1,6 +1,6 @@
 About the distinction between Features properties and observations.
 
-# What is an observation?
+# Definitions
 
 An video introduction by Kathi Schleidt of the observation concept can be found here: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
@@ -12,3 +12,14 @@ Feature property: one object called the feature (here the smily face) is identif
 
 Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
 
+# Feature properties vs observations
+
+Feature properties are a direct way to associate an information to an object. The association is "absolute" in the sense that it is always true.
+
+On the contrary, the observation concept offer the capacity to contextualize an information that is provided.
+
+For those reasons one can see that:
+
+- feature properties perfectly fit domain where the knowledge of the objects are well mastered. This is typically the case in industry that propose to build from hand made or machine made components.
+
+- observation is more adapted in domain where the knowledge is incomplete, or only a small part (either in terms of space or time) of an object is studied. This is typically the case in science where each information must be kept in its context before deducting a more general law or rule.
