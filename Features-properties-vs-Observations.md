@@ -2,7 +2,7 @@ About the distinction between Features properties and observations.
 
 # Definitions
 
-An video introduction by Kathi Schleidt of the observation concept can be found here: https://www.youtube.com/watch?v=bYDSgs2fKLk
+A video introduction by Kathi Schleidt of the observation concept can be found here: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
 It notably proposes an explanation of what is an observation vs a property of a feature. The picture below makes it clear.
 
