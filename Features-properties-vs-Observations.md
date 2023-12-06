@@ -12,7 +12,7 @@ Feature property: one object called the feature (here the smily face) is identif
 
 Observation: a dedicated object called the observation is set. It is more exactly an act which itself have some properties that enable to define the context and also the result of the observation act.
 
-# Feature properties vs observations and when to use or the other
+# Feature properties vs observations and when to use one or the other
 
 Feature properties are a direct way to associate an information to an object. The association is "absolute" in the sense that it is always true, no matter when, who/what is involved in describing the object. For example, the name of a person, its date of birth.
 
