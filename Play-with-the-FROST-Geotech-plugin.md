@@ -32,7 +32,7 @@ Get the observations from this DataStream
 
 # More more complex queries
 
-Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]
+**Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]**
 
 ```
 https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)?
@@ -58,9 +58,12 @@ https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryT
 ```
 
 
-Get this same result in csv is Currently not possible unfortunately, but Hylke has plans for it.
+**Get this same result in csv**
 
-Get the CPT tests in this perimeter that match this lithology
+> is Currently not possible unfortunately, but Hylke has plans for it.
+
+**Get the CPT tests in this perimeter that match this lithology (Rock)**
+
 Given that BhTrajectoryThings(9) is the trajectory with the CPT test:
 ```
 https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)/BhSamplings?
@@ -69,7 +72,7 @@ https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryT
     and atPosition lt BhTrajectoryThing/BhCollarThing/RelatedBhCollarThings/BhTrajectoryThings/BhSamplings/toPosition
 ```
 
-Get the results of those same CPT tests
+**Get the results of those same CPT tests**
 
 ```
 https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)/BhSamplings?
