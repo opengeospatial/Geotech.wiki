@@ -58,9 +58,7 @@ https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryT
 ```
 
 
-Get this same result in csv
-
-> Hylke's Magic Request 2
+Get this same result in csv is Currently not possible unfortunately, but Hylke has plans for it.
 
 Get the CPT tests in this perimeter that match this lithology
 Given that BhTrajectoryThings(9) is the trajectory with the CPT test:
