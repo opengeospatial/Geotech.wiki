@@ -1,1 +1,0 @@
-This page is about relevant queries you may do with the FROST Geotech plugin
