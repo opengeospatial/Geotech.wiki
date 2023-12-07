@@ -7,7 +7,7 @@ Get a list of all the geotechTests in this STA (supposing the STA only contains 
 > https://[FrostGeotechServerAddress]/v1.1/Sensors
 
 Get a list of all the geotechTests that are of type CPT
-> https://[FrostGeotechServerAddress]/v1.1/Sensors?$filter=sensortype eq ‘https://data.geoscience.fr/ncl/Proc/86’
+> https://[FrostGeotechServerAddress]/v1.1/Sensors?$filter=sensortype eq 'https://data.geoscience.fr/ncl/Proc/86'
 
 Get the description of one test by ID: 
 
@@ -32,7 +32,7 @@ Get the observations from this DataStream
 
 # More more complex queries
 
-**Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]**
+**Get the results of the available DataStreams associated to my Geotechtest organised this way : (Depth, Result for property 1, Result for property 2, ...)**
 
 ```
 https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)?
