@@ -63,8 +63,13 @@ Get this same result in csv
 > Hylke's Magic Request 2
 
 Get the CPT tests in this perimeter that match this lithology
-
-> Hylke's Magic Request 3
+Given that BhTrajectoryThings(9) is the trajectory with the CPT test:
+```
+https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)/BhSamplings?
+  $filter=BhTrajectoryThing/BhCollarThing/RelatedBhCollarThings/BhTrajectoryThings/BhSamplings/BhSamples/Observations/result eq 'Rock'
+    and atPosition gt BhTrajectoryThing/BhCollarThing/RelatedBhCollarThings/BhTrajectoryThings/BhSamplings/fromPosition 
+    and atPosition lt BhTrajectoryThing/BhCollarThing/RelatedBhCollarThings/BhTrajectoryThings/BhSamplings/toPosition
+```
 
 Get the results of those same CPT tests
 
