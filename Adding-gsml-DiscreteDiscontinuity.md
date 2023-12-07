@@ -14,13 +14,13 @@ In [GeoSciML](https://docs.ogc.org/is/16-008/16-008.html#82), the concept of Geo
 
 The proposed definition for gsml:DiscreteDiscontunuity is
 
-> TBC
+> Any interuption of the continuity in the rock material with its attendant mechanical, hydraulic and thermal properties.
 
 
 
 # For which geotech concept do we want to use gsml:DiscreteDiscontinuity?
 
-gsml:DiscreteDiscontinuity is identified to realize the geotech concept called [GeotechUnit](https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity).
+gsml:DiscreteDiscontinuity is identified to realize the geotech concept called [DiscreteDiscontinuity](https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity).
 
 
 # Geotechnical properties
