@@ -1,4 +1,4 @@
-# Position in GeoSciML
+# Definition
 
 The proposal is to have gsml:GeotechUnit defined as
 
