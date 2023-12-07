@@ -19,7 +19,7 @@ gsml:GeotechUnit is identified to realize the geotech concept called [GeotechUni
 
 # How representations / geometries should be handled for gsml:DiscreteDiscontinuity?
 
-As gsml:GeotechUnit is proposed as a specialization of gsml:GeologicUnit which it itself a specialization of a GeologicFeature it intherits its capacity to be associated to a gsml:MappedFeature which is intended to be one possible representation of the concept.
+As gsml:GeotechUnit is proposed as a specialization of gsml:GeologicUnit which it itself a specialization of a GeologicFeature it intherits its capacity to be associated to (multiple) gsml:MappedFeature which are intended to each one to be possible representation of the concept.
 
 # Geotechnical properties
 
