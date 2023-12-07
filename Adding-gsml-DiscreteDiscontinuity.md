@@ -25,7 +25,7 @@ gsml:DiscreteDiscontinuity is identified to realize the geotech concept called [
 
 # How representations / geometries should be handled for gsml:DiscreteDiscontinuity?
 
-As gsml:DiscreteDiscontinuity is proposed as a specialization of gsml:GeologicStructure which it itself a specialization of a GeologicFeature it intherits its capacity to be associated to (multiple) gsml:MappedFeature which are intended to each one to be possible representation of the concept
+As gsml:DiscreteDiscontinuity is proposed as a specialization of gsml:GeologicStructure which it itself a specialization of a GeologicFeature it intherits its capacity to be **associated to (multiple) gsml:MappedFeature** which are intended to each one to be possible representation of the concept
 
 
 # Geotechnical properties
