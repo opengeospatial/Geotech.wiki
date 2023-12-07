@@ -7,7 +7,7 @@ From [GroundwaterML2](https://docs.ogc.org/is/19-013/19-013.html#toc31):
 
 # For which geotech concept do we want to use gwml2:FluidBody?
 
-gwml2:FluidBody is identified to realize the geotech concept called [HydrogeoUnit](https://github.com/opengeospatial/Geotech/wiki/FluidBody).
+gwml2:FluidBody is identified to realize the geotech concept called [FluidBody](https://github.com/opengeospatial/Geotech/wiki/FluidBody).
 
 
 # Proposed adjustements for geotech
