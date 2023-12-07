@@ -34,7 +34,29 @@ Get the observations from this DataStream
 
 Get the results of the available DataStreams associated to my Geotechtest organised this way : [Depth, Result for property 1, Result for property 2, ...]
 
-> Hylke's Magic Request 1
+```
+https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(9)?
+  $select=name&
+  $expand=BhSamplings(
+    $orderBy=atPosition;
+    $select=atPosition,time;
+    $expand=BhSamples(
+      $top=1;
+      $select=name;
+      $expand=Observations(
+        $top=3;
+        $select=result,phenomenonTime;
+        $expand=Datastream(
+          $select=unitOfMeasurement;
+          $expand=ObservedProperty(
+            $select=name
+          )
+        )
+      )
+    )
+  )
+```
+
 
 Get this same result in csv
 
