@@ -2,11 +2,15 @@
 
 This page is about how geometries are currently handled by OGC standards.
 
-# GML, GeoJSON and co
+# GML
 
-As written [here](https://www.ogc.org/standard/gml/), 
+As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Language (GML) from OGC is 
 
-> The Geography Markup Language (GML) is an XML grammar for expressing geographical features. GML serves as a modeling language for geographic systems as well as an open interchange format for geographic transactions on the Internet. GML is also an ISO standard ([ISO 19136:2007](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=32554)).
+> an XML grammar for expressing geographical features. GML serves as a modeling language for geographic systems as well as an open interchange format for geographic transactions on the Internet. GML is also an ISO standard ([ISO 19136:2007](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=32554)).
+
+#GeoJson
+
+Contrary to some belief, GeoJson is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force)
 
 
 # Geo3DML
