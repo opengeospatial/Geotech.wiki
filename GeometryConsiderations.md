@@ -8,7 +8,8 @@ As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Langu
 
 > an XML grammar for expressing geographical features. GML serves as a modeling language for geographic systems as well as an open interchange format for geographic transactions on the Internet. GML is also an ISO standard ([ISO 19136:2007](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=32554)).
 
-#GeoJson
+
+# GeoJson
 
 Contrary to some belief, GeoJson is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force). One current limitation of GeoJSON is the fact that it is only handling one coordinate reference system (CRS): EPSG:4326.
 
