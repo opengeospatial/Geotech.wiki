@@ -9,8 +9,8 @@ OGC is an international industry consortium participating in a consensus process
 GeoSciML. The geoscience standards also rely on the ISO19156 standard that is a cross domain model for Observations, Measurements and Sampling.
 
 Contributors from OGC include:
+- Mickaël Beaufils, GeoScienceDWG Chairman, GeotechIE Leader, BRGM
 - Scott Simmons, OGC Chief Standards Officer
-- Mickael Beaufils, GeoScienceDWG Chairman, GeotechIE Leader, BRGM
 - Kathi Schleidt, OMS SWG co-chair, DataCove
 - Hylke van der Schaaf, SensorThingsAPI SWG co-chair, Fraunhofer IOSB
 
