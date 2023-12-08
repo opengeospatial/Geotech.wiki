@@ -16,7 +16,7 @@ It notably proposes an explanation of what is an observation vs a property of a 
 
 Feature properties are a direct way to associate an information to an object. The association is "absolute" in the sense that it is always true, no matter when, who/what is involved in describing the object. For example, the name of a person, its date of birth.
 
-On the contrary, the observation concept offer the capacity to contextualize an information that is provided. For example, the time, the location, the method, the observer: that is to say conditions in which the information was obtained.
+On the contrary, the observation concept offer the capacity to contextualize an information that is provided. For example, the time, the location, the method, the observer: that is to say conditions in which the information was obtained and may have an important impact on the validity of the result.
 
 For those reasons one can see that:
 
