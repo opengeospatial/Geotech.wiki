@@ -10,7 +10,7 @@ As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Langu
 
 #GeoJson
 
-Contrary to some belief, GeoJson is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force)
+Contrary to some belief, GeoJson is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force). One current limitation of GeoJSON is the fact that it is only handling one coordinate reference system (CRS): EPSG:4326.
 
 
 # Geo3DML
@@ -19,3 +19,8 @@ In [Geo3DML: A standard-based exchange format for 3D geological models](https://
 
 
 # Voxels
+
+
+# The concept of gsml:MappedFeature in GeoSciML
+
+The fact that models of the earth and their features can be represented in different way is something well understood and managed in GeoSciML. The concept of Mapped Feature, that 
