@@ -7,9 +7,9 @@ From [GroundwaterML2](https://docs.ogc.org/is/19-013/19-013.html#toc40):
 
 # For which geotech concept do we want to use gwml2:HydroGeoVoid?
 
-gwml2:HydroGeoVoid is identified to realize the geotech concept called [Void](https://github.com/opengeospatial/Geotech/wiki/Void).
-
 The name HydroGeoVoid makes it very hydrogeology oriented, yet the definition is generic enough for the geotech purpose.
+
+gwml2:HydroGeoVoid is identified to realize the geotech concept called [Void](https://github.com/opengeospatial/Geotech/wiki/Void).
 
 
 # Existing attributes
