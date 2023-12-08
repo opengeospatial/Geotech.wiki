@@ -6,7 +6,7 @@ From the [EPOS dedicated schema](https://data.geoscience.earth/def/eposl.xsd):
 
 # For which geotech concept do we want to use eposl:ModelView?
 
-eposl:ModelView is intended as a realization of the [Geomodel](https://github.com/opengeospatial/Geotech/wiki/Geomodel) concept
+eposl:ModelView is intended as a realization of the [Geomodel](https://github.com/opengeospatial/Geotech/wiki/Geomodel) concept and especially one of its specialization the [GeotechSynthesisModel](https://github.com/opengeospatial/Geotech/wiki/GeotechSynthesisModel)
 
 
 # Proposed adjustements for geotech
