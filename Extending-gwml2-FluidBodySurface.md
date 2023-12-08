@@ -12,4 +12,19 @@ gwml2:FluidBodySurface is identified to realize the geotech concept called [Flui
 
 # Proposed adjustements for geotech
 
+Existing 
+
+<html>
+<body>
+<!--StartFragment-->
+Attribute | Type and Multiplicity | Definition
+-- | -- | --
+gwSurfaceShape | Surface | Geometry / position of the surface.
+gwSurfaceType | SurfaceType | Type of fluid body surface, e.g., piezometric, potentiometric, water table, salt wedge, etc.
+gwSurfaceMetadata | ObservationMetadata | Date, time, method, etc., of the observation or calculation of the surface.
+
+<!--EndFragment-->
+</body>
+</html>
+
 We recommend the addition of those optional properties:
