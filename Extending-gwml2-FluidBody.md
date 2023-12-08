@@ -9,8 +9,6 @@ From [GroundwaterML2](https://docs.ogc.org/is/19-013/19-013.html#toc31):
 
 gwml2:FluidBody is identified to realize the geotech concept called [FluidBody](https://github.com/opengeospatial/Geotech/wiki/FluidBody).
 
-                                                                                                  |
-
 # Proposed adjustements for geotech
 
 We recommend the addition of those optional properties:
