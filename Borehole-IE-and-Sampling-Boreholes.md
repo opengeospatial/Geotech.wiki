@@ -1,6 +1,10 @@
 # About the Borehole Interoperability Experiment
 
-Link to the Github: https://github.com/opengeospatial/boreholeie
+Following the birth of the OGC GeoScience DWG in September 2017, an Interoperability Experiment about Borehole data was launched.
+
+Starting in March 2018, during the Orleans OGC TC, the GeoScience DWG work on how connect several existing borehole definitions.
+
+More details about this initiative can be found on the [Borehole IE Github](https://github.com/opengeospatial/boreholeie).
 
 
 # Engineering report
