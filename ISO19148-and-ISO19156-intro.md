@@ -1,6 +1,6 @@
 For the data modelling on the GeoTech IE, in addition to the basic OGC geospatial standards, the following two standards where of core interest, strongly guiding the final data model.
 
-### ISO19148 
+# ISO19148 
 
 Linear Referencing Systems enable the specification of positions along linear objects. The approach is
 based upon the Generalized Model for Linear Referencing[12] first standardized within ISO 19133:2005.
@@ -19,7 +19,7 @@ its attributes. The resultant linear segments are attributed with just the attri
 segmentation process, ensuring that the linear segments are homogeneous in value for these segmenting
 attributes.
 
-### ISO19156 
+# ISO19156 
 
 The Observations, Measurements, and Samples standard (OMS), jointly prepared and published by the Open Geospatial Consortium and ISO/TC 211 as OGC Abstract Specification Topic 20 (OGC 20-082r4) and ISO 19156:2023, defines a conceptual schema for observations, for features involved in the observation process, and for features involved in sampling when making observations. Models support the exchange of information describing observation acts and their results, both within and between different scientific and technical communities.
 
@@ -30,3 +30,11 @@ The abstract data models described in OMS provide common concepts and logical st
 The work on revising existing OMS-related OGC Implementation Standards to fully comply with the OGC 20-082r4 requirements is in progress in OGC, including Sensor Things API and Timeseries Markup Language. Work is also underway for harmonization between the already closely related OMS and the W3C SSN/SOSA Standards. New OGC Implementation Standards are being pursued for OMS JSON encoding and OMS related dataset metadata led by the OGC OMS Standards Working Group.
 
 The OMS family of Standards contribute to the FAIR (Findable, Accessible, Interoperable, Reusable) principles for various kinds of measurable information, including environmental monitoring as well as remote and in-situ sensing by providing a common conceptual framework for discovering, collecting, and analyzing related information from various sources and data providers.
+
+# For which geotech concepts do we propose to use ISO19148 and ISO19156?
+
+Those data models and the extensions designed for them are proposed in order to realize all the concepts listed in [Book A](https://github.com/opengeospatial/Geotech/wiki/Book-A-organization-and-components), including:
+- [Observation](https://github.com/opengeospatial/Geotech/wiki/Observation)
+- [Sampling](https://github.com/opengeospatial/Geotech/wiki/Sampling)
+- [Borehole](https://github.com/opengeospatial/Geotech/wiki/Borehole)
+- [MaterialSample](https://github.com/opengeospatial/Geotech/wiki/MaterialSample)
