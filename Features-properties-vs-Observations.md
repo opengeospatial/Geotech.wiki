@@ -25,3 +25,5 @@ For those reasons one can see that:
 - observation is very relevant in domain where the knowledge is incomplete, or when only a small part (either in terms of space or time) of an object is studied. This is typically the case in **science** where each information must be kept in its context before (possibly) deducting a more general law or rule.
 
 # When to use one or the other in geotechnics
+
+Information obtained through a process of observation, measurement, interpretation or even calculus fit the concept of observation and shall be exposed that way.
