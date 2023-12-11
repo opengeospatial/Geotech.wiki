@@ -49,6 +49,7 @@
 
 # GeoTech Model 
 - [About the conceptual model](Conceptual-model)
+- [Realization of the geotech concepts with ISO and OGC standards](Realizing-geotech-concepts-with-OGC-standards)
 
 ### General considerations
 - [About the Borehole IE and Sampling Boreholes](Borehole-IE-and-Sampling-Boreholes)
