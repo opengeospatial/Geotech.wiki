@@ -8,9 +8,7 @@ and
 
 > ISO 19156 was designed in order to describe observations, measurements and samples.
 
-The motivation to connect ISO 19148 and ISO 19156 is to have the capacity to describe observations, measurements and samples that are linear referenced.
-
-In Geotechnics, one major use case is borehole data.
+The motivation to connect ISO 19148 and ISO 19156 is to have the capacity to describe observations, measurements and samples that are linear referenced. In Geotechnics, one major use case for that is borehole data.
 
 
 # Methodology
