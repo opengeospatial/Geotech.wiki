@@ -1,3 +1,20 @@
+# Motivation
+
+As described in this [Brief introduction to ISO 19148 and ISO 19156](https://github.com/opengeospatial/Geotech/wiki/ISO19148-and-ISO19156-intro),
+
+> ISO 19148 was designed in order to expression locations along a linear object,
+
+and
+
+> ISO 19156 was designed in order to describe observations, measurements and samples.
+
+The motivation to connect ISO 19148 and ISO 19156 is to have the capacity to describe observations, measurements and samples that are linear referenced.
+
+In Geotechnics, one major use case is borehole data.
+
+
+# Methodology
+
 In order to explain out approach toward integrating the concepts from Linear Referencing (ISO 19148) with parallel concepts from the Sampling part of Observations, Measurements and Samples (ISO 19156), we start with an example provided with the Linear Referencing standard.
 When specifying a feature located along a linear feature, 19148 utilizes the FeatureEvent Class. This Event references:
 - the linear feature under consideration. Association role: linearElement
