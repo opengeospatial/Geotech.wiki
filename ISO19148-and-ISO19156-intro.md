@@ -38,3 +38,7 @@ Those data models and the extensions designed for them are proposed in order to 
 - [Sampling](https://github.com/opengeospatial/Geotech/wiki/Sampling)
 - [Borehole](https://github.com/opengeospatial/Geotech/wiki/Borehole)
 - [MaterialSample](https://github.com/opengeospatial/Geotech/wiki/MaterialSample)
+
+# How do we propose to connect ISO19148 and ISO19156?
+
+The connection is detailled in [this chapter](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
