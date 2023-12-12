@@ -74,7 +74,7 @@
 - [Extending gsml:Fold](Extending-gsml-Fold)
 - [Extending gsml:Contact](Extending-gsml-Contact)
 - [Adding gsml:GeotechUnit](Adding-gsml-GeotechUnit)
-- [Adding gsml:DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
+- [Extending gsml:Joint](Extending-gsml-Joint)
 
 ### GroundWaterML2
 - [A brief introduction to GroundWaterML2](About-GWML2)
