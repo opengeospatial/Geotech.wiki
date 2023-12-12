@@ -4,12 +4,15 @@ The gsml:Joint concept is not mentionned in the [GeosciML v4.1 specifications](h
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/9d97f708-b57f-4468-9683-6679390c34fe)
 
-A gsml:Joint is then defined as a specialization of a Fracture which is itself a specialization of a Geologic Structure and also as: 
+A gsml:Joint is defined as a:
 
 > Fracture across which there is no displacement at the scale of interest.
 
+Which is itself defined as a specialization of a Fracture defined as:
 
-# For which geotech concept do we want to use gsml:DiscreteDiscontinuity?
+> Fractures are cracks in the earth surface. If there is no displacement it is a joint. If there is displacement and you are in the brittle zone it is a fault. In the ductile zone, a fracture with displacement with fracture is called a shear.  FaultSurface as a separate class is not considered necessary for GeoSciML 2. Recording observations on FaultSurface should be in observation and measurement. The observation needs to be able to distinguish the type of measurement made (PropertyType)
+
+# For which geotech concept do we want to use gsml:Joint?
 
 gsml:Joint is identified to realize the geotech concept called [DiscreteDiscontinuity](https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity).
 
