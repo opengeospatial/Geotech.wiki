@@ -1,6 +1,6 @@
 # Definition
 
-The gsml:Joint concept is not described in the [GeosciML v4.1 specifications](https://docs.ogc.org/is/16-008/16-008.html) but is clearly identified in the [UML model](https://geosciml.org/doc/geosciml/4.1/documentation/html/) as part of the Geologic Structure Details.
+The gsml:Joint concept is not mentionned in the [GeosciML v4.1 specifications](https://docs.ogc.org/is/16-008/16-008.html) but is clearly identified in the [UML model](https://geosciml.org/doc/geosciml/4.1/documentation/html/) as part of the Geologic Structure Details.
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/9d97f708-b57f-4468-9683-6679390c34fe)
 
