@@ -2,9 +2,13 @@
 
 The concept of gsml:Joint is part of the extended data model of GeoSciML.
 
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/9d97f708-b57f-4468-9683-6679390c34fe)
+
 A Joint is defined as a specialization of a Fracture which is itself a specialization of a Geologic Structure.
 
-Here is the [definition of a Joint from GeoSciML](:
+The gsml:Joint concept is not described in the [GeosciML v4.1 specifications](https://docs.ogc.org/is/16-008/16-008.html) but is clearly identified in the [UML model](https://geosciml.org/doc/geosciml/4.1/documentation/html/).
+
+A gsml:Joint is then defined as: 
 
 > Fracture across which there is no displacement at the scale of interest.
 
