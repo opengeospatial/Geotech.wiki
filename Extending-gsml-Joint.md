@@ -8,7 +8,7 @@ A gsml:Joint is defined as a:
 
 > Fracture across which there is no displacement at the scale of interest.
 
-Which is itself defined as a specialization of a gsml:Fracture defined as:
+gsml:Joint is as a specialization of a gsml:Fracture defined which is defined as:
 
 > Fractures are cracks in the earth surface. If there is no displacement it is a joint. If there is displacement and you are in the brittle zone it is a fault. In the ductile zone, a fracture with displacement with fracture is called a shear.
 
