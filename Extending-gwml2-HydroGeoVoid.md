@@ -24,6 +24,6 @@ gwml2:HydroGeoVoid is identified to realize the geotech concept called [Void](ht
 | gwVoidVolume       | Measurement           | Volume of the void.                                                                                                                |
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
-We recommend the addition of those optional properties:
+We recommend the addition of these optional properties:
