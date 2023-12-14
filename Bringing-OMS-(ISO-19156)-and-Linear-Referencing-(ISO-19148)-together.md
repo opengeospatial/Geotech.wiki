@@ -13,7 +13,7 @@ The motivation to connect ISO 19148 and ISO 19156 is to have the capacity to des
 
 # Methodology
 
-In order to explain out approach toward integrating the concepts from Linear Referencing (ISO 19148) with parallel concepts from the Sampling part of Observations, Measurements and Samples (ISO 19156), we start with an example provided with the Linear Referencing standard.
+In order to explain our approach toward integrating the concepts from Linear Referencing (ISO 19148) with parallel concepts from the Sampling part of Observations, Measurements and Samples (ISO 19156), we start with an example provided with the Linear Referencing standard.
 When specifying a feature located along a linear feature, 19148 utilizes the FeatureEvent Class. This Event references:
 - the linear feature under consideration. Association role: linearElement
 - information where along this linear feature (distance relative to the origin of the linear feature) the linearly referenced feature is located (this can be a point or interval. dataTypes AtLocation and FromToLocation provided for this information). Association role: location
