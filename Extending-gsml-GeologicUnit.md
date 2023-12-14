@@ -12,7 +12,7 @@ More specifically, gsml:GeologicUnit definition is large and enable to address d
 
 In geotechnics, when speaking about a geologic unit, the most common understanding is "Lithostratigraphic Unit".
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
-We recommend the addition of those properties:
+We recommend the addition of these properties:
 
