@@ -18,8 +18,6 @@ The observation could be considered to carry “property-level” instance metad
 |DIGGS|Observation|An interval or region defined at a sampling feature that contains qualitative observations or interpretations.|
 |DIGGS|Measurement|An act or event whose results are quantitative estimates of the values of properties of the target of an investigation. DIGGS currently has three specialized measurement objects, 1) a Test, which is a measurement made over a spatial domain, such as laboratory tests on samples collected in the field, or in-situ tests where measurements are made directly on site, 2) monitoring activities, which are measurements made over a temporal domain, such as water level measurements or inclinometer readings, and 3) a Material Test, which is for measurements made on material samples that are manufactured such that the result pertains only to the sample and not to any associated location. |
 
-# Properties
-
 # FAQ
 
 ## Observations and / or measurements?
