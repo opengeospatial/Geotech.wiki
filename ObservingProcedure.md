@@ -12,7 +12,7 @@ Description of steps performed in order to determine the value of an observableP
 |Source|Type|Link|Definition|
 |-|-|-|-|
 |BRGM|Registry|https://data.geoscience.fr/ncl/Proc|This register lists the different methods and processes that can be used to acquire knowledge.|
-|DIGGS||||
+|DIGGS|XML Schema|https://www.diggsml.org/schemas/2.5.a/Geotechnical.xsd|This schema document contains the currently adopted test procedure methods (objects),  their properties and property definitions. In instance documents, these objects are contained within a parent Test or MaterialTest measurement object|
 
 
 # A non-exhaustive list of ObservingProcedure for geotechnics includes
