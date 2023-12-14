@@ -10,6 +10,6 @@ From [GroundwaterML2](https://docs.ogc.org/is/19-013/19-013.html#toc35):
 gwml2:HydroGeotUnit is identified to realize the geotech concept called [HydrogeoUnit](https://github.com/opengeospatial/Geotech/wiki/HydroGeoUnit).
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
 We recommend the addition of those optional properties:
