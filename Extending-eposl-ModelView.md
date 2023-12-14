@@ -13,6 +13,6 @@ From the [EPOS dedicated schema](https://data.geoscience.earth/def/eposl.xsd):
 eposl:ModelView is intended as a realization of the [Geomodel](https://github.com/opengeospatial/Geotech/wiki/Geomodel) concept and especially one of its specialization the [GeotechSynthesisModel](https://github.com/opengeospatial/Geotech/wiki/GeotechSynthesisModel)
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
-We recommend the addition of those properties:
+We recommend the addition of these properties:
