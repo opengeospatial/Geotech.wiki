@@ -27,9 +27,9 @@ In addition, we provide the same image including the relevant interfaces from th
 # Conceptual Borehole Model with all Sampling Classes
 In order to provide detailed information on how the Samples have been created, as well as any additional processing steps performed on these samples, the additional featureTypes from the OMS Sampling model have also been added. The following classes have been added to the diagram below:
 - BH_Sampler: a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more Sample(s).
-- BH_SamplingProcedure: description of preparation steps performed on a Sample. 
+- BH_SamplingProcedure: description of steps used to create or transform a Sample. 
 - BH_PreparationStep: an individual step pertaining to a PreparationProcedure.
-- BH_PreparationProcedure: description of preparation steps performed on a Sample. 
+- BH_PreparationProcedure: description of preparation steps performed on a Sample that is being observed. 
 
 ![BoreholeSamplingComplete](https://github.com/opengeospatial/Geotech/assets/11915304/966da38a-6822-485e-96ef-614cd8612f11)
 
