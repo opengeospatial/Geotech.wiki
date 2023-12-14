@@ -9,4 +9,4 @@ From [GeoSciML v4.1](https://docs.ogc.org/is/16-008/16-008.html#84):
 gsml:Contact is identified to realize the geotech concept called [Contact](https://github.com/opengeospatial/Geotech/wiki/Contact).
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
