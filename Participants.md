@@ -34,8 +34,7 @@ Contributors from AGS include:
 
 ## DIGGS
 
-Data Interchange for Geotechnical and Geoenvironmental Specialists. DIGGS is used in the United States. It has been based on the AGS data format, yet using IT technologies like XML and GML. DIGGS supports any language, and any unit system and it can reference any codes, units, or language 
-conventions. It is currently being expanded to handle other types of geotechnical data from sources such as pile load testing, performance monitoring instrumentation, and geo-environmental site monitoring.
+DIGGS is the acronym for Data Interchange for Geotechnical and Geoenvironmental Specialists. DIGGS is being developed primarily for use in the United States and has been adopted as the "Provisional Standard Practice for Digital Interchange of Geotechnical Data" by AASHTO, the association that represents highway and transportation departments across the US and serves as a liaison between State departments of transportation and the Federal government. DIGGS builds off of the AGS data dictionary for exploratory data, and utilizes existing technologies and standards (eg. XML, GML, WITSML, OMS) in its schema design. Although initially focused on exploratory data collected in US practice, DIGGS supports 1D, 2D, and 3D sampling geometries, any language, and can reference any codes, units, or language conventions, and thus is designed to be extensible and compatible with non-US practice. Beyond exploratory data obtained from boreholes, trenches and outcrops, DIGGS is being extended to exchange field survey geophysical data, construction data from grouting and pile load testing activities, performance monitoring instrumentation, and geo-environmental site monitoring.
 
 Contributors from DIGGS include:
 - Dan Ponti, DIGGS Steering Comitee
