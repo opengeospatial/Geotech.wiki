@@ -8,7 +8,7 @@ A quality (property, characteristic) of the feature-of-interest that can be obse
 |Source|Type|Link|Definition|
 |-|-|-|-|
 |BRGM|Registry|https://data.geoscience.fr/ncl/ObsProp|This register contains the observable properties.|
-|DIGGS||||
+|DIGGS|XML file|https://www.diggsml.org/dictionaries/DIGGSTestPropertyDefinitions.xml|This is an XML dictionary file (extension of GML Dictionary) containing the controlled property code, name, definition and associated test procedures for currently adopted observed properties for DOGGS Test and Monitor measurement objects|
 
 
 # A non-exhaustive list of Observable Properties for geotechnics includes
