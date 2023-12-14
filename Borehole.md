@@ -1,6 +1,6 @@
 # What is a Borehole?
 
-A Borehole is the generalized term for any narrow shaft drilled in the ground, either vertically, horizontally, or inclined.
+A Borehole is the generalized term for any narrow shaft drilled in the ground, either vertically, horizontally, inclined, or deviated.
 
 # Realizations
 
