@@ -1,12 +1,12 @@
 # Welcome to the Geotech IE wiki!
 
-This wiki provide an overview of the vision that is built in this Interoperability Experiment.
+This wiki provides an overview of the vision that is built in this Interoperability Experiment.
 
 **Please notice this is a work and progress and adjustments are very prone to happen.**
 
 Most pages of this wiki are associated to a GitHub issue that you can use for providing feedback.
 
-For more information about the initiative, please have a look to : https://www.ogc.org/projects/initiatives/geotechie
+For more information about the initiative, please see : https://www.ogc.org/projects/initiatives/geotechie
 
 ## Introduction
 
