@@ -24,25 +24,25 @@ The observation could be considered to carry “property-level” instance metad
 
 ## Observations and / or measurements?
 
-Several distinctions can be made between Observations and Measurements. A common one being that Observations enable to get qualitative results whereas Measurements enable to get quantitative results.
+Several distinctions can be made between Observations and Measurements. A common one being that Observations provide qualitative results whereas Measurements provide quantitative results.
 
-The proposed conceptual model does not enter such distinction. Yet soft typing can be applied if this distinction is made necessary.
+The proposed conceptual model does not make this distinction. Yet soft typing can be applied if this distinction is considered necessary.
 
-The DIGGS standard propose an explicit distinction between Observations and Measurements.
+The DIGGS standard proposes an explicit distinction between Observations and Measurements.
 
 
 ## How to deal with multiple Observations / measurements?
 
 It is very common for a procedures or test (especially for measurements) to provide a result composed of multiple values. This includes time series, z-series.
 
-The proposed conceptual model offers a fine granularity which aims at being able to get any value separately. Each single observation or measurement (eg. at a specific time of a timeserie and/or at a specific location of a z-serie) is then contextualized and associated to its procedure and other metadata.
+The proposed conceptual model offers a fine granularity which aims at being able to get any value separately. Each single observation or measurement (eg. at a specific time of a timeseries and/or at a specific location of a z-series) is then contextualized and associated to its procedure and other metadata.
 
 
 ## I don't want to retrieve single observations / measurements but have them grouped
 
-Grouping of observations and measurements having some similarities is basic functions that Observation APIs shall be able to manage.
+Grouping of observations and measurements having some similarities is a basic function that Observation APIs shall be able to manage.
 
-Common grouping criteria includes: ObservingProcedure, ObservedProperty, Time, Location and/or FeatureOfInterest.
+Common grouping criteria include: ObservingProcedure, ObservedProperty, Time, Location and/or FeatureOfInterest.
 
 OGC APIs like SensorThingAPI offer such capacity.
 
