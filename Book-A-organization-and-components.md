@@ -41,7 +41,7 @@ This include:
 
 ## Why focusing on acts and not just providing results?
 
-The proposed conceptual model follow the principles of ISO 19156 for Observations, Measurements and Samples.
+The proposed conceptual model follows the principles of ISO 19156 for Observations, Measurements and Samples.
 
 In geotechnics and in many other domains results must be contextualized and can only be used in a specific context.
 
