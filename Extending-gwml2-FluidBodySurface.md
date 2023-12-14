@@ -30,4 +30,4 @@ gwml2:FluidBodySurface is identified to realize the geotech concept called [Flui
 |             | Role: gwBodySurface         | Role: gwSurfaceBody         |
 
 ### Additionnal attributes:
-We recommend the addition of those optional properties:
+We recommend the addition of these optional properties:
