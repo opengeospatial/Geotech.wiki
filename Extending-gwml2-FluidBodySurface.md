@@ -10,7 +10,7 @@ From [GroundwaterML2](https://docs.ogc.org/is/19-013/19-013.html#toc40):
 gwml2:FluidBodySurface is identified to realize the geotech concept called [FluidBodySurface](https://github.com/opengeospatial/Geotech/wiki/FluidBodySurface).
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
 ### Existing attributes:
 | Attribute         | Type and Multiplicity | Definition                                                                                   |
