@@ -9,6 +9,6 @@ From [GeoSciML v4.1](https://docs.ogc.org/is/16-008/16-008.html#93):
 gsml:ShearDisplacementStructure is identified to realize the geotech concept called [Fault](https://github.com/opengeospatial/Geotech/wiki/Fault).
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
-We recommend the addition of those properties:
+We recommend the addition of these properties:
