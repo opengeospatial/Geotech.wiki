@@ -9,6 +9,6 @@ From [GeoSciML v4.1](https://docs.ogc.org/is/16-008/16-008.html#87):
 gsml:Fold is identified to realize the geotech concept called [Fold](https://github.com/opengeospatial/Geotech/wiki/Fold).
 
 
-# Proposed adjustements for geotech
+# Proposed adjustments for geotech
 
-We recommend the addition of those properties:
+We recommend the addition of these properties:
