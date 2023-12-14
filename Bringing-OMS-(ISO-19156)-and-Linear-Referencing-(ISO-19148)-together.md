@@ -2,7 +2,7 @@
 
 As described in this [Brief introduction to ISO 19148 and ISO 19156](https://github.com/opengeospatial/Geotech/wiki/ISO19148-and-ISO19156-intro),
 
-> ISO 19148 was designed in order to expression locations along a linear object,
+> ISO 19148 was designed in order to express locations along a linear object,
 
 and
 
