@@ -14,6 +14,6 @@ This is very common with repeated measurements like time series, or measurements
 
 This concept is explained further in this video: https://www.youtube.com/watch?v=bYDSgs2fKLk
 
-Going further with the OGC Specs: https://docs.ogc.org/is/18-088/18-088.html
+Further documentation of the SensorThings v 1.1 API: https://docs.ogc.org/is/18-088/18-088.html
 
-GeotechIE propose to reuse and extend this data model to accomodate the provision of borehole data. See [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
+GeotechIE proposes to reuse and extend this data model to accommodate the provision of borehole data. See [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
