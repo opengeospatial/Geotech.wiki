@@ -85,7 +85,7 @@
 
 ### EPOS WP15
 - [A brief introduction to the EPOS TCS GIM](About-EPOS-TCS-GIM)
-- [Extending eposl:modelview](Extending-eposl-ModelView)
+- [Extending eposl:Modelview](Extending-eposl-ModelView)
 
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
