@@ -7,12 +7,12 @@ For those who are not (yet) familiar with the data model from the OGC SensorThin
 
 Thanks to the DataStream concept, that is part of the core STA data model, STA is very suited for use cases where repeated observations and measurements are made. The support for time series is native and is the essence of STA. When it comes to address measurements along a trajectory, STA functions similarly to a time series, except the variable is space and not time.
 
-In practice, measurements along a trajectory are a time series because the results are obtained one after the other. The difference here is that the time parameter is are not recorded or taken into account and the location parameter is preferred to identify each measurement.
+In practice, measurements along a trajectory within a borehole are a kind of time series because the results are obtained one after the other as the hole is advanced. The difference is that the time parameter is not important whereas the location parameter is the important domain for the measurement.
 
 
 ## Extended data model
 
-To improve the support for boreholes, the core sensorthings data model has been extended. The conceptual background of this extension is explained in the page [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model). This data model extension has been implemented as a FROST-Server plugin, together with a security extension that allows fine-grained access control to borehole data:
+To improve the support for boreholes, the core SensorThings data model has been extended. The conceptual background of this extension is explained in the page [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model). This data model extension has been implemented as a FROST-Server plugin, together with a security extension that allows fine-grained access control to borehole data:
 ![image](https://raw.githubusercontent.com/hylkevds/FROST-Server.Plugin.GeoTech/main/Datamodel-SensorThingsApi-GeoTech.drawio.png)
 The image above shows the core STA data model in blue, with the GeoTech data model extension in green and the security extension in yellow.
 
