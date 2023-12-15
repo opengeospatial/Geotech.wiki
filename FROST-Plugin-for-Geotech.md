@@ -5,7 +5,7 @@ For those who are not (yet) familiar with the data model from the OGC SensorThin
 
 # Extending STA for Geotech
 
-Thanks to the DataStream concept, that is part of the core STA data model, STA is very suited for use cases where repeated observations and measurements are made. The support for time series is native and is the essence of STA. When it comes to address measurements along a trajectory, one can see it as very close to a time series, except the variable is space and not time.
+Thanks to the DataStream concept, that is part of the core STA data model, STA is very suited for use cases where repeated observations and measurements are made. The support for time series is native and is the essence of STA. When it comes to address measurements along a trajectory, STA functions similarly to a time series, except the variable is space and not time.
 
 In practice, measurements along a trajectory are a time series because the results are obtained one after the other. The difference here is that the time parameter is are not recorded or taken into account and the location parameter is preferred to identify each measurement.
 
