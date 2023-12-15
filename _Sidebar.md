@@ -97,7 +97,7 @@
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
 - [Approach for CPT](Approach-for-CPT)
 - [Approach for SPT](Approach-for-SPT)
-- [Approach for Borehole logs](Approach-for-Geology-logs)
+- [Approach for Borehole logs](Approach-for-Borehole-logs)
 - [Approach for Atterberg limits](Approach-for-Atterberg-Limits)
 - [Mappings from AGS and DIGGS](Mapping)
 - [EndPoints](STA-endpoints)
