@@ -26,6 +26,8 @@ OGC Features and Geometries JSON will:
 - support solids and multi-solids as geometry types, and
 - provide guidance on how to represent feature properties, e.g., including temporal properties.
 
+The development of FG-JSON happens on: https://github.com/opengeospatial/ogc-feat-geo-json
+
 
 # Geo3DML
 
