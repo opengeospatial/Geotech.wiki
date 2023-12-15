@@ -1,36 +1,64 @@
+The SensorThings API has very powerful query features that keep easy things easy, but still allow very complex requests.
+A good starting explanation on how to query the SensorThings API can be found at the [Getting Data](https://fraunhoferiosb.github.io/FROST-Server/sensorthingsapi/3_GettingData.html) section on the FROST-Documentation website.
+
 This page is about relevant queries you may do with the FROST Geotech plugin
 
 # Simple queries
 
-Get a list of all the geotechTests in this STA (supposing the STA only contains Geotech tests) : 
+## Lists
 
-> https://[FrostGeotechServerAddress]/v1.1/Sensors
+The simplest queries are those that fetch a list of all entities of a type. For instance, getting a list of all the geotechTests (Mapped to Sensor in STA): 
+```
+https://[FrostGeotechServerAddress]/v1.1/Sensors
+```
+Or to get all borehole collars:
+```
+https://[FrostGeotechServerAddress]/v1.1/BhCollarThings
+```
 
-Get a list of all the geotechTests that are of type CPT
-> https://[FrostGeotechServerAddress]/v1.1/Sensors?$filter=sensortype eq 'https://data.geoscience.fr/ncl/Proc/86'
+## Single Entities
 
-Get the description of one test by ID: 
+To get a single entity from a list, add `(<id>)` to the URL of the list. To get the geoTechTest (Sensor) with id `1`:
+```
+https://[FrostGeotechServerAddress]/v1.1/Sensors(1)
+```
+Or to get the borehole collar with id `42`:
+```
+https://[FrostGeotechServerAddress]/v1.1/BhCollarThings(42)
+```
 
-> https://[FrostGeotechServerAddress]/v1.1/Sensors(xxx)
 
+## Related Lists
+
+To get a list of entities related to a certain entity, one can navigate along relations. for instance, to get all Datastreams for Sensor  (geoTechTest) with id `1`:
+```
+https://[FrostGeotechServerAddress]/v1.1/Sensors(1)/Datastreams
+```
+Or to get the Trajectories related to borehole collar `1`:
+```
+https://[FrostGeotechServerAddress]/v1.1/BhCollarThings(1)/BhTrajectoryThings
+```
+Or to get the Datastreams related to a Trajectory `1`:
+```
+https://[FrostGeotechServerAddress]/v1.1/BhTrajectoryThings(1)/Datastreams
+```
+And from there, to get the Observations related to a Datastream `1`:
+```
+https://[FrostGeotechServerAddress]/v1.1/Datastreams(1)/Observations
+```
+
+
+
+## Filtering Lists
+
+All lists can be filtered using the $filter parameter.
+To get a list of all the geotechTests that are of type CPT (sensorType `https://data.geoscience.fr/ncl/Proc/86`):
+```
+https://[FrostGeotechServerAddress]/v1.1/Sensors?$filter=sensortype eq 'https://data.geoscience.fr/ncl/Proc/86'
+```
 
 
 # More complex queries
-
-Get the list of the available DataStreams associated to my Geotechtest
-
-> https://[FrostGeotechServerAddress]/v1.1/Sensors(xxx)/Datastreams
-
-Get the description of one DataStream associated to my Geotechtest
-
-> https://[FrostGeotechServerAddress]/v1.1/Datastreams(yyy)
-
-Get the observations from this DataStream
-
-> https://[FrostGeotechServerAddress]/v1.1/Datastreams(yyy)/Observations
-
-
-# More more complex queries
 
 **Get the results of the available DataStreams associated to my Geotechtest organised this way : (Depth, Result for property 1, Result for property 2, ...)**
 
