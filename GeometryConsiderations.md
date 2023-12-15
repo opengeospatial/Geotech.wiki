@@ -9,9 +9,22 @@ As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Langu
 > an XML grammar for expressing geographical features. GML serves as a modeling language for geographic systems as well as an open interchange format for geographic transactions on the Internet. GML is also an ISO standard ([ISO 19136:2007](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=32554)).
 
 
-# GeoJson
+# GeoJSON
 
-Contrary to some belief, GeoJson is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force). One current limitation of GeoJSON is the fact that it is only handling one coordinate reference system (CRS): EPSG:4326. Yet the big interest of the internet for JSON based format makes it worth considering.
+Contrary to some belief, GeoJSON is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force). One current limitation of GeoJSON is the fact that it is only handling one coordinate reference system (CRS): EPSG:4326. Yet the big interest of the internet for JSON based format makes it worth considering.
+
+
+# OGC Features and Geometries JSON
+
+The work-in-progress OGC Features and Geometries JSON is designed to be the successor of GeoJSON. It is designed such that it can be used in a way that is fully backwards-compatible with GeoJSON. It does this by leaving all fields and structures defined by GeoJSON in place, and only defining new functionality in new fields that do not conflict with existing properties.
+
+OGC Features and Geometries JSON will:
+
+- include the ability to use Coordinate Reference Systems (CRSs) other than WGS84
+- follow the [OGC Axis Order Policy](https://portal.opengeospatial.org/files/?artifact_id=76024),
+- allow the use of non-Euclidean metrics, in particular ellipsoidal metrics,
+- support solids and multi-solids as geometry types, and
+- provide guidance on how to represent feature properties, e.g., including temporal properties.
 
 
 # Geo3DML
