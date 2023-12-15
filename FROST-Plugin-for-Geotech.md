@@ -48,7 +48,8 @@ It also addresses laborartory tests, including discussions about:
 
 ## Can I test / download it?
 
-The FROST GeoTech plugin can be found at the [FROST GeoTech Plugin](https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/) GitHub page. The plugin can be used as a docker image. An [example DockerCompse file](https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/blob/main/scripts/docker-compose.yaml) is provided with the plugin.
+The FROST GeoTech plugin, with installation help, can be found at the [FROST GeoTech Plugin](https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/) GitHub page. The plugin can be used as a docker image. An [example DockerCompse file](https://github.com/hylkevds/FROST-Server.Plugin.GeoTech/blob/main/scripts/docker-compose.yaml) is provided with the plugin.
+To try it out without installing anything, a demo service is available at: https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/ (use username/password read/read for read-only access)
 
 ## Entity creation order
 
