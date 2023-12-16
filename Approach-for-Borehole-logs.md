@@ -26,7 +26,7 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 17.  A graphic column illustrating the depth interval defined materials used to backfill the hole (in this case a bentonite/cement slurry)
 
 # Application to the STA model
-As opposed to the discussions on application of STA for CPT, 
+As opposed to the approached of of STA for [CPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-CPT), [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and Atterberg limits discussed elsewhere, a borehole log where the observations apply to a single sensor, a borehole log is a collection of many observations and sensors
 1.  Properties and metadata that apply to entire borehole.
 2.  Properties and metadata that apply only to points or segments of the borehole that pertain to construction/destruction activities or information that does not directly apply to the earth materials encountered.
 3.  Observations about earth materials that occur while advancing the hole (in-situ observations
