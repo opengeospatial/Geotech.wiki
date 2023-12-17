@@ -44,7 +44,7 @@ The study mainly focused on in-situ tests, including:
 - Menard Pressuremeter Test.
 
 It also addresses laborartory tests, including discussions about:
-- Aterberg limit test.
+- Atterberg limits test.
 
 ## Can I test / download it?
 
