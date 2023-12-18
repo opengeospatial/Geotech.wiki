@@ -36,7 +36,7 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 # Application to the STA model
 A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle construction activities methods and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations) and are directly related to the earth materials, or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be approximated within FROST as Observations or as properites of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
 ### Project
-Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA is well suited to represent the business activity that encompasses the construction of the borehole and its associated observations. Example for the log above (create a Project instance):
+Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA can be used to represent the business activity that encompasses the construction of the borehole and its associated observations. Example for the log above (create a Project instance):
 ```json
     {
     "description": "Route 676 Improvements",
@@ -47,6 +47,7 @@ Although developed as a security extension to represent a unit of management tha
         }
     }
 ```
+**NOTE:** Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
 * **Material Descriptions** (items 10, 11, 12 above) Example:
@@ -145,7 +146,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-
+**NOTE:** For Sensors, the required metadata key should be a pointer to a resource for the specific observing procedure used. The optional sensorType key should contain a value from a controlled list of terms for [ObservingProcedure](https://github.com/opengeospatial/Geotech/wiki/ObservingProcedure).
 ### ObservedProperty and DataStream
 
 ### BhCollarThing and BhTrajectory
