@@ -204,7 +204,8 @@ BhTrajectoryThing links to BhCollarThing and exposes the borehole lengths (item 
 
 ### Location
 The Location object provides the geographic locations of the BhCollarThing and its associated BhTrajectoryThing (item 3 above). Non-coordinate location information is provided in the Location instance associated with BhCollarThing. Examples:
-* **Location for BhCollarThing**
+
+**Location for BhCollarThing**
 ```json
     {
         "@iot.id": 10,
@@ -233,7 +234,8 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * BhCollarThings links to the associated BhCollarThing object (see above).
 * Keys within the properties object should come from a controlled list of property terms for the Location. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Location properties; this IE has not attempted to harmonize them and develop a standard codelist for Location:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
 * Current implementation of STA only supports geoprocessing for geometries encoded as application/geo+json which requires coordinates to be in WGS84. Many geotech organizations maintain location data in projected CRS's (eg. UTM, State Plane) and local vertical datums, and many at times use local (engineering) coordinate systems. Until STA is capable of working with additional geometry encodings, coordinate conversions may be necessary and in some cases may be impossible.
-* **Location for BhTrajectoryThing**
+
+**Location for BhTrajectoryThing**
 ```json
     {
         "@iot.id": 11,
@@ -345,7 +347,53 @@ BhSamplingProcedure is the process used perform a sampling activity. The example
 * properties:type is defined to distinguish sampling procedures that obtain material samples (Core Method) from those that do not (Hole Method)
 
 ### BhFeatureType
+From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated feature types (exposed in BhFeatureType) are defined: Hole, Core, Hole Segment, Hole Point, Core Segment, and Core Point. Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole.  Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples observed from the borehole core. In the example log above, there are also material samples that are transformed by sub-sampling and other processing steps specifically for laboratory testing. To distinguish these samples (BhFeaturesOfInterest upon which observations are made) from the originally collected samples, a feature type of Specimen is also defined. STA instances of the feature types needed for this log example are:
 
+**Core Point**
+```json
+    {
+        "@iot.id": 3,
+        "definition": "https://ogc.org/CorePoint",
+        "description": "A Sample obtained at a Point",
+        "name": "Core Point",
+    }
+```
+**Core Segment**
+```json
+    {
+        "@iot.id": 4,
+        "definition": "https://ogc.org/CoreSegment",
+        "description": "A Sample obtained at a Segment",
+        "name": "Core Segment",
+    }
+```
+**Specimen**
+```json
+    {
+        "@iot.id": 6,
+        "definition": "https://ogc.org/Specimen",
+        "description": "A Sample prepared from an existing Sample for testing purposes",
+        "name": "Specimen",
+    }
+```
+**Hole Segment**
+```json
+    {
+        "@iot.id": 7,
+        "definition": "https://ogc.org/HoleSegment",
+        "description": "A segment of a hole where an Observation is made",
+        "name": "Hole Segment",
+    }
+```
+**Hole Point**
+```json
+    {
+        "@iot.id": 8,
+        "definition": "https://ogc.org/HolePoint",
+        "description": "A point in a hole where an Observation is made",
+        "name": "Hole Point",
+    }
+```
 ### BhSampling and BhFeatureOfInterest
 
 ### ObservedProperty and DataStream
