@@ -11,13 +11,13 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 ### Properties and metadata that apply to entire borehole:
 1.  Name, number and type of the project for which the borehole was drilled (eg. Project, PID, Type)
 2.  Beginning and end date for the drilling (Start, End)
-3.  Drill rig operators (Driller, Operator)
-4.  Drilling equipment (Drill Rig)
-5.  Location data (Station/Offset, Alignment, Elevation, Lat/Long)
-6.  Borehole ID (Exploration ID)
+3.  Location data (Station/Offset, Alignment, Elevation, Lat/Long)
+4.  Borehole ID (Exploration ID)
 ### Properties and metadata that apply to points or segments of the borehole and describe construction/destruction activities or information that does not directly apply to the earth materials encountered:
-7.  Depth-specific remarks (notes) taken during drilling that note drilling or sampling conditions
-8.  Drilling methods (Drilling Method)
+5.  Depth-specific remarks (notes) taken during drilling that note drilling or sampling conditions
+6.  Drilling methods (Drilling Method)
+7.  Drill rig operators (Driller, Operator)
+8.  Drilling equipment (Drill Rig)
 9.  A graphic column illustrating the depth-interval defined materials used to backfill the hole (in this case a bentonite/cement slurry)
 ### Observations about earth materials that occur while advancing the hole (in-situ observations):
 10.  Depth-interval defined material descriptions, including lithology and physical properties
@@ -151,20 +151,23 @@ A Sensor instance should be created for each observation procedure in the log:
 **NOTE:** For Sensors, the required metadata key should be a pointer to a resource for the specific observing procedure used. The optional sensorType key should contain a value from a controlled list of terms for [ObservingProcedure](https://github.com/opengeospatial/Geotech/wiki/ObservingProcedure).
 
 ### BhCollarThing
-The BhCollarThing object is used to represent the borehole in its entirety. All information associated with the borehole, with the exception of observations, sampling and samples, its trajetory locations are contained within this object. From the above log, these properties are in items:
+The BhCollarThing object is used to represent the borehole in its entirety. All information associated with the borehole, with the exception of observations, sampling and samples, its trajectory and locations are contained within this object. From the above log, these properties are in items: 2 and 4. Example:
 ```json
     {
         "description": "Borehole B-001-0-20",
         "name": "B-001-0-20",
         "properties": {
-            "@context": {"diggs:Borehole": "https://diggsml.github.io/index.html#Borehole"},
-            "diggs:Borehole": {"gml:id": "Location_B-001-0-20"},
-            "gml:name": "B-001-0-20",
-            "internalIdentifier": {
-            "codeSpace": "OGC"
+            "drilltartDate": "2021-01-11T00:00:00",
+            "drillEndDate": "2021-01-12T00:00:00"
          }
+        "Projects": [
+            {"@iot.id": 5}
+        ]
     }
-````
+```
+**NOTES:** 
+* Keys within the properties object should come from a controlled list of property terms for the [Borehole](https://github.com/opengeospatial/Geotech/wiki/Borehole)].
+* Projects links to the associated Project object (see above).
 
 ### BhTrajectory
 
