@@ -13,27 +13,28 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 2.  Beginning and end date for the drilling (Start, End)
 3.  Location data (Station/Offset, Alignment, Elevation, Lat/Long)
 4.  Borehole ID (Exploration ID)
+5.  Borehole length (EOB)
 ### Properties and metadata that apply to points or segments of the borehole and describe construction/destruction activities or information that does not directly apply to the earth materials encountered:
-5.  Depth-specific remarks (notes) taken during drilling that note drilling or sampling conditions
-6.  Drilling methods (Drilling Method)
-7.  Drill rig operators (Driller, Operator)
-8.  Drilling equipment (Drill Rig)
-9.  A graphic column illustrating the depth-interval defined materials used to backfill the hole (in this case a bentonite/cement slurry)
+6.  Depth-specific remarks (notes) taken during drilling that note drilling or sampling conditions
+7.  Drilling methods (Drilling Method)
+8.  Drill rig operators (Driller, Operator)
+9.  Drilling equipment (Drill Rig)
+10.  A graphic column illustrating the depth-interval defined materials used to backfill the hole (in this case a bentonite/cement slurry)
 ### Observations about earth materials that occur while advancing the hole (in-situ observations):
-10.  Depth-interval defined material descriptions, including lithology and physical properties
-11.  Depth-specific remarks that note changes in material properties within a lithologic interval
-12.  A graphic column illustrating the depth-interval defined primary lithology (eg, Sandy Silt, Shale)
-13.  A graphic column illustrating depth-interval defined geologic units encountered (eg. Dunkard Group)
-14.  Drive set blow counts and N<sub>60</sub> result values from SPT tests (SPT/RQD column above 21 ft depth, N<sub>60</sub> column).
+11.  Depth-interval defined material descriptions, including lithology and physical properties
+12.  Depth-specific remarks that note changes in material properties within a lithologic interval
+13.  A graphic column illustrating the depth-interval defined primary lithology (eg, Sandy Silt, Shale)
+14.  A graphic column illustrating depth-interval defined geologic units encountered (eg. Dunkard Group)
+15.  Drive set blow counts and N<sub>60</sub> result values from SPT tests (SPT/RQD column above 21 ft depth, N<sub>60</sub> column).
 ### Sampling and drilling activities that occur while advancing the hole
-15.  Drilling and Sampling methods (Drilling Method, Sampling Method)
-16.  Samplers/Observers (Sampling Firm, Logger)
-17.  Sampling equipment and associated metadata (Hammer, Calibration Date, Energy Ratio)
-18.  Sample identifiers with their locations down hole, and recovery percentages (Sample ID, Rec columns)
+16.  Drilling and Sampling methods (Drilling Method, Sampling Method)
+17.  Samplers/Observers (Sampling Firm, Logger)
+18.  Sampling equipment and associated metadata (Hammer, Calibration Date, Energy Ratio)
+19.  Sample identifiers with their locations down hole, and recovery percentages (Sample ID, Rec columns)
 ### Observations from laboratory tests on samples that occur ex-situ  
-19.  Results from the following tests on the samples: a) compressive strength from hand penetrometer (HP column), b) particle size gradation (Gradation columns), c) Atterberg Limits (Atterberg column, LL=liquid limit, PL=plastic limit, PI=plasticity index), d) natural water content
-20.  Soil classification of samples above 21 ft depth (ODOT Class (GI) column). This is a modified AASHTO classification assigned based on results of the particle size and Atterberg limits tests
-21.  RQD result from samples (SPT/RQD column below 21 ft) 
+20.  Results from the following tests on the samples: a) compressive strength from hand penetrometer (HP column), b) particle size gradation (Gradation columns), c) Atterberg Limits (Atterberg column, LL=liquid limit, PL=plastic limit, PI=plasticity index), d) natural water content
+21.  Soil classification of samples above 21 ft depth (ODOT Class (GI) column). This is a modified AASHTO classification assigned based on results of the particle size and Atterberg limits tests
+22.  RQD result from samples (SPT/RQD column below 21 ft) 
 
 # Application to the STA model
 A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle construction activities methods and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations) and are directly related to the earth materials, or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be approximated within FROST as Observations or as properites of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
@@ -49,10 +50,11 @@ Although developed as a security extension to represent a unit of management tha
         }
     }
 ```
-**NOTE:** Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
+**NOTE:** 
+* Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
-* **Material Descriptions** (items 10, 11, 12 above) Example:
+* **Material Descriptions** (items 11, 12, 13 above) Example:
 ```json
     {
         
@@ -66,8 +68,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** "Projects" property links the Sensor to the Project by its id.
-* **Geologic Units** (item 13) Example:
+* **Geologic Units** (item 14) Example:
 ```json
     {
         "description": "Ohio Department of Transportation Soil and Bedrock Classification",
@@ -80,8 +81,8 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **SPT Tests** (item 14 above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example.
-* **Hand Penetrometer Tests** (item 19a above) Example
+* **SPT Tests** (item 15 above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example.
+* **Hand Penetrometer Tests** (item 20a above) Example
 ```json
     {
         "description": "Method is used to evaluate consistency and approximate unconfined compressive strength of soils by means of using a pocket penetrometer.",
@@ -94,7 +95,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **Particle Size Tests** (item 19b above) Example:
+* **Particle Size Tests** (item 20b above) Example:
 ```json
     {
         "description": "Method used to separate particles into size ranges and to determine quantitatively the mass of particles in each range. These data are combined to determine the particle-size distribution (gradation).",
@@ -107,8 +108,8 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **Atterberg Limits Tests** (item 19c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) for example.
-* **Water Content Tests** (item 19d above) Example:
+* **Atterberg Limits Tests** (item 20c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) for example.
+* **Water Content Tests** (item 20d above) Example:
 ```json
     {
         "description": "Method used to determine the water (moisture) content by mass of soil, rock, and similar materials where the reduction in mass by drying is due to loss of water, method A.",
@@ -121,7 +122,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **ODOT Classification** (item 20 above) Example:
+* **ODOT Classification** (item 21 above) Example:
 ```json
     {
         
@@ -135,7 +136,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **RQD Tests** (item 21 above) Example:
+* **RQD Tests** (item 22 above) Example:
 ```json
     {
         "description": "Method used to determine the rock quality designation (RQD) as a standard parameter in drill core logging of a core sample",
@@ -148,8 +149,10 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-**NOTE:** For Sensors, the required metadata key should be a pointer to a resource for the specific observing procedure used. The optional sensorType key should contain a value from a controlled list of terms for [ObservingProcedure](https://github.com/opengeospatial/Geotech/wiki/ObservingProcedure).
-
+**NOTES:** 
+* For Sensors, the required metadata key should be a pointer to a resource for the specific observing procedure used. 
+* The optional sensorType key should contain a value from a controlled list of terms for [ObservingProcedure](https://github.com/opengeospatial/Geotech/wiki/ObservingProcedure).
+* The "Projects" property links the Sensor to the Project by its id.
 ### BhCollarThing
 The BhCollarThing object is used to represent the borehole in its entirety. All information associated with the borehole, with the exception of observations, sampling and samples, its trajectory and locations are contained within this object. From the above log, these properties are in items: 2 and 4. Example:
 ```json
@@ -166,10 +169,82 @@ The BhCollarThing object is used to represent the borehole in its entirety. All 
     }
 ```
 **NOTES:** 
-* Keys within the properties object should come from a controlled list of property terms for the [Borehole](https://github.com/opengeospatial/Geotech/wiki/Borehole)].
 * Projects links to the associated Project object (see above).
 
-### BhTrajectory
+### BhTrajectoryThing
+BhTrajectoryThing links to BhCollar and exposes the borehole lengths (item 5 above) and any offsets for downhole measurements. Example:
+```json
+    {
+        "description": "Trajectory of Borehole B-001-0-20",
+        "name": "B-001-0-20 Trajectory",
+        "lengthCore": 41.0,
+        "lengthHole": 41.0,
+        "offsetCore": 0,
+        "offsetHole": 0,
+        "uom":"ftUS",
+        "BhCollarThing": [
+            {"@iot.id": 10}
+        ],
+       "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+````
+### Location
+The Location object provides the geographic locations of the BhCollarThing and its associated BhTrajectoryThing (item 3 above). Non-coordinate location information is provided in the Location instance associated with BhCollarThing. Examples:
+* **Location for BhCollarThing**
+```json
+    {
+        "name": "B-001-0-20 Collar Location",
+        "description": "Location of Borehole B-001-0-20 collar",
+        "encodingType": "application/geo+json",
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                -81.796858,
+                39.47466,
+                249.50928
+            ]
+        },
+        "properties":{
+            "station": "131+48",
+            "offset": "7' RT",
+            "alignment": "CL SR 676"
+        },
+        "BhCollarThings": [
+            {"@iot.id": 10}
+        ]
+    }
+```
+**NOTES:** 
+* Keys within the properties object should come from a controlled list of property terms for the Location.
+* Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Location properties; this IE has not attempted to harmonize them and develop a standard codelist for Location:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
+* Current implementation of STA only supports geoprocessing for geometries encoded as application/geo+json which requires coordinates to be in WGS84. Many geotech organizations maintain location data in projected CRS's (eg. UTM, State Plane) and local vertical datums, and my at times use local (engineering) coordinate systems. Until STA is capable of working with additional geometry encodings, coordinate conversions may be necessary and in some cases may be impossible.
+
+* **Location for BhTrajectoryThing**
+```json
+    {
+        "name": "B-001-0-20 Trajectory Location",
+        "description": "Location of Borehole B-001-0-20 trajectory",
+        "encodingType": "application/geo+json",
+        "location": {
+            "type": "LineString",
+            "coordinates": [
+                [
+                    -81.796858,
+                    39.47466,
+                    249.50928
+                ],
+                [
+                    -81.795909,
+                    39.475026,
+                    237.01248
+                ]
+          ]
+        }      
+    }
+
+
 
 ### ObservedProperty and DataStream
 
