@@ -55,7 +55,6 @@
 - [About the Borehole IE and Sampling Boreholes](Borehole-IE-and-Sampling-Boreholes)
 - [Geometry considerations](GeometryConsiderations)
 - [Features properties vs observations](Features-properties-vs-Observations)
-- [Result Types](ResultTypes)
 
 
 ### ISO19148 and ISO19156
