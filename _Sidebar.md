@@ -97,6 +97,7 @@
 - [Approach for CPT](Approach-for-CPT)
 - [Approach for SPT](Approach-for-SPT)
 - [Approach for Atterberg limits](Approach-for-Atterberg-Limits)
+- [Approach for Pressuremeter](Approach-for-Pressuremeter)
 - [Approach for Borehole logs](Approach-for-Borehole-logs)
 - [Mappings from AGS and DIGGS](Mapping)
 - [EndPoints](STA-endpoints)
