@@ -35,7 +35,7 @@ Plastic   limit | Water   content at which the soil changes from the plastic sta
 Plasticity   index | Difference   between the liquid limit and the plastic limit | Différence   entre la limite de liquidité et la limite de plasticité
 Shrinkage   limit | Water   content at which the soil changes from a solid state without shrinkage and a   solid state with shrinkage | Teneur   en eau pour laquelle le sol passe d'un état solide sans retrait et un état   solide avec retrait
 Methylen   blue test value | weight   of methylen blue adsorbed (fixed) to 100g of the fraction 0/50mm of the soil   particles | Masse   de bleu de méthylène adsorbée pour 100g de la fraction 0/50mm du sol étudié
-Grain   size parameters |   |  
+Grain size parameters||
 Maximal   particle diameter | maximum   diameter of particles | diamètre   maximum des grains
 Passing | Massic   percentage of grain particles passing through a given sieve size opening, to   the total dry mass of the tested sample. | Pourcentage   massique de particules d'un sol traversant un tamis d'ouverture donnée,   rapporté à la masse sèche totale de l'échantillon.
 Particle   diameter d60 | Particle   size such that 60% of the particles by weight are smaller than size | Diamètre   de grains tel que 60% des grains en poids sont plus petits que ce diamètre
