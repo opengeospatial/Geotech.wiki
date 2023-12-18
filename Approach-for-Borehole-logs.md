@@ -104,7 +104,7 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **Atterberg Limits Tests** (item 17c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-limita) for example.
+* **Atterberg Limits Tests** (item 17c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) for example.
 
 
 ### ObservedProperty and DataStream
