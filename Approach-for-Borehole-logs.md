@@ -35,9 +35,37 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 
 # Application to the STA model
 A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle construction activities methods and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations) and are directly related to the earth materials, or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be approximated within FROST as Observations or as properites of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
-
+### Project
+Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA is well suited to represent the business activity that encompasses the construction of the borehole and its associated observations. Example for the log above (create a Project instance):
+```json
+    {
+    "description": "Route 676 Improvements",
+    "name": "TEST",
+    "properties": {
+        "pid": 1116,
+        "type":"LANDSLIDE"
+        }
+    }
+```
 ### Sensor
-The Sensor object plays the role of
+A Sensor instance should be created for each observation procedure in the log:
+* **Material descriptions** (items 10, 11, 12 above). Example:
+```json
+    {
+        
+        "description": "Ohio Department of Transportation Soil and Bedrock Classification",
+        "encodingType": "application/pdf",
+        "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
+        "name": "Visual Soil and Rock Classification",
+        "sensorType": "Lithology"
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** "Projects" property links the Sensor to the Project by its id.
+* **SPT Tests** (item 14 above (See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example)
+
 
 ### ObservedProperty and DataStream
 
