@@ -49,7 +49,7 @@ Although developed as a security extension to represent a unit of management tha
 ```
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
-* **Material descriptions** (items 10, 11, 12 above). Example:
+* **Material descriptions** (items 10, 11, 12 above) Example:
 ```json
     {
         
@@ -64,7 +64,7 @@ A Sensor instance should be created for each observation procedure in the log:
     }
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** "Projects" property links the Sensor to the Project by its id.
-* **Geologic Units** (item 13). Example:
+* **Geologic Units** (item 13) Example:
 ```
     {
         "description": "Ohio Department of Transportation Soil and Bedrock Classification",
@@ -77,7 +77,34 @@ A Sensor instance should be created for each observation procedure in the log:
         ]
     }
 ```
-* **SPT Tests** (item 14 above (See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example)
+* **SPT Tests** (item 14 above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example.
+* **Hand Penetrometer Tests** (item 17a above) Example
+```
+    {
+        "description": "Method is used to evaluate consistency and approximate unconfined compressive strength of soils by means of using a pocket penetrometer.",
+        "encodingType": "application/html",
+        "metadata": "https://www.astm.org/workitem-wk27337",
+        "name": "Hand Penetrometer",
+        "sensorType": "Hand Penetrometer",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
+* **Particle Size Tests** (item 17b above) Example:
+```
+    {
+        "description": "Method used to separate particles into size ranges and to determine quantitatively the mass of particles in each range. These data are combined to determine the particle-size distribution (gradation).",
+        "encodingType": "application/html",
+        "metadata": "https://www.astm.org/d6913-04r09e01.html",
+        "name": "Particle-Size Distribution (Gradation) of Soils Using Sieve Analysis",
+        "sensorType": "Sieve Analysis",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
+* **Atterberg Limits Tests** (item 17c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-limita) for example.
 
 
 ### ObservedProperty and DataStream
