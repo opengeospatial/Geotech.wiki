@@ -244,7 +244,7 @@ The Location object provides the geographic locations of the BhCollarThing and i
           ]
         }      
     }
-
+```
 
 
 ### ObservedProperty and DataStream
