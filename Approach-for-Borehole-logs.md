@@ -6,7 +6,7 @@ The specific kinds of data presented on geotechnical borehole logs varies greatl
 
 The following example shows a portion of a representative geotechnical borehole log produced for a landslide investigation by the US State of Ohio Department of Transportation (ODOT), and illustrates the types of information that may be included in such a log:
 ![alt-ODOT Borehole Log](https://github.com/opengeospatial/Geotech/assets/26747679/5c246338-4a49-4c3a-a65d-01a015f4e9d6)
-From the log, we can see that the borehole was advanced by continuous Standard Penetration Test sampling to a depth of 21 feet, at which point the advancement method was switched to rotary drilling with continuous rock coring. Material descriptions and RQD results were made by visual inspection of samples recovered from the hole while it was being advanced, and other information resulted from laboratory testing of the recovered samples. The log contains the following information:
+From the log, we can see that the borehole was advanced by a 3.25" diameter hollow stem auger with continuous Standard Penetration Test sampling to a depth of 21 feet, at which point the advancement method was switched to rotary drilling with continuous rock coring (NQ2). Material descriptions and RQD results were made by visual inspection of samples recovered from the hole while it was being advanced, and other information resulted from laboratory testing of the recovered samples. The log contains the following information:
 
 ### Properties and metadata that apply to entire borehole:
 1.  Name, number and type of the project for which the borehole was drilled (eg. Project, PID, Type)
@@ -264,8 +264,37 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * BhTrajectoryThings links to the associated BhTrajectoryThing object (see above).
 
 ### BhSampler
-BhSampler implements the concept of a Sampler, which is a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more FeaturesOfInterest. In the above log example, borehole drilling and sampling of the Borehole-Hole only (eg. SPT testing) is accomplished by the Drilling Firm/Operator, whereas sampling of the Borehole-Core is accomplished by the Sampling Firm/Logger                                                     
-
+BhSampler implements the concept of a Sampler, which is a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more FeaturesOfInterest. In the above log example, borehole drilling and sampling of the Borehole-Hole only (eg. SPT testing) is accomplished by the Drilling Firm/Operator (item 7 above) using a drill rig (item 9 above), whereas sampling of the Borehole-Core is accomplished by the Sampling Firm/Logger (item 17). Examples:
+```json
+    {
+        "@iot.id": 15,
+        "description": "Drilling Personnel",
+        "name": "ODOT/CAREY",
+        "samplerType":"Drilling Firm/Operator"
+        "properties":{
+            "equipment": [
+                {
+                    "name": "CME 55 TRUCK",
+                    "class": "Drill Rig"
+                }
+            ]
+        }     
+ 
+    }
+```
+and
+```json
+    {
+        "@iot.id": 16,
+        "description": "Sampling Personnel",
+        "name": "ODOT/WILLIAMS",
+        "samplerType":"Sampling Firm/Logger"
+   }
+```
+**NOTES:**
+* STA allows only one Sampler per Sampling (sampling activity) and at present does not allow Samplers to relate to each other, which necessitates combining the drilling/sampling personnel and related equipment into single entities. 
+* The samplerType values and property keys should come from controlled lists of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for samplerType and Sampler properties; this IE has not attempted to harmonize them and develop standard codelists. 
+                                              
 ### BhSamplingProcedure
 
 ### BhFeatureType
