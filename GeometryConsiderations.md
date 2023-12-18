@@ -2,6 +2,10 @@
 
 This page is about how geometries are currently handled by OGC standards.
 
+# Simple Features
+
+OGC's oldest and most-implemented Standard, [Simple Features](https://www.ogc.org/standard/sfa/), describes how to define and encode feature (vector) geometries. Simple Features representation is used in all other OGC and similar Standards for feature geometry, including the list below. Simple Features is also the native geometry for geospatial-enabled commercial and open source database systems.
+
 # GML
 
 As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Language (GML) from OGC is 
