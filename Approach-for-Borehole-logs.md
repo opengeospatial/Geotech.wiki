@@ -17,10 +17,10 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 ### Properties and metadata that apply to points or segments of the borehole and describe construction/destruction activities or information that does not directly apply to the earth materials encountered:
 6.  Depth-specific remarks (notes) taken during drilling that note drilling or sampling conditions
 7.  Drilling methods (Drilling Method)
-8.  Drill rig operators (Driller, Operator)
+8.  Drill rig operators (Drilling Firm, Operator)
 9.  Drilling equipment (Drill Rig)
 10.  A graphic column illustrating the depth-interval defined materials used to backfill the hole (in this case a bentonite/cement slurry)
-### Observations about earth materials that occur while advancing the hole (in-situ observations):
+### Observations of earth materials that occur while advancing the hole (in-situ observations):
 11.  Depth-interval defined material descriptions, including lithology and physical properties
 12.  Depth-specific remarks that note changes in material properties within a lithologic interval
 13.  A graphic column illustrating the depth-interval defined primary lithology (eg, Sandy Silt, Shale)
@@ -29,7 +29,7 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 ### Sampling and drilling activities that occur while advancing the hole
 16.  Drilling and Sampling methods (Drilling Method, Sampling Method)
 17.  Samplers/Observers (Sampling Firm, Logger)
-18.  Sampling equipment and associated metadata (Hammer, Calibration Date, Energy Ratio)
+18.  Observing equipment and associated metadata (Hammer, Calibration Date, Energy Ratio)
 19.  Sample identifiers with their locations down hole, and recovery percentages (Sample ID, Rec columns)
 ### Observations from laboratory tests on samples that occur ex-situ  
 20.  Results from the following tests on the samples: a) compressive strength from hand penetrometer (HP column), b) particle size gradation (Gradation columns), c) Atterberg Limits (Atterberg column, LL=liquid limit, PL=plastic limit, PI=plasticity index), d) natural water content
@@ -37,11 +37,12 @@ From the log, we can see that the borehole was advanced by continuous Standard P
 22.  RQD result from samples (SPT/RQD column below 21 ft) 
 
 # Application to the STA model
-A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle activity information and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations) and are not directly related to the earth materials, or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be modeled within FROST as Observations or as properties of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
+A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle activity information and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations), or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be modeled within FROST as Observations or as properties of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
 ### Project
-Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA can be reasonably used to represent the business activity that encompasses the construction of the borehole and its associated observations. Example for the log above (item 1 as a Project instance):
+Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA can be reasonably used to represent the geotechnical concept of a project, which is a business activity that encompasses a collection of activities, material samples, and observations that occur within boreholes and other sampling features. Example for the log above (item 1):
 ```json
     {
+    "@iot.id": 5,
     "description": "Route 676 Improvements",
     "name": "TEST",
     "properties": {
@@ -57,7 +58,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Material Descriptions** (items 11, 12, 13 above) Example:
 ```json
     {
-        
+        "@iot.id": 12,
         "description": "Ohio Department of Transportation Soil and Rock Descriptions",
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
@@ -71,6 +72,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Geologic Units** (item 14) Example:
 ```json
     {
+        "@iot.id": 13,
         "description": "Ohio Department of Transportation Soil and Bedrock Classification",
         "encodingType": "application/html",
         "metadata": "https://mrdata.usgs.gov/geology/state/fips-unit.php?state=OH",
@@ -85,6 +87,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Hand Penetrometer Tests** (item 20a above) Example
 ```json
     {
+        "@iot.id": 14,
         "description": "Method is used to evaluate consistency and approximate unconfined compressive strength of soils by means of using a pocket penetrometer.",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/workitem-wk27337",
@@ -98,6 +101,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Particle Size Tests** (item 20b above) Example:
 ```json
     {
+        "@iot.id": 15,
         "description": "Method used to separate particles into size ranges and to determine quantitatively the mass of particles in each range. These data are combined to determine the particle-size distribution (gradation).",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d6913-04r09e01.html",
@@ -112,6 +116,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Water Content Tests** (item 20d above) Example:
 ```json
     {
+        "@iot.id": 16,
         "description": "Method used to determine the water (moisture) content by mass of soil, rock, and similar materials where the reduction in mass by drying is due to loss of water, method A.",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d2216-19.html",
@@ -125,7 +130,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **ODOT Classification** (item 21 above) Example:
 ```json
     {
-        
+        "@iot.id": 17,        
         "description": "Ohio Department of Transportation Soil Classification. ODOT utilizes a modified AASHTO classification system based on gradation and plastic index (PI). Percentages are based on: dry weight not volume.",
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
@@ -139,6 +144,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **RQD Tests** (item 22 above) Example:
 ```json
     {
+        "@iot.id": 18,
         "description": "Method used to determine the rock quality designation (RQD) as a standard parameter in drill core logging of a core sample",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d6032_d6032m-17.html",
@@ -157,6 +163,7 @@ A Sensor instance should be created for each observation procedure in the log:
 The BhCollarThing object is used to represent the borehole in its entirety. All information associated with the borehole, with the exception of observations, sampling and samples, its trajectory and locations are contained within this object. From the above log, these properties are in items: 2 and 4. Example:
 ```json
     {
+        "@iot.id": 10,
         "description": "Borehole B-001-0-20",
         "name": "B-001-0-20",
         "properties": {
@@ -176,6 +183,7 @@ The BhCollarThing object is used to represent the borehole in its entirety. All 
 BhTrajectoryThing links to BhCollarThing and exposes the borehole lengths (item 5 above) and any offsets for downhole measurements. Example:
 ```json
     {
+        "@iot.id": 11,
         "description": "Trajectory of Borehole B-001-0-20",
         "name": "B-001-0-20 Trajectory",
         "lengthCore": 41.0,
@@ -199,6 +207,7 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * **Location for BhCollarThing**
 ```json
     {
+        "@iot.id": 10,
         "name": "B-001-0-20 Collar Location",
         "description": "Location of Borehole B-001-0-20 collar",
         "encodingType": "application/geo+json",
@@ -227,6 +236,7 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * **Location for BhTrajectoryThing**
 ```json
     {
+        "@iot.id": 11,
         "name": "B-001-0-20 Trajectory Location",
         "description": "Location of Borehole B-001-0-20 trajectory",
         "encodingType": "application/geo+json",
@@ -254,6 +264,7 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * BhTrajectoryThings links to the associated BhTrajectoryThing object (see above).
 
 ### BhSampler
+BhSampler implements the concept of a Sampler, which is a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more FeaturesOfInterest. In the above log example, borehole drilling and sampling of the Borehole-Hole only (eg. SPT testing) is accomplished by the Drilling Firm/Operator, whereas sampling of the Borehole-Core is accomplished by the Sampling Firm/Logger                                                     
 
 ### BhSamplingProcedure
 
