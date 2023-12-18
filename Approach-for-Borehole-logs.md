@@ -57,13 +57,26 @@ A Sensor instance should be created for each observation procedure in the log:
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
         "name": "Visual Soil and Rock Classification",
-        "sensorType": "Lithology"
+        "sensorType": "Lithology",
         "Projects": [
             {"@iot.id": 5}
         ]
     }
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** "Projects" property links the Sensor to the Project by its id.
+* **Geologic Units** (item 13). Example:
+```
+    {
+        "description": "Ohio Department of Transportation Soil and Bedrock Classification",
+        "encodingType": "application/html",
+        "metadata": "https://mrdata.usgs.gov/geology/state/fips-unit.php?state=OH",
+        "name": "Geologic units in Ohio (state in United States)",
+        "sensorType": "Lithostratigraphy",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
 * **SPT Tests** (item 14 above (See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example)
 
 
