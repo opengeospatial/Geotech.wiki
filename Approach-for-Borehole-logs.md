@@ -49,15 +49,15 @@ Although developed as a security extension to represent a unit of management tha
 ```
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
-* **Material descriptions** (items 10, 11, 12 above) Example:
+* **Material Descriptions** (items 10, 11, 12 above) Example:
 ```json
     {
         
-        "description": "Ohio Department of Transportation Soil and Bedrock Classification",
+        "description": "Ohio Department of Transportation Soil and Rock Descriptions",
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
         "name": "Visual Soil and Rock Classification",
-        "sensorType": "Lithology",
+        "sensorType": "Lithology Description",
         "Projects": [
             {"@iot.id": 5}
         ]
@@ -65,7 +65,7 @@ A Sensor instance should be created for each observation procedure in the log:
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** "Projects" property links the Sensor to the Project by its id.
 * **Geologic Units** (item 13) Example:
-```
+```json
     {
         "description": "Ohio Department of Transportation Soil and Bedrock Classification",
         "encodingType": "application/html",
@@ -79,33 +79,72 @@ A Sensor instance should be created for each observation procedure in the log:
 ```
 * **SPT Tests** (item 14 above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) for example.
 * **Hand Penetrometer Tests** (item 17a above) Example
-```
+```json
     {
         "description": "Method is used to evaluate consistency and approximate unconfined compressive strength of soils by means of using a pocket penetrometer.",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/workitem-wk27337",
-        "name": "Hand Penetrometer",
-        "sensorType": "Hand Penetrometer",
+        "name": "Pocket Penetrometer",
+        "sensorType": "Hand Penetrometer test",
         "Projects": [
             {"@iot.id": 5}
         ]
     }
 ```
 * **Particle Size Tests** (item 17b above) Example:
-```
+```json
     {
         "description": "Method used to separate particles into size ranges and to determine quantitatively the mass of particles in each range. These data are combined to determine the particle-size distribution (gradation).",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d6913-04r09e01.html",
         "name": "Particle-Size Distribution (Gradation) of Soils Using Sieve Analysis",
-        "sensorType": "Sieve Analysis",
+        "sensorType": "Particle size distribution",
         "Projects": [
             {"@iot.id": 5}
         ]
     }
 ```
 * **Atterberg Limits Tests** (item 17c above) See [this discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) for example.
-
+* **Water Content Tests** (item 17d above) Example:
+```json
+    {
+        "description": "Method used to determine the water (moisture) content by mass of soil, rock, and similar materials where the reduction in mass by drying is due to loss of water, method A.",
+        "encodingType": "application/html",
+        "metadata": "https://www.astm.org/d2216-19.html",
+        "name": "Natural water content, Method A",
+        "sensorType": "Water content measure",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
+* **ODOT Classification** (item 18 above) Example:
+```json
+    {
+        
+        "description": "Ohio Department of Transportation Soil Classification. ODOT utilizes a modified AASHTO classification system based on gradation and plastic index (PI). Percentages are based on: dry weight not volume.",
+        "encodingType": "application/pdf",
+        "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
+        "name": "ODOT Soil Classification",
+        "sensorType": "Soil Classification",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
+* **RQD Tests** (item 19 above) Example:
+```json
+    {
+        "description": "Method used to determine the rock quality designation (RQD) as a standard parameter in drill core logging of a core sample",
+        "encodingType": "application/html",
+        "metadata": "https://www.astm.org/d6032_d6032m-17.html",
+        "name": "Rock Quality Designation (RQD) of Rock Core",
+        "sensorType": "Rock Quality Designation",
+        "Projects": [
+            {"@iot.id": 5}
+        ]
+    }
+```
 
 ### ObservedProperty and DataStream
 
