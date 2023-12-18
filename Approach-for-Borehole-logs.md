@@ -51,7 +51,7 @@ Although developed as a security extension to represent a unit of management tha
     }
 ```
 **NOTE:** 
-* Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
+* Keys within the properties object should come from a controlled list of property terms for the Project. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
 * **Material Descriptions** (items 11, 12, 13 above) Example:
@@ -173,7 +173,7 @@ The BhCollarThing object is used to represent the borehole in its entirety. All 
 * Projects links to the associated Project object (see above).
 
 ### BhTrajectoryThing
-BhTrajectoryThing links to BhCollar and exposes the borehole lengths (item 5 above) and any offsets for downhole measurements. Example:
+BhTrajectoryThing links to BhCollarThing and exposes the borehole lengths (item 5 above) and any offsets for downhole measurements. Example:
 ```json
     {
         "description": "Trajectory of Borehole B-001-0-20",
@@ -191,6 +191,9 @@ BhTrajectoryThing links to BhCollar and exposes the borehole lengths (item 5 abo
         ]
     }
 ````
+**NOTES:**
+* Projects links to the associated Project object (see above).
+
 ### Location
 The Location object provides the geographic locations of the BhCollarThing and its associated BhTrajectoryThing (item 3 above). Non-coordinate location information is provided in the Location instance associated with BhCollarThing. Examples:
 * **Location for BhCollarThing**
@@ -217,11 +220,10 @@ The Location object provides the geographic locations of the BhCollarThing and i
         ]
     }
 ```
-**NOTES:** 
-* Keys within the properties object should come from a controlled list of property terms for the Location.
-* Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Location properties; this IE has not attempted to harmonize them and develop a standard codelist for Location:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
-* Current implementation of STA only supports geoprocessing for geometries encoded as application/geo+json which requires coordinates to be in WGS84. Many geotech organizations maintain location data in projected CRS's (eg. UTM, State Plane) and local vertical datums, and my at times use local (engineering) coordinate systems. Until STA is capable of working with additional geometry encodings, coordinate conversions may be necessary and in some cases may be impossible.
-
+**NOTES:**
+* BhCollarThings links to the associated BhCollarThing object (see above).
+* Keys within the properties object should come from a controlled list of property terms for the Location. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Location properties; this IE has not attempted to harmonize them and develop a standard codelist for Location:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
+* Current implementation of STA only supports geoprocessing for geometries encoded as application/geo+json which requires coordinates to be in WGS84. Many geotech organizations maintain location data in projected CRS's (eg. UTM, State Plane) and local vertical datums, and many at times use local (engineering) coordinate systems. Until STA is capable of working with additional geometry encodings, coordinate conversions may be necessary and in some cases may be impossible.
 * **Location for BhTrajectoryThing**
 ```json
     {
@@ -242,13 +244,25 @@ The Location object provides the geographic locations of the BhCollarThing and i
                     237.01248
                 ]
           ]
-        }      
+        },
+        "BhTrajectoryThings": [
+            {"@iot.id": 11}
+        ]      
     }
 ```
+**NOTES:**
+* BhTrajectoryThings links to the associated BhTrajectoryThing object (see above).
 
+### BhSampler
+
+### BhSamplingProcedure
+
+### BhFeatureType
+
+### BhSampling and BhFeatureOfInterest
 
 ### ObservedProperty and DataStream
 
-### BhSampling and BhFeatureOfInterest
+
 
 ### Observation and result
