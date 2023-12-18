@@ -296,6 +296,53 @@ and
 * The samplerType values and property keys should come from controlled lists of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for samplerType and Sampler properties; this IE has not attempted to harmonize them and develop standard codelists. 
                                               
 ### BhSamplingProcedure
+BhSamplingProcedure is the process used perform a sampling activity. The example log defines four such proecdures  (item 15 above). Examples:
+* Hollow stem augering in the uppermost 21 ft of the hole. While cuttings samples may be collected from the auger flights, the intent of this procedure is to advance the hole.
+```json
+    {
+        "@iot.id": 13,
+        "description": "Drilling with 3.25\" hollow stem auger",
+        "name": "3.25\" HSA",
+        "properties":{
+            "type": "Hole Method"
+        }
+    }
+```   
+* Rotary drilling using a NQ2 diamond core system below 21 ft.
+```json
+    {
+        "@iot.id": 14,
+        "description": "Drilling with NQ2 diamond core system",
+        "name": "NQ2",
+        "properties":{
+            "type": "Hole Method"
+        }
+    }
+```   
+* Soil sampling with an SPT test in the uppermost 21 ft of the hole. This procedure produces disturbed core samples
+```json
+    {
+        "@iot.id": 15,
+        "description": "Sampling resulting from SPT testing",
+        "name": "SPT",
+        "properties":{
+            "type": "Core Method"
+        }
+    }
+```   
+* Rock core sampling using a double tube NQ core barrel below 21 ft. This procedure produces solid rock core
+```json
+    {
+        "@iot.id": 16,
+        "description": "Core sampling using a double tube NQ core barrel",
+        "name": "NQ2",
+        "properties":{
+            "type": "Core Method"
+        }
+    }
+```   
+**NOTES:**
+* properties:type is defined to distinguish sampling procedures that obtain material samples (Core Method) from those that do not (Hole Method)
 
 ### BhFeatureType
 
