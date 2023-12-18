@@ -4,7 +4,7 @@ A borehole log is a record detailing the in-situ conditions and aspects of geote
 # What data are presented on geotechnical borehole logs?
 The specific kinds of data presented on geotechnical borehole logs varies greatly depending on the application, but most typically include descriptions of the earth materials encountered in the borehole at locations along the borehole's trajectory (lithologic descriptions, perhaps including geological units encountered), location and identification of any material samples collected, summary results of any tests performed in the borehole or on the samples, and related information about the borehole as a whole (eg. name, location), construction/destruction information that may vary along its trajectory, installations, and other metadata.
 
-The following example shows a portion of a representative geotechnical borehole log produced for a landslide investigation by the US State of Ohio Department of Transportation (ODOT), and illustrates the types of imformation that may be included in such a log:
+The following example shows a portion of a representative geotechnical borehole log produced for a landslide investigation by the US State of Ohio Department of Transportation (ODOT), and illustrates the types of information that may be included in such a log:
 ![alt-ODOT Borehole Log](https://github.com/opengeospatial/Geotech/assets/26747679/5c246338-4a49-4c3a-a65d-01a015f4e9d6)
 From the log, we can see that the borehole was advanced by continuous Standard Penetration Test sampling to a depth of 21 feet, at which point the advancement method was switched to rotary drilling with continuous rock coring. Material descriptions and RQD results were made by visual inspection of samples recovered from the hole while it was being advanced, and other information resulted from laboratory testing of the recovered samples. The log contains the following information:
 
@@ -169,6 +169,7 @@ The BhCollarThing object is used to represent the borehole in its entirety. All 
     }
 ```
 **NOTES:** 
+* The properties keys should be values from a controlled list of terms for [Borehole properties](https://github.com/opengeospatial/Geotech/wiki/Borehole).
 * Projects links to the associated Project object (see above).
 
 ### BhTrajectoryThing
