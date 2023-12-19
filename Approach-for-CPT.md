@@ -17,4 +17,4 @@
 
 # Instance diagram
 
-![cpt](https://github.com/opengeospatial/Geotech/assets/17067226/6a82688d-522e-4253-9f53-a32de5d85722)
+![cpt](https://github.com/opengeospatial/Geotech/assets/17067226/922859b3-607b-4bcf-8464-a5f42b160e40)
