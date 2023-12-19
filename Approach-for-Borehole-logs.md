@@ -37,7 +37,7 @@ From the log, we can see that the borehole was advanced by a 3.25" diameter holl
 22.  RQD result from samples (SPT/RQD column below 21 ft) 
 
 # Application to the STA model
-A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing. To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle activity information and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations), or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be modeled within FROST as Observations or as properties of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
+A borehole log is typically a collection of several Observations and Sensors, along with data that are not directly observation-related, but all associated with one Thing (the borehole). To expose the data necessary to construct a borehole log, multiple queries to the FROST server related to the BhCollarThing of interest must be made to extract the information needed to populate the various components of the log. For the log components in the above example, below are recommended mappings to STA objects. With the exception of [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits) discussed above, the other log information have not been considered in detail in this IE. It is also worth noting that the current Geotech data model and STA do not have objects specifically designed to handle activity information and installations that vary with position in the hole (eg. drill advancement data, backfill materials, installed casings, wells or instrument locations), or hole-point and hole-segment specific annotations that are not properties of earth materials. This information can be included within FROST as Observations or as properties of existing STA objects, but further evaluation of the data model and its STA implementation to accommodate these types of information is needed.
 ### Project
 Although developed as a security extension to represent a unit of management that ties Users in one or more Roles to Entities, the Project object in STA can be reasonably used to represent the geotechnical concept of a project, which is a business activity that encompasses a collection of activities, material samples, and observations that occur within boreholes and other sampling features. Example for the log above (item 1):
 ```json
@@ -52,7 +52,7 @@ Although developed as a security extension to represent a unit of management tha
     }
 ```
 **NOTE:** 
-* Keys within the properties object should come from a controlled list of property terms for the Project. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them and develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
+* Keys within the properties object should come from a controlled list of property terms for the Project. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys for Project properties; this IE has not attempted to harmonize them to develop a standard codelist for Project:properties keys. For full interoperability, this harmonization is important. A workaround at present could be to define the context for the properties keys using [json-ld](https://json-ld.org/).
 ### Sensor
 A Sensor instance should be created for each observation procedure in the log:
 * **Material Descriptions** (items 11, 12, 13 above) Example:
@@ -266,7 +266,7 @@ The Location object provides the geographic locations of the BhCollarThing and i
 * BhTrajectoryThings links to the associated BhTrajectoryThing object (see above).
 
 ### BhSampler
-BhSampler implements the concept of a Sampler, which is a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more FeaturesOfInterest. In the above log example, borehole drilling and sampling of the Borehole-Hole only (eg. SPT testing) is accomplished by the Drilling Firm/Operator (item 7 above) using a drill rig (item 9 above), whereas sampling of the Borehole-Core is accomplished by the Sampling Firm/Logger (item 17). Examples:
+BhSampler implements the concept of a Sampler, which is a device or entity (including humans) that is used by, or implements, a SamplingProcedure to create or transform one or more samples (FeaturesOfInterest). In the above log example, borehole drilling and sampling of the Borehole-Hole only (eg. SPT testing) is accomplished by the Drilling Firm/Operator (item 7 above) using a drill rig (item 9 above), whereas sampling of the borehole material itself (Core) is accomplished by the Sampling Firm/Logger (item 17). Examples:
 ```json
     {
         "@iot.id": 15,
@@ -294,41 +294,41 @@ and
    }
 ```
 **NOTES:**
-* STA allows only one Sampler per Sampling (sampling activity) and at present does not allow Samplers to relate to each other, which necessitates combining the drilling/sampling personnel and related equipment into single entities. 
-* The samplerType values and property keys should come from controlled lists of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for samplerType and Sampler properties; this IE has not attempted to harmonize them and develop standard codelists. 
+* STA allows only one Sampler per Sampling (sampling activity) and at present does not allow Samplers to relate to each other, which necessitates combining the drilling/sampling personnel and related equipment into a single Sampler instance. More flexibility in this regard should be considered in a future IE.
+* The samplerType values and property keys should come from controlled lists of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for samplerType and Sampler properties; this IE has not attempted to harmonize them or develop standard codelists for these properties. 
                                               
 ### BhSamplingProcedure
-BhSamplingProcedure is the process used perform a sampling activity. The example log defines four such proecdures  (item 15 above). Examples:
-* Hollow stem augering in the uppermost 21 ft of the hole. While cuttings samples may be collected from the auger flights, the intent of this procedure is to advance the hole.
+BhSamplingProcedure is the process used perform a sampling activity. Both drilling and the collection of samples constitute sampling activities as both expose FeaturesOfInterest for observation. The example log defines four such procedures (item 15 above). Examples:
+* Hollow stem augering (uppermost 21 ft of the hole). Cuttings samples produced by the drilling may be collected for testing or observed from the auger flights.
 ```json
     {
         "@iot.id": 13,
         "description": "Drilling with 3.25\" hollow stem auger",
         "name": "3.25\" HSA",
         "properties":{
-            "type": "Hole Method"
+            "type": "Drilling Method"
         }
     }
 ```   
-* Rotary drilling using a NQ2 diamond core system below 21 ft.
+* Rotary drilling using a NQ2 diamond core system (below 21 ft). Cuttings produced by the drilling.
 ```json
     {
         "@iot.id": 14,
         "description": "Drilling with NQ2 diamond core system",
         "name": "NQ2",
         "properties":{
-            "type": "Hole Method"
+            "type": "Drilling Method"
         }
     }
 ```   
-* Soil sampling with an SPT test in the uppermost 21 ft of the hole. This procedure produces disturbed core samples
+* Soil sampling collected as a result of performing an SPT test (uppermost 21 ft of the hole), producing disturbed core samples.
 ```json
     {
         "@iot.id": 15,
         "description": "Sampling resulting from SPT testing",
         "name": "SPT",
         "properties":{
-            "type": "Core Method"
+            "type": "Sampling Method"
         }
     }
 ```   
@@ -339,15 +339,15 @@ BhSamplingProcedure is the process used perform a sampling activity. The example
         "description": "Core sampling using a double tube NQ core barrel",
         "name": "NQ2",
         "properties":{
-            "type": "Core Method"
+            "type": "Sampling Method"
         }
     }
 ```   
 **NOTES:**
-* properties:type is defined to distinguish sampling procedures that obtain material samples (Core Method) from those that do not (Hole Method)
+* properties:type is defined to distinguish sampling procedures that specifically is designed to collect material samples (Sampling Method) from those that are primarily designed to advance the hole (Drilling Method).        
 
 ### BhFeatureType
-From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated feature types (exposed in BhFeatureType) are defined: Hole, Core, Hole Segment, Hole Point, Core Segment, and Core Point. Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole.  Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples observed from the borehole core. In the example log above, there are also material samples that are transformed by sub-sampling and other processing steps specifically for laboratory testing. To distinguish these samples (BhFeaturesOfInterest upon which observations are made) from the originally collected samples, a feature type of Specimen is also defined. STA instances of the feature types needed for this log example are:
+BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated generic feature types are defined for features of interest within a borehole (a BhFeatgureOfInterest): Hole, Core, Hole Segment, Hole Point, Core Segment, and Core Point. Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole. Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples collected from the borehole core. Instances for these dedicated types are:
 
 **Core Point**
 ```json
@@ -365,15 +365,6 @@ From our previous discussion on [Borehole Sampling](https://github.com/opengeosp
         "definition": "https://ogc.org/CoreSegment",
         "description": "A Sample obtained at a Segment",
         "name": "Core Segment",
-    }
-```
-**Specimen**
-```json
-    {
-        "@iot.id": 6,
-        "definition": "https://ogc.org/Specimen",
-        "description": "A Sample prepared from an existing Sample for testing purposes",
-        "name": "Specimen",
     }
 ```
 **Hole Segment**
@@ -394,7 +385,21 @@ From our previous discussion on [Borehole Sampling](https://github.com/opengeosp
         "name": "Hole Point",
     }
 ```
+For BhFeaturesOfInterest that are material samples, it is often important to distinguish by type the primary samples from those that are derived from collected samples either by subsampling (Subsample), aggregation (Amalgamate), In addition, as is the case in the example log, samples subject to laboratory testing are typically extracted from collected samples and prepared in various ways prior to testing. These samples are commonly referred to a specimens and should be identified as such by BhFeatureType:
+**Specimen**
+```json
+    {
+        "@iot.id": 6,
+        "definition": "https://ogc.org/Specimen",
+        "description": "A Sample prepared from an existing Sample for testing purposes",
+        "name": "Specimen",
+    }
+```
+**NOTES:**
+* BhFeature type names should come from a controlled list of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for sample types (eg. disturbed, remolded, soil, rock, etc.). Beyond the generic feature types discussed above, this IE has not attempted to harmonize other sample types or develop standard codelists for BhFeatureType names. 
+                                                                     
 ### BhSampling and BhFeatureOfInterest
+BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log.
 
 ### ObservedProperty and DataStream
 
