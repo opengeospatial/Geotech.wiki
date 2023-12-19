@@ -412,8 +412,117 @@ The preparation steps taken to produce a specimen are described in BhPreparation
 ### BhSampling and BhFeatureOfInterest
 BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log. Below are example instances of BhSampling and BhFeatureOfInterest for selected elements of the example log.
 
-**Material descriptions from 4.5 to 10 ft depth**
-BhSampling
+**MATERIAL DESCRIPTIONS FROM 4.5 TO 10 FT DEPTH**
+
+&nbsp;&nbsp;&nbsp;**BhSampling** _(Sampler="ODOT/CAREY", Sampling Procedure = "3.25\" HSA")_
+
+```json
+    {
+        "@iot.id": 299,
+        "description": "Material description layer",
+        "name": "Auger interval 3",
+        "fromPosition": 4.5,
+        "toPosition": 10.5,
+        "positionUom": "ftUS",
+        "BhTrajectoryThing": {"@iot.id": 11},
+        "BhSampler": {"@iot.id": 15},
+        "BhSamplingProcedure": {"@iot.id": 13}
+    } 
+```
+&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Type="CORE SEGMENT")_
+```json
+    {
+        "@iot.id": 300,
+        "description": "Cuttings observed from 4.5-10 ft",
+        "name": "Cuttings 4-10.5 ft",
+        "BhSampling": {"@iot.id": 299},
+        "BhFeatureTypes": [{"@iot.id": 4}]
+    }
+
+```
+**PHYSICAL PROPERTY CHANGE AT 6 FT DEPTH**
+
+&nbsp;&nbsp;&nbsp;**BhSampling** _(Sampler="ODOT/CAREY", Sampling Procedure = "3.25\" HSA")_
+
+```json
+    {
+        "@iot.id": 300,
+        "description": "Change in density remark",
+        "name": "Physical Property Remark 1",
+        "atPosition": 6,
+        "positionUom": "ftUS",
+        "BhTrajectoryThing": {"@iot.id": 11},
+        "BhSampler": {"@iot.id": 15},
+        "BhSamplingProcedure": {"@iot.id": 13}
+    } 
+```
+&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Type="HOLE POINT")_
+```json
+    {
+        "@iot.id": 301,
+        "description": "Observation location at 6 ft",
+        "name": "Location at 6 ft",
+        "BhSampling": {"@iot.id": 300},
+        "BhFeatureTypes": [{"@iot.id": 8}]
+    }
+
+```
+**SPT   TEST FROM 1.5 TO 3 FT DEPTH** )_(Multiple features of interest are associated to one sampling location)_
+
+&nbsp;&nbsp;&nbsp;**BhSampling** _(Sampler="ODOT/WILLIAMS", Sampling Procedure = "SPT")_
+
+```json
+    {
+        "@iot.id": 301,
+        "description": "SPT Test at 1.5 ft",
+        "name": "SPT 1.5",
+        "fromPosition": 1.5,
+        "toPosition": 3.0,
+        "positionUom": "ftUS",
+        "BhTrajectoryThing": {"@iot.id": 11},
+        "BhSampler": {"@iot.id": 16},
+        "BhSamplingProcedure": {"@iot.id": 13}
+    } 
+```
+&nbsp;&nbsp;**BhFeatureOfInterest #1** _(Feature of interest for SPT observation itself, Feature Type="HOLE SEGMENT")_
+```json
+    {
+        "@iot.id": 302,
+        "description": "Observation location 1.5 to 3 ft",
+        "name": "Location from 1.5-3.0 ft",
+        "BhSampling": {"@iot.id": 301},
+        "BhFeatureTypes": [{"@iot.id": 7}]
+    }
+
+```
+&nbsp;&nbsp;**BhFeatureOfInterest #2** _(Sample collected from the SPT test, Feature Type="CORE SEGMENT")_
+```json
+    {
+        "@iot.id": 303,
+        "description": "SPT Sample 1.5 to 3 ft",
+        "name": "SS-1",
+        "length": 1.08,
+        "lengthUom": "ftUS",
+        "recoveryPercentage": 72,
+        "BhSampling": {"@iot.id": 301},
+        "BhFeatureTypes": [{"@iot.id": 4}]
+    }
+```
+&nbsp;&nbsp;**BhFeatureOfInterest #3** _(Specimen created for particle size testing, Feature Type="SPECIMEN", Source sample (BhSampledFeature) = "SS-1")_
+```json
+    {
+        "@iot.id": 304,
+        "description": "Particle size specimen 1.5 to 3 ft",
+        "name": "Acme 123",
+        "BhSampling": {"@iot.id": 301},
+        "BhFeatureTypes": [{"@iot.id": 6}],
+        "BhSampledFeatures": [{"@iot.id": 303}]
+    }
+```
+**NOTES:**
+
+* In the example log, each laboratory test that was performed on a sample derived from SS-1 (eg. particle size, Atterberg limits, water content) would require a separate Specimen BhFeatureOfInterest.
+* A Specimen feature type is presumed to constitute the entire spatial extent of its source sample. If, for example, a specimen is extracted from a core sample at a specific location, an additional BhSampling instance would need to be created to identify the specific location of the Specimen.
 
 
 ### ObservedProperty and DataStream
