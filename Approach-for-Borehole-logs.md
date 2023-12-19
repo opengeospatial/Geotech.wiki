@@ -347,7 +347,15 @@ BhSamplingProcedure is the process used perform a sampling activity. Both drilli
 * properties:type is defined to distinguish sampling procedures that specifically is designed to collect material samples (Sampling Method) from those that are primarily designed to advance the hole (Drilling Method).        
 
 ### BhFeatureType
-BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated generic feature types are defined for features of interest within a borehole (a BhFeatgureOfInterest): Hole, Core, Hole Segment, Hole Point, Core Segment, and Core Point. Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole. Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples collected from the borehole core. Instances for these dedicated types are:
+BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
+* Hole
+* Core
+* Hole Segment
+* Hole Point
+* Core Segment
+* Core Point
+
+Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole. Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples collected from the borehole core. Instances for these dedicated types are:
 
 **Core Point**
 ```json
@@ -385,7 +393,8 @@ BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A Bh
         "name": "Hole Point",
     }
 ```
-For BhFeaturesOfInterest that are material samples, it is often important to distinguish by type the primary samples from those that are derived from collected samples either by subsampling (Subsample), aggregation (Amalgamate), In addition, as is the case in the example log, samples subject to laboratory testing are typically extracted from collected samples and prepared in various ways prior to testing. These samples are commonly referred to a specimens and should be identified as such by BhFeatureType:
+For BhFeaturesOfInterest that are material samples, it is often important to distinguish by type the primary samples from those that are derived from collected samples either by subsampling (Subsample) or aggregation (Amalgamate). In addition, samples subject to laboratory testing are typically extracted from collected samples and prepared in various ways prior to testing. These samples are commonly called  specimens and should be identified as such by a BhFeatureType for our log example:
+
 **Specimen**
 ```json
     {
@@ -395,11 +404,17 @@ For BhFeaturesOfInterest that are material samples, it is often important to dis
         "name": "Specimen",
     }
 ```
+The preparation steps taken to produce a specimen are described in BhPreparationProcedure and BhPreperationStep
+
 **NOTES:**
 * BhFeature type names should come from a controlled list of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for sample types (eg. disturbed, remolded, soil, rock, etc.). Beyond the generic feature types discussed above, this IE has not attempted to harmonize other sample types or develop standard codelists for BhFeatureType names. 
                                                                      
 ### BhSampling and BhFeatureOfInterest
-BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log.
+BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log. Below are example instances of BhSampling and BhFeatureOfInterest for selected elements of the example log.
+
+**Material descriptions from 4.5 to 10 ft depth**
+BhSampling
+
 
 ### ObservedProperty and DataStream
 
