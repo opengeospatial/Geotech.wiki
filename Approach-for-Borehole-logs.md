@@ -521,9 +521,10 @@ BhSampling is used to expose the location of a sampling activity within the bore
 ```
 **NOTES:**
 
-* In the example log, a Specimen BhFeatureOfInterest derived from samole SS-1 each time SS-1 was subsampled for testing (eg. particle size, Atterberg limits, etc.). A Specimen is assumeed to be subsampled from its source(s) unless another BhSampling instance is created.
+* In the example log, a Specimen BhFeatureOfInterest instance is required each time a source sample (eg. SS-1) is prepared for testing (eg. particle size, Atterberg limits, etc.). 
+* A Specimen is assumed to be subsampled from its source sample(s).
 * A Specimen is presumed to constitute the entire spatial extent of its source sample. If, for example, a specimen is extracted from a core sample at a specific location, an additional BhSampling instance would be reuired to identify the specific location of the Specimen.
-
+* A Specimen BhFeatureOfInterest instance need not be created if the entire source sample is consumed in testing.
 
 ### ObservedProperty and DataStream
 
