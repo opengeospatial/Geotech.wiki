@@ -2,6 +2,8 @@
 
 Sampling is an act applying a SamplingProcedure (https://github.com/opengeospatial/Geotech/wiki/SamplingProcedure) to create or transform one or more MaterialSamples (https://github.com/opengeospatial/Geotech/wiki/MaterialSample).
 
+# What is a Sampling Procedure?
+
 # Realizations
 
 |Data model|Concept name|Definition|
