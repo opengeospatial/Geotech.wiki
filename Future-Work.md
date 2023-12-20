@@ -16,6 +16,11 @@ The Sampling, Sampler, SamplingProcedure, PreparationStep and PreparationProcedu
 
 The many extra self-relations that were added to many entities (RelatedBhCollarThings, RelatedDatastreams, RelatedObservations and RelatedFeatures) have also been improved upon in the WaterQualityIE and will most likely also be added as a standard extension to version 2 of the SensorThings API.
 
+## GeoSciML
+Needs an update
+
+## Ground Water ML
+???
 ## Geophysics
 
 ## Profiles and 2D sections
