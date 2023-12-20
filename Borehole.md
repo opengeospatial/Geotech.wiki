@@ -42,7 +42,7 @@ srsName|The URI of a spatial reference system. If collarGeometry is a 2D point, 
 elevation_srsName|The URI of a spatial reference system of the elevation of the collarGeometry. (e.g., mean sea level). Mandatory if collarGeometry and srsName is the EPSG code of the horizontal component of a compound SRS. elevation_srsName shall be a one dimensional vertical SRS (i.e., EPSG code in the range 5600-5799).|
 positionalAccuracy|An estimate of the accuracy of the location of the collarGeometry. Ideally, this would be a quantitative estimate of accuracy (e.g., 20 metres).|
 locality|Non-coordinate location information for a borehole. (array)|
-localCoordinates|A geometry object that holds the values of local coordinates for the borehloe collar location. This object is used to carry information about the location of a feature in its original local reference system if not originally recorded in a well-known SRS|
+localCoordinates|A geometry object that holds the values of local coordinates for the borehole collar location. This object is used to carry information about the location of a feature in its original local reference system if not originally recorded in a well-known SRS|
 azimuth|For a straight but inclined borehole, the azimuth of the borehole's trajectory as a plane angle measurement, where 0 is true north, incrementing clockwise.|
 inclination|For a straight but inclined borehole, the inclination of the borehole's trajectory as a plane angle measurement, where 0 is vertical and 90 is horizontal.|
 trajectoryType|Describes the general character of the borehole's trajectory (vertical, inclined, deviated)|
