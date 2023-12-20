@@ -1,5 +1,73 @@
 # What is a CPT?
 
+Cone Penetration Testing (CPT) is a technique used to evaluate subsurface stratigraphy and material properties. An instrumented probe is advanced into the soil by direct-push techniques from a reaction system, which is often a heavy vehicle but may be an independent frame with soil reaction anchors. Measurements from probe sensors are recorded on the probe or transmitted in real-time to an up-hole data collection and processing system at frequent intervals. Unlike many other in-situ geotechnical investigation techniques, the system does not use rotary drilling. CPT is frequently used both independently and as a companion to borehole drilling. 
+Cone penetration testing is used worldwide but is generally less common than rotary drilling and related testing (such as SPT) due to the ubiquity of drill rigs and the ability of drills to penetrate nearly all geomaterials for site characterization. CPT rigs may be mounted on skids, wheeled or tracked vehicles, or reaction frames which can be moved into place manually or using light vehicles and small equipment. Vehicles and frames may use earth anchors to provide reaction for the probe push system. CPT systems can also be deployed in marine environments using specialty systems.  
+Most modern CPT probes are configured with sensors to measure the force acting on the cone tip, force acting on a nearby friction sleeve, pore water pressure, and probe vertical tilt (used primarily to evaluate the probe position and inclination for terminating a push if verticality is not well maintained).
+
+The technique has several advantages including:
+
+- Probe sensors are generally robust and easy to check for proper calibration; measurements are often highly repeatable and less operator dependent than other techniques.
+- Data is collected electronically at frequent time/depth intervals creating a near-continuous record. 
+- The technique is relatively fast with a standard advance rate of 20mm/sec.
+- Probes are available in several shapes and sizes for targeted applications. 
+- The technique is well suited for both land and marine applications.
+- Many systems are automated to varying degrees.
+- Probes may be configured with a variety of additional sensors:
+- o Multi axial or multiple location geophones (seismic wave speed; pressure and shear wave measurement)
+- o Video cameras
+- o Electrical conductivity or resistivity
+- o Fuel fluorescence
+- o Gamma radiation detectors
+- o Magnetometers
+- o Multiple friction sleeves
+
+- Relative safety. 
+- o	Rigs are often enclosed with protection from weather, traffic, dust, and other conditions.
+- o	There are no rotating parts in the operational area greatly minimizing operator hazards
+
+- Reaction force may come from dead-weight or a variety of anchoring systems
+- Rigs exist in a wide range of sizes and configurations
+- The operation results in relatively little disturbed ground and spoil and is well suited to environmentally sensitive sites.
+CPT systems record near-continuous readings of measured sensor output. These readings are then processed using calibration conversions to engineering units, usually in real time during the advance of the probe for operator observation and reaction. Some probes have an onboard memory system and the probes are pushed and retrieved without real- time information [limiting issues related to wires and wireless commination]. 
+Proprietary output files usually contain a variety of metadata, calibration information, and probe measurements. Additional supporting files may be created if standard testing is paused to conduct specialty time-domain tests at specified depths, such as pore water pressure dissipation tests or shear wave velocity tests. 
+Recorded measurements are usually post-processed to develop a variety of engineering parameters based on calculations, theoretical, or empirical relationships.
+
+Basic measurement output from modern electronic CPT systems includes:
+
+- Time
+- Depth [measured by an up-hole sensor] 
+- Tip stress
+- Sleeve friction
+- Pore-water pressure*
+- X-Y Inclination [measured by a pair of accelerometers]
+
+Other measured real-time values could include the measured down pressure of the drive system from pressure transducers included in the hydraulic system. A common calculated real-time value is the Friction Ratio. 
+
+The pore pressure is typically measured immediately behind the tip element at the cone shoulder (the u2 position). Some specialty cones have the pore pressure element at the cone nose tip (the u1 position) or behind the friction sleeve (the u3 position), though these are far less common in non-research [production] applications. 
+
+Some specialty tests are performed at intervals during a regular CPT advance. Pore water pressure dissipation tests may include the time and a series of pore pressure measurements taken at a specific depth. Similarly, seismic tests may include the time and geophone response at a specific depth. Other specialty measurements (or data streams) may be recorded with the basic measurements with additional sensors on the probe, such as electrical conductivity or magnetometers. A video feed from a camera mounted within the probe may be recorded as a separate data stream. Video cones are outfitted with depth encoders to include the depth on the video recording (which may be recorded separately as an analog or digital format companion file). 
+CPT operators often also have the capability to advance a soil sampler using the same advance system and rods in an adjacent sounding. Samples are obtained and companion information from samples, such as photographs, moisture assessments, stratigraphic notes, may accompany the digital record. 
+In addition to the advantages described for data acquisition in the field, the relative robustness of the data is useful for correlations and assessments of site variability. CPT data is often used to characterize site stratigraphy with a high degree of confidence, model liquefaction potential, or to model the performance of both deep and shallow foundation systems. Often, CPT measurements are correlated to traditional Mohr-Coulomb (phi-c) engineering design parameters, but some modern design techniques use direct-design from original measured CPT engineering values (without the correlation step). 
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/4113d0e4-9872-47a3-ab21-a1b3d2d0b70d)
+
+CPT rods being added as a probe is advanced at a project site. Photo courtesy of Minnesota Department of Transportation.
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/608fde04-630a-4d24-a3e4-7de09d65e4b0)
+
+Operator controlling the push rate as a CPT probe is advanced and data is automatically recorded by a data acquisition system. Photo courtesy of Minnesota Department of Transportation.
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/de0bcb9d-a748-4640-a428-ebfd051d6b9c)
+
+A small CPT direct-push rig on a tracked carrier on a bridge replacement project to characterize a thick layer of clayey soil deposits. 
+Photo courtesy of Minnesota Department of Transportation
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/ffea4ac4-a7a6-4d7c-8e7d-4fd4be5f2962)
+
+A typical CPT output plot showing Sleeve Stress, Tip Stress, Friction Ratio, Pore Pressure and a calculated Soil Behavior Type (SBT). 
+Figure courtesy of Minnesota Department of Transportation
+
+The applicable US Standard is ASTM D5778-20, Standard Test Method for Electronic Friction Cone and Piezocone Penetration Testing of Soils
 
 
 # Exposing CPT with the FROST Geotech Plugin
