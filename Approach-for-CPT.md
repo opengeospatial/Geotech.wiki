@@ -22,8 +22,8 @@ The technique has several advantages including:
 - o Multiple friction sleeves
 
 - Relative safety. 
-- o	Rigs are often enclosed with protection from weather, traffic, dust, and other conditions.
-- o	There are no rotating parts in the operational area greatly minimizing operator hazards
+ - Rigs are often enclosed with protection from weather, traffic, dust, and other conditions.
+ - There are no rotating parts in the operational area greatly minimizing operator hazards
 
 - Reaction force may come from dead-weight or a variety of anchoring systems
 - Rigs exist in a wide range of sizes and configurations
