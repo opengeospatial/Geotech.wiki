@@ -26,3 +26,7 @@ Trial pit, trench walls
 
 ## Semantic transposition
 Approach for providing geometry & number, simple views on STA data
+
+## Simple import options for complex models
+
+## Visualization options for results
