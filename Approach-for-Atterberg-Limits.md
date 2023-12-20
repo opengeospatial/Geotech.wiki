@@ -40,6 +40,8 @@ The applicable US Standard is ASTM D4318-17e1 Standard Test Methods for Liquid L
 The applicable US Standard is ASTM  D4943-18 Standard Test Method for Shrinkage Factors of Cohesive Soils by the Water Submersion Method
 
 
+![image](http://umltool.ogc.org/index.php?m=7&o=90DD471D-33BA-4ff0-84A2-E691B52E0601)
+
 # Exposing Atterberg limits with the FROST Geotech Plugin
 
 ### Sensor
