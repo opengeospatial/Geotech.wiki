@@ -7,20 +7,20 @@ These values are important, and common, index tests in geotechnical engineering 
 The tests are conducted on specimens taken from disturbed or undisturbed field samples and are usually conducted in a laboratory environment at a time following field sample extraction and shipping. The samples are remolded as part of the testing procedures; original intact samples are not required. 
 There are 3 limits, each with a distinct corresponding laboratory test to establish the moisture content associated with a specific defined observed behavior of the sample. The tests are: 
 
-- The Liquid Limit (LL)
-- The Plastic Limit (PL)
-- The Shrinkage Limit (SL)*
+- **The Liquid Limit (LL)**
+- **The Plastic Limit (PL)**
+- **The Shrinkage Limit (SL)** *
  
 *The Shrinkage Limit test is less common and is not typically conducted or used in common soil identification and classification systems. 
 
-A calculated value, the Plasticity Index (PI), is included in the reporting of the Liquid Limit and Plastic Limit. The PI is the Liquid Limit minus the Plastic Limit (LL – PL). Values or all parameters are reported in whole numbers.
+A calculated value, the **Plasticity Index (PI)**, is included in the reporting of the Liquid Limit and Plastic Limit. The PI is the Liquid Limit minus the Plastic Limit (LL – PL). Values or all parameters are reported in whole numbers.
 
 Importantly, the commonly termed “Atterberg Limits” (generally including the LL, PL, and PI values) are used in several formal soil classification systems to determine classifications associated with plastic and non-plastic clayey and silty soils. 
 
 - A plasticity chart is available for the Unified Soil Classification System (USCS) which uses a soil’s Plasticity Index (PI) and the Liquid Limit (LL) to determine its classification. 
 - The PI and LL are also used in the American AASHTO classification system used for highway construction. This system rates soils for their suitability for highway construction. Transportation and other agencies may have their own specifications with identification and classification systems. 
 
-The Liquid Limit (LL) is the water content at which the behavior of a clayey soil changes from the plastic state to the liquid state. Depending on the mineral composition, particle size, and nature of the pore fluid, the transition from plastic to liquid behavior occurs over a range of water contents. The definition of the liquid limit for geotechnical purposes is based on a standard test procedure developed by Arthur Casagrande. His standardized methods for determining the liquid, plastic, and shrinkage limits are used today.
+The **Liquid Limit (LL)** is the water content at which the behavior of a clayey soil changes from the plastic state to the liquid state. Depending on the mineral composition, particle size, and nature of the pore fluid, the transition from plastic to liquid behavior occurs over a range of water contents. The definition of the liquid limit for geotechnical purposes is based on a standard test procedure developed by Arthur Casagrande. His standardized methods for determining the liquid, plastic, and shrinkage limits are used today.
 
 Casagrande standardized Atterberg's original liquid limit test by developing a hand cranked (or motor driven) specialty apparatus with a brass cup and resilient base. A rotating cam mechanism creates a reproducible drop height of 10 mm. A mass of soil is placed into the brass Casagrande cup portion of the device. A groove created using a standardized tool through the center of the specimen. The cup is repeatedly dropped at a standard rate of 2 revolutions per second. During the process the soil groove closes gradually at the base, as a result of the impacts. The number of blows necessary for the groove to close 1/2 -inch [13 mm] at 25 blows of the apparatus is desired.
 
