@@ -72,8 +72,9 @@ Menard   creep pressure | Pressure   that characterizes the limit between the ps
 Net   creep pressure | Ménard   creep pressure to which the total horizontal stress at tested depth is   substracted. | Pression   de fluage à laquelle on déduit la contrainte horizontale totale à la   profondeur de l'essai
 Menard   pressuremeter modulus | Deformation   modulus during the pseudo-elastic phase of the Ménard pressuremeter test. | Module   de déformation du sol mesuré lors de l'essai pressiométrique pendant la phase   pseudo-élastique de l'essai.
 Static   penetration test parameters |   |  
-Cone   resistance | Ratio   of the axial load Qc divided by the total area of the cone basis Ac. | Rapport   de la force axiale mesurée Qc divisée par l'aire totale de la base du cône   Ac.
-Friction   ratio | Ratio   of the lateral side friction divided by the cone resistance, both measured at   the same depth. | Rapport   entre le frottement latéral mesuré sur le manchon et la résistance de pointe,   les deux étant réalisés à la même profondeur.
+Cone   resistance | Ratio   of the axial load Qc divided by the total area of the cone basis Ac. | Rapport de la force axiale mesurée Qc divisée par l'aire totale de la base du cône   Ac.
+Sleeve friction |  The sleeve friction is determined by the force required to push the sleeve through the soil| Frottement latéral mesuré sur le manchon
+Friction   ratio | Ratio   of the lateral side friction divided by the cone resistance, both measured at the same depth. | Rapport   entre le frottement latéral mesuré sur le manchon et la résistance de pointe,   les deux étant réalisés à la même profondeur.
 piezocone   pore pressure | Fluid   pressure measured in the filter element placed an the cone basis, during the   cone penetration. | Pression   mesurée dans l'élément filtrant au cours des essais de pénétration au cône.
 Dynamic   penetration test parameters |   |  
 SPT   number of blows | Number   of blows exerted by the hammer to achieve a penetration of the last 30 cm, on   a total penetration of 45 cm. | Nombre   de coups de battage d'un carottier SPT pour s'enfoncer des 30 derniers cm,   lors d'une passe de 45 cm.
