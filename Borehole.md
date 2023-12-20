@@ -37,9 +37,9 @@ drillEndDate|The date of the end of drilling formatted according to ISO8601 (e.g
 BoreholeLengthPlanned|The planned length of a borehole e.g. in a site investigation program.|
 BoreholeLengthDrilled|The total length of a borehole as drilled and logged. Length may have different sources (e.g., driller's measurement, logger's measurement, survey measurement). (array)|
 startPoint|The position relative to the ground surface that marks the origin for meauring distance along a borehole's trajectory|
-collarGeometry|2D or 3D oint geometry that represents the location of the borehole at the ground surface in geographic space|
+collarGeometry|2D or 3D point geometry that represents the location of the borehole at the ground surface in geographic space|
 srsName|The URI of a spatial reference system. If collarGeometry is a 2D point, this is the horizontal SRS. If collarGeometry is a 3D point, this must be a either a 3D SRS, a known compound SRS, or the EPSG code of the horizontal component of a compound SRS.|
-elevation_srsName|The URI of a spatial reference system of the elevation of the collarGeometry. (e.g., mean sea level). Mandatory if collarGeometry and srsName is the EPSG code  of the horizontal component of a compound SRS. elevation_srsName shall be a one dimensional vertical SRS (i.e., EPSG code in the range 5600-5799).|
+elevation_srsName|The URI of a spatial reference system of the elevation of the collarGeometry. (e.g., mean sea level). Mandatory if collarGeometry and srsName is the EPSG code of the horizontal component of a compound SRS. elevation_srsName shall be a one dimensional vertical SRS (i.e., EPSG code in the range 5600-5799).|
 positionalAccuracy|An estimate of the accuracy of the location of the collarGeometry. Ideally, this would be a quantitative estimate of accuracy (e.g., 20 metres).|
 locality|Non-coordinate location information for a borehole. (array)|
 localCoordinates|A geometry object that holds the values of local coordinates for the borehloe collar location. This object is used to carry information about the location of a feature in its original local reference system if not originally recorded in a well-known SRS|
