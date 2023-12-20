@@ -20,7 +20,7 @@
 - [Geotech Observable Properties (codelist)](ObservableProperties)
 
 #### For the activity of sampling
-- [Sampling and Sampling Procedure](Sampling and Sampling Procedure)
+- [Sampling and Sampling Procedure](Sampling-and-Sampling-Procedure)
 - [SamplingProcedure](SamplingProcedure)
 - [PreparationProcedure](PreparationProcedure)
 
