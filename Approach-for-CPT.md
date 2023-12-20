@@ -13,8 +13,8 @@ The technique has several advantages including:
 - The technique is well suited for both land and marine applications.
 - Many systems are automated to varying degrees.
 - Probes may be configured with a variety of additional sensors:
-- o Multi axial or multiple location geophones (seismic wave speed; pressure and shear wave measurement)
-- o Video cameras
+ * Multi axial or multiple location geophones (seismic wave speed; pressure and shear wave measurement)
+ * Video cameras
 - o Electrical conductivity or resistivity
 - o Fuel fluorescence
 - o Gamma radiation detectors
