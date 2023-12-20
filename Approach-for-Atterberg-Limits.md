@@ -53,3 +53,10 @@ The applicable US Standard is ASTM  D4943-18 Standard Test Method for Shrinkage 
 ### BhSampling and BhFeatureOfInterest
 
 ### Observation and result
+
+
+
+#Object Diagram
+
+[![Unbenannt](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
+
