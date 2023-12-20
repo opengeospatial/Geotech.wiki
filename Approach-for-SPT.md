@@ -8,10 +8,12 @@ The basic mechanics of the test involve driving the soil sampler through the gro
 A variety of hammers and hammer systems can be used. Mechanical trip hammers, donut hammers, winch hammers, and safety hammers are in use worldwide. The test method prescribes a weight of 140 lbs [63.5 kg] and a drop height of 30 inches [750 mm]. Some hammer systems, such as rope and cathead hammers are operatory dependent and energy can vary widely. For improved performance and consistency, hammer systems should be calibrated to determine the energy transfer ratio (ETR), with the energy reported on boring logs for use in design [this is optional in the US standard]. 
 For a typical test, a boring is advanced to the desired test depth (or elevation). The drilling tooling is pulled from the hole and the drill bit replaced with the SPT sampler. The sampler is lowered back into the borehole and the test begins. The top of the drill rod is marked off in three (3) 6-inch [750 mm] increments. The test consists of recording the number of blows to advance the sampler in each of three (3) consecutive 6-inch [150 mm] intervals. The sample tube is driven the first 6-inches and the number of blows needed to penetrate that interval is recorded. The procedure similarly repeats for the second 6-inch [150 mm] and third 6-inch [150 mm] intervals. After the sampler has advanced to a depth of 18-inches [450 mm] the test concludes. The three penetration “blow” numbers are recorded. A calculated value, the sum of the number of blows associated with the second 6-inch [150 mm] and third 6-inch [150 mm] intervals is reported as the "standard penetration resistance", “N-value” or “SPT blow count”
 Notably, there are a number of “special cases” where the N-value may be unusual. If the sampler is driven less than the full extent, the number of blows for each full increment or partial increment is recorded. The number of blows in a given increment are counted until a test termination condition is reached:
-•	The sampler penetrates 6 inches
-•	The sampler is driven 50 blows in any of the 3 increments
-•	The sampler is driven a total of 100 blows
-•	The sampler does not advance after 10 consecutive blows. 
+
+- The sampler penetrates 6 inches
+- The sampler is driven 50 blows in any of the 3 increments
+- The sampler is driven a total of 100 blows
+- The sampler does not advance after 10 consecutive blows. 
+
 Additionally, if the sampler advances under the weight of the sampler and rods (or the sampler, rods, and hammer assembly) conditions of “weight of rods” or “weight of hammer” are noted rather than a “N-value.” 
 An additional component of the test is the “Sample Recovery” which is a visual observation and manual measurement of the sample recovered in the SPT sampler. 
 A variety of metadata is required by the standard. The standard also specifies the minimum precision associated with the reported values among other aspects of the testing procedures and equipment. 
