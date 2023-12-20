@@ -106,11 +106,6 @@
 ### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
 
-#Object Diagram
-
-[![Unbenannt](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
-
-
 # Conclusions
 
 - [Future work](https://github.com/opengeospatial/Geotech/wiki/Future-Work)
