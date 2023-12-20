@@ -46,6 +46,7 @@ positionalAccuracy|An estimate of the accuracy of the location of the collarGeom
 locality|Non-coordinate location information for a trial pit. 
 localCoordinates|A geometry object that holds the values of local coordinates for the trial pit location. This object is used to carry information about the location of a feature in its original local reference system if not originally recorded in a well-known SRS
 trajectoryGeometry|A geometry  lineString in 3D space that represents the top and base of the trial pit. This object is of the same SRS as locationGeometry. 
-linearReferencing|Defines the linear spatial reference system for the trial pit. This LSRS can then be used to define the locations of observations within the trial pit as a 1D position along the trial pit's trajectory, rather than in geographic coordinates. # FAQ
+linearReferencing|Defines the linear spatial reference system for the trial pit. This LSRS can then be used to define the locations of observations within the trial pit as a 1D position along the trial pit's trajectory, rather than in geographic coordinates. 
+# FAQ
 ## Github issue:
 https://github.com/opengeospatial/Geotech/issues/18
