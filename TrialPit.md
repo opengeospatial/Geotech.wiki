@@ -48,5 +48,7 @@ localCoordinates|A geometry object that holds the values of local coordinates fo
 trajectoryGeometry|A geometry  lineString in 3D space that represents the top and base of the trial pit. This object is of the same SRS as locationGeometry. 
 linearReferencing|Defines the linear spatial reference system for the trial pit. This LSRS can then be used to define the locations of observations within the trial pit as a 1D position along the trial pit's trajectory, rather than in geographic coordinates. 
 # FAQ
+### How are observed properties that vary laterally in a trial pit handled in 1D?
+Observations of the same property where results vary laterally in the pit at the same depth are assigned different stratum codes. A stratum code is a letter or number code that links the stratum shown on a face sketch of the trial pit to the observation. In OMS, this would be accomplished by having different features of interest identified for the same 1D location.
 ## Github issue:
 https://github.com/opengeospatial/Geotech/issues/18
