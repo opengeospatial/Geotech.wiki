@@ -16,6 +16,7 @@ A Borehole is the generalized term for any narrow shaft drilled in the ground, e
 ### A proposed list of borehole properties
 
 Name|Definition
+---|---
 id|Identifier
 name|A human-readable display name for the borehole.
 description|A human-readable description for the borehole.
