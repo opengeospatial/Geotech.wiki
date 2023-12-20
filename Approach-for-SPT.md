@@ -51,8 +51,18 @@ The SPT measurements (N-value or other partial penetration and blow measurements
 - A text-based soil identification or classification value derived from the sample
 - Symbology associated with a soil identification or classification
 - A drilling operation (casing, plug drilling, etc.)
+
 A challenge for this common test is that while the basic data is often relatively simple and concise, there are a large number of supporting informational elements either associated with the test or required by the test standard for a proper and complete understanding of the measurement data. Driller and lab technician comments can be important to interpreting otherwise unusual values, when compared with other in-situ tests or laboratory tests on collected samples conducted in association with the SPT testing. As such, the numeric measurements associated with the SPT test are frequently associated with text-based with notes and comments, which may not be consistent among organizations, drilling staff, or even an individual driller. 
 
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/5fbedcdc-97ce-4d49-b8ea-d35b7788a438)
+
+A drilling rig on a project site. Photo courtesy of Minnesota Department of Transportation.
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/814690f2-2f1c-40a9-9440-13a52e3ddc33)
+
+Drill rods being pulled from the casing in preparation for replacement with a SPT soil sampler (right). Photo courtesy of Minnesota Department of Transportation
+
+The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils.
 
 
 # Exposing SPT with the FROST Geotech Plugin
