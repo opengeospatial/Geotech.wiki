@@ -587,16 +587,16 @@ Below are example instances for the observed properties associated with soil and
 
 ### Datastream
 The Datastream object serves to link individual observation results to their associated observed properties and observing procedures (Sensors). It also is used to provide additional context to the observation result (such as unit of measure) and to the observed property. One Datastream instance is required for each unique combination of BhTrajectoryThing, Sensor, and ObservedProperty. The following are a few example Datastream instances for the borehole log above:
-* **Datastream for ObservedProperty = "lithology classification" and Sensor = "Visual Soil and Rock Classification"**
+* **Datastream for ObservedProperty = "lithology description" and Sensor = "Visual Soil and Rock Classification"**
 ```json
     {
         "@iot.id": 29,
-        "description": "Datastream for B-001-0-20 lithology classification",
-        "name": "B-001-0-20 Lithology classification",
+        "description": "Datastream for B-001-0-20 lithology description",
+        "name": "B-001-0-20 Lithology description",
         "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
         "unitOfMeasurement": {},
         "Sensor": {"@iot.id": 12},
-        "ObservedProperty": {"@iot.id": 29},
+        "ObservedProperty": {"@iot.id": 30},
         "Thing": {"@iot.id": 11}
     }
 ```
@@ -620,7 +620,7 @@ The Datastream object serves to link individual observation results to their ass
 * **Datastream for ObservedProperty = "lithology classification" and Sensor = "ODOT Soil Classification"**
 ```json
     {
-        "@iot.id": 29,
+        "@iot.id": 31,
         "description": "Datastream for B-001-0-20 ODOT Soil Classification",
         "name": "B-001-0-20 ODOT Soil Classification",
         "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
@@ -629,12 +629,32 @@ The Datastream object serves to link individual observation results to their ass
         "ObservedProperty": {"@iot.id": 29},
         "Thing": {"@iot.id": 11}
     }
-
 ```
+* **Datastream for ObservedProperty = "lithology classification" and Sensor = "Visual Soil and Rock Classification"**
+```json
+    {
+        "@iot.id": 32,
+        "description": "Datastream for B-001-0-20 Soil Classification for Graphic Log",
+        "name": "B-001-0-20 Soil Classification for Graphic Log",
+        "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+        "unitOfMeasurement": {},
+        "Sensor": {"@iot.id": 20},
+        "ObservedProperty": {"@iot.id": 29},
+        "Thing": {"@iot.id": 11}
+    }
+```
+
+
 ### Observation
 The Observation object holds the result of an ObservedProperty for a BhFeatureOfInterest. Each Observation instance links directly to a BhFeatureOfInterest instance and indirectly to the result's ObservedProperty through the Observation's associated Datastream.
 
 On the example borehole log, every numeric, text or graphic entry below the log's header (with the exception of depth and elevation information) represents the result of an individual Observation instance. Below are a few examples:
-### *Observation for material description at depth interval between 4.5 and 10.5 feet
+### * Observation for material description at depth interval between 4.5 and 10.5 feet
 ```json
-
+    {
+        "@iot.id": 881,
+        "phenomenonTime": "2021-01-11T00:00:00-05",
+        "result": "MEDIUM DENSE, REDDISH BROWN AND BROWN, STONE FRAGMENTS WITH SAND, SILT, AND CLAY, DAMP",
+        "FeatureOfInterest": {"@iot.id": 300},
+        "Datastream": {"@iot.id": 29}
+     }
