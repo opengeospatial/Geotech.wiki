@@ -34,14 +34,14 @@ Information obtained through a process of observation, measurement, interpretati
 A basic need for semantized objects is to be able to associate them with information.
 
 
-Approach 1: (Direct) Feature properties, as in GeoSciML Lite
+**Approach 1: (Direct) Feature properties, as in GeoSciML Lite**
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/14ac663d-e8a1-489a-b2b4-fc9c10991dae)
 
 In this simplified version of GeoSciML, a direct association between the "ObservedProperty" and the "Result" is provided.
 
 
-Approach 2: Association of one ObservedProperty to a Measurement, as in GroundWaterML2
+**Approach 2: Association of one ObservedProperty to a Measurement, as in GroundWaterML2**
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/4d71b35d-47cb-41e9-90cb-10f1e3381664)
 
@@ -56,7 +56,7 @@ The picture below illustrated it with a link to a WFS service.
 _Extracted from https://www.youtube.com/watch?v=L1L2u3u35cY_
 
 
-Approach 3 : Association to an OGC API
+**Approach 3 : Association to an OGC API**
 
 A drawback of the second approach is that you need to have all the ObservedProperties described in the feature and to associate the results one by one.
 
@@ -65,3 +65,5 @@ A solution to avoid this constraint is to directly associate the feature to an "
 The following request to an [OGC SensorThingsAPI](Introduction-to-SensorThingsAPI-data-model) enable to list the "DataStreams", that is to say collection of observations associated to the Object of interest (here a borehole or BhTrajectoryThing):
 
 > https://ogc-demo.k8s.ilt-dmz.iosb.fraunhofer.de/FROST-GeoTech/v1.1/BhTrajectoryThings(11)/Datastreams
+
+This is the prefered approach for this IE.
