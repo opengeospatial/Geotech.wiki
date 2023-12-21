@@ -23,8 +23,10 @@ These parameters could be used to do geotechnical calculations :
 
 Indirectly, it is possible to link these parameters to a lithology, in particular the couple _p_LM _/ E_M, which could be used in the Pressiorama® (Baud, 2005), NF-P 94-262 annex B.
 
-| _Figure on the right :_ _Pressiorama® diagram (Baud, 2005)__Extracted from NF-P 94-262 annex B_ | ![](RackMultipart20231221-1-y6ary0_html_b3addb7514f4040b.png) |
-| --- | --- |
+
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/5d4231bf-6283-432c-b23c-2a5cb12d128d)
+
+_Figure:_ _Pressiorama® diagram (Baud, 2005)__Extracted from NF-P 94-262 annex B__
 
 Please note that the diagram is defined for a range of _p_LM  up to 10 MPa, wich corresponds to the actual application domain of the pressuremeter :
 
