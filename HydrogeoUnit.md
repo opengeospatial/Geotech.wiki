@@ -12,6 +12,13 @@
 
 # Properties
 
+### Inherited properties from the GeologicUnit concept
+
+See [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit)
+
+
+### Specific properties
+
 | PropertyName                   | Definition                                                                                                                                                                                                                    |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Identifier                     | Globally unique identifier shall uniquely identifies a tuple within the dataset and be formatted as an absolute URI conformant to RFC 3986.                                                                                   |
