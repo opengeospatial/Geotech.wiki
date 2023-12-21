@@ -87,5 +87,5 @@ The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for St
 
 # Instance diagram
 
-![SPT Example](https://github.com/opengeospatial/Geotech/assets/11915304/c08a1388-b710-42e4-b039-f18b6e01fe07)
+[![SPT Example](https://github.com/opengeospatial/Geotech/assets/11915304/c08a1388-b710-42e4-b039-f18b6e01fe07)](https://umltool.ogc.org/index.php?m=7&o=2BF8B0EC-8F8F-435d-820E-561D6921C4EF)
 
