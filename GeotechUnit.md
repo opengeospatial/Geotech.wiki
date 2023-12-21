@@ -94,7 +94,7 @@ Property name | Definition
 -- | --
 PwaveVelocity | Value   of S wave (Shear wave (S)) measured through the unit.
 SwaveVelocity | Value   of P wave (pressure or primary elastic body wave (P)) measured through the   unit.
-Resistivity | Electrical   resistivity of a rock or soil (Ohm-m).       https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/Pset_SolidStratumCapacity.htm
+Resistivity | Electrical   resistivity of a rock or soil (Ohm-m).
 GroundwaterTemperature | Temperature   measured or assumed in the groundwater
 WetBulkDensity | Ratio   of the total mass to the unit total volume (material at its natural moisture   content)
 DryBulkDensity | Ratio   of the mass of solid to the unit total volume (dry material)
