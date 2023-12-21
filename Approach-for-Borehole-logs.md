@@ -533,14 +533,14 @@ Sensor/Observing procedure|Observed Properties (see [Observable Properties](http
 Visual Soil and Rock Classification|lithology description<br>lithology classification<br>lithology symbol
 Geologic units in Ohio (state in United States)|unit name
 SPT test|see [Approach for SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT)
-Pocket penetrometer|unconfined compressive strength
+Pocket penetrometer|uniaxial compressive strength
 Particle size distribution|gravel content<br>coarse sand content<br>fine sand content<br>silt content<br>clay content
 Atterberg limits| see [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)
 Natural water content, Method A|natural water content
 ODOT Soil Classification|lithology classification
 Rock Quality Designation|rqd rock quality designation 
 
-Below are example instances for the observed properties associated with soil and rock classification:
+Below are example instances for the observed properties associated with soil and rock classification and pocket penetrometer:
 ```json
     {
         "@iot.id": 29,
@@ -565,6 +565,14 @@ Below are example instances for the observed properties associated with soil and
         "description": "A string or numeric value that is used to define a graphic pattern"
     }
 ```
+```json
+    {
+        "@iot.id": 32,
+        "name": "uniaxial compressive stress",
+        "definition": "https://github.com/opengeospatial/Geotech/wiki/ObservableProperties",
+        "description": "The maximum axial compressive stress that a right-cylindrical sample of material can withstand under unconfined conditions"
+    }
+```
 **NOTE:**
 
 * Ideally, the definition property should link to a registry or online dictionary that provides a definition and full context for the observed property.
@@ -583,8 +591,37 @@ The Datastream object serves to link individual observation results to their ass
         "ObservedProperty": {"@iot.id": 29},
         "Thing": {"@iot.id": 11}
     }
-```* **Datastream for ObservedProperty = "unconfined compressive stress" and Sensor = "Pocket Penetrometer"**
+```
+* **Datastream for ObservedProperty = "uniaxial compressive stress" and Sensor = "Pocket Penetrometer"**
 ```json
+    {
+        "@iot.id": 30,
+        "description": "Datastream for B-001-0-20 Pocket penetrometer",
+        "name": "B-001-0-20 Pocket penetrometer/uniaxaal compressive stress",
+        "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+        "unitOfMeasurement": {
+           "name": "tonf[US]/ft2",
+           "symbol": "tonf[US]/ft2",
+           "definition": "US tons force per square foot"
+        },
+        "Sensor": {"@iot.id": 17},
+        "ObservedProperty": {"@iot.id": 32},
+        "Thing": {"@iot.id": 11}
+    }
+```
+* **Datastream for ObservedProperty = "lithology classification" and Sensor = "ODOT Soil Classification"**
+```json
+    {
+        "@iot.id": 29,
+        "description": "Datastream for B-001-0-20 ODOT Soil Classification",
+        "name": "B-001-0-20 ODOT Soil Classification",
+        "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+        "unitOfMeasurement": {},
+        "Sensor": {"@iot.id": 20},
+        "ObservedProperty": {"@iot.id": 29},
+        "Thing": {"@iot.id": 11}
+    }
 
+```
 
 ### Observation and result
