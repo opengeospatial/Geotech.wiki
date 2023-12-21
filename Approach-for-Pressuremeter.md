@@ -38,7 +38,7 @@ In conclusion, please keep in memory that the pressuremeter has a relatively wid
 
 **Equipement**
 
-The following is mostly extracted from the norm NF EN ISO 22476-4, which is about the Ménard procedure of the pressurmeter test (the « classical » procedure. Please notice the existence of some variants of this procedure, depending principally of the way to instal the probe whithin the ground. These others spécific procedures are exposed on the norms listed in §XX.
+The following is mostly extracted from the norm NF EN ISO 22476-4, which is about the Ménard procedure of the pressurmeter test (the « classical » procedure. Please notice the existence of some variants of this procedure, depending principally of the way to instal the probe whithin the ground. These others spécific procedures are exposed on the norms listed at the end of this page.
 
   1. **Général description**
 
