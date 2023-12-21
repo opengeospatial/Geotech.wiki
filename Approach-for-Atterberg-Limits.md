@@ -63,10 +63,7 @@ To demonstrate how the final results, original measured values, and interim test
 5. Length of sample recovered from the hole: 1.08 ft (72% recovery).
 6. Amount of Sample 1 used for Atterberg testing: 65 grams (wet weight).
 
-**LIQUID LIMIT RESULTS**
-* **Liquid limit: 25**
-
-**Casagrande test result used to determine liquid limit**
+**CASAGRANDE TEST RESULTS FOR DETERMINING LIQUID LIMIT**
 
 Increment Number|Blow Count|Water content (%)
 ---|---|---
@@ -75,10 +72,7 @@ Increment Number|Blow Count|Water content (%)
 3|27|23.1
 4|32|17.4
 
-**PLASTIC LIMIT RESULTS**
-* **Plastic limit: 12**
-
-**Trials for determining plastic limit**
+**PLASTIC LIMIT WATER CONTENT MEASUREMENTS**
 
 Increment/Container Number|Water content (%)
 ---|---
@@ -86,6 +80,11 @@ Increment/Container Number|Water content (%)
 2|11.7
 3|11.4
 
+_Note: A third trial was run because of concerns that the second container was not properly sealed before measurement_
+
+**FINAL REPORTED RESULTS**
+* **Liquid limit: 25**
+* **Plastic limit: 12**
 * **Plasticity Index: 13**
 
 
