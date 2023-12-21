@@ -344,10 +344,10 @@ BhSamplingProcedure is the process used perform a sampling activity. Both drilli
     }
 ```   
 **NOTES:**
-* properties:type is defined to distinguish sampling procedures that specifically is designed to collect material samples (Sampling Method) from those that are primarily designed to advance the hole (Drilling Method).        
+* The properties:type is defined to distinguish sampling procedures that specifically are designed to collect material samples (Sampling Method) from those that are primarily designed to advance the hole (Drilling Method).        
 
 ### BhFeatureType
-BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), five dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
+BhFeatureType is used to classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), five dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
 * Hole
 * Core
 * Point
@@ -412,7 +412,7 @@ For BhFeaturesOfInterest that are material samples, it is often important to dis
         "name": "Specimen",
     }
 ```
-The procedure used to produce a specimen are described in BhPreparationProcedure and BhPreparationStep (see [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits))
+The processing used to produce a specimen is described in BhPreparationProcedure and BhPreparationStep (see [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits))
 
 **NOTES:**
 * BhFeatureType names should come from a controlled list of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for sample types (eg. disturbed, remolded, soil, rock, etc.). Beyond the generic feature types discussed above, this IE has not attempted to harmonize other sample types or develop standard codelists for BhFeatureType names. 
