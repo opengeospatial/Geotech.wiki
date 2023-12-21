@@ -61,7 +61,8 @@ To demonstrate how the final results, interim test information and related metad
 3. Sample location: Collected from a depth of 1.5 to 3 ft from borehole B-001-0-20
 4. Device used to collect sample: Geoprobe Interlocking Split-spoon sampler
 5. Length of sample recovered from the hole: 1.08 ft (72% recovery).
-6. Amount of Sample 1 used for Atterberg testing: 65 grams (wet weight).
+6. Specimen preparation method : Wet Preparation Method described in Sec. 10.1, ASTM Standard D4318-17
+7. Weight of specimen prior to testing: 65 grams, wet weight. _(Note: This weight is less than required by the standard)_
 
 **CASAGRANDE TEST RESULTS FOR DETERMINING LIQUID LIMIT**
 
@@ -87,6 +88,12 @@ _Note: A third trial was run because of concerns that the second container was n
 * **Plastic limit: 12**
 * **Plasticity Index: 13**
 
+### Object Diagram
+Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in is shown in the following object diagram:
+
+[![Atterberg Object Diagram](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
+
+The following summarizes the various entities in the diagram:
 
 ### Sensor
 
@@ -98,8 +105,4 @@ _Note: A third trial was run because of concerns that the second container was n
 
 ### Observation and result
 
-
-# Object Diagram
-
-[![Atterberg Object Diagram](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
 
