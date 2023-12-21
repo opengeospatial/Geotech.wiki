@@ -58,7 +58,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Material Descriptions** (items 11, 12, 13 above) Example:
 ```json
     {
-        "@iot.id": 12,
+        "@iot.id": 15,
         "description": "Ohio Department of Transportation Soil and Rock Descriptions",
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
@@ -72,7 +72,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Geologic Units** (item 14) Example:
 ```json
     {
-        "@iot.id": 13,
+        "@iot.id": 16,
         "description": "Ohio Department of Transportation Soil and Bedrock Classification",
         "encodingType": "application/html",
         "metadata": "https://mrdata.usgs.gov/geology/state/fips-unit.php?state=OH",
@@ -87,7 +87,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Hand Penetrometer Tests** (item 20a above) Example
 ```json
     {
-        "@iot.id": 14,
+        "@iot.id": 17,
         "description": "Method is used to evaluate consistency and approximate unconfined compressive strength of soils by means of using a pocket penetrometer.",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/workitem-wk27337",
@@ -101,7 +101,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Particle Size Tests** (item 20b above) Example:
 ```json
     {
-        "@iot.id": 15,
+        "@iot.id": 18,
         "description": "Method used to separate particles into size ranges and to determine quantitatively the mass of particles in each range. These data are combined to determine the particle-size distribution (gradation).",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d6913-04r09e01.html",
@@ -116,7 +116,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **Water Content Tests** (item 20d above) Example:
 ```json
     {
-        "@iot.id": 16,
+        "@iot.id": 19,
         "description": "Method used to determine the water (moisture) content by mass of soil, rock, and similar materials where the reduction in mass by drying is due to loss of water, method A.",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d2216-19.html",
@@ -130,7 +130,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **ODOT Classification** (item 21 above) Example:
 ```json
     {
-        "@iot.id": 17,        
+        "@iot.id": 20,        
         "description": "Ohio Department of Transportation Soil Classification. ODOT utilizes a modified AASHTO classification system based on gradation and plastic index (PI). Percentages are based on: dry weight not volume.",
         "encodingType": "application/pdf",
         "metadata":"https://www.transportation.ohio.gov/working/engineering/geotechnical/manuals/geotechnical-explorations/app/app-a",
@@ -144,7 +144,7 @@ A Sensor instance should be created for each observation procedure in the log:
 * **RQD Tests** (item 22 above) Example:
 ```json
     {
-        "@iot.id": 18,
+        "@iot.id": 21,
         "description": "Method used to determine the rock quality designation (RQD) as a standard parameter in drill core logging of a core sample",
         "encodingType": "application/html",
         "metadata": "https://www.astm.org/d6032_d6032m-17.html",
@@ -523,11 +523,66 @@ BhSampling is used to expose the location of a sampling activity within the bore
 
 * In the example log, a Specimen BhFeatureOfInterest instance is required each time a source sample (eg. SS-1) is prepared for testing (eg. particle size, Atterberg limits, etc.). 
 * A Specimen is assumed to be subsampled from its source sample(s).
-* A Specimen is presumed to constitute the entire spatial extent of its source sample. If, for example, a specimen is extracted from a core sample at a specific location, an additional BhSampling instance would be reuired to identify the specific location of the Specimen.
+* A Specimens dthat constitutes the entire spatial extent of its source sample should link to the same BhSampling entity as its source sample. However, if a specimen is extracted from only a portion of a source core sampl, an additional BhSampling instance would be reuired to identify the specific location of the Specimen within the borehole trajectory.
 * A Specimen BhFeatureOfInterest instance need not be created if the entire source sample is consumed in testing.
 
-### ObservedProperty and DataStream
+### ObservedProperty
+ObservedProperty identifies the properties of the BhFeatureOfInterest that is observed by the Sensor (observing procedure). One ObservedProperty instance should exist for each Observation result type that is obtained. For the example log above the observed properties are:
+Sensor/Observing procedure|Observed Properties (see [Observable Properties](https://github.com/opengeospatial/Geotech/wiki/ObservableProperties))
+---|---
+Visual Soil and Rock Classification|lithology description<br>lithology classification<br>lithology symbol
+Geologic units in Ohio (state in United States)|unit name
+SPT test|see [Approach for SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT)
+Pocket penetrometer|unconfined compressive strength
+Particle size distribution|gravel content<br>coarse sand content<br>fine sand content<br>silt content<br>clay content
+Atterberg limits| see [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)
+Natural water content, Method A|natural water content
+ODOT Soil Classification|lithology classification
+Rock Quality Designation|rqd rock quality designation 
 
+Below are example instances for the observed properties associated with soil and rock classification:
+```json
+    {
+        "@iot.id": 29,
+        "name": "lithology classification",
+        "definition": "https://github.com/opengeospatial/Geotech/wiki/ObservableProperties",
+        "description": "The value that describes the lithology as a controlled term"
+    }
+```
+```json
+    {
+        "@iot.id": 30,
+        "name": "lithology description",
+        "definition": "https://github.com/opengeospatial/Geotech/wiki/ObservableProperties",
+        "description": "Descriptive information about the soil or rock lithology"
+    }
+```
+```json
+    {
+        "@iot.id": 31,
+        "name": "lithology symbol",
+        "definition": "https://github.com/opengeospatial/Geotech/wiki/ObservableProperties",
+        "description": "A string or numeric value that is used to define a graphic pattern"
+    }
+```
+**NOTE:**
 
+* Ideally, the definition property should link to a registry or online dictionary that provides a definition and full context for the observed property.
+
+### Datastream
+The Datastream object serves to link individual observation results to their associated observed properties and observing procedures (Sensors). It also is used to provide additional context to the observation result (such as unit of measure) and to the observed property. One Datastream instance is required for each unique combination of BhTrajectoryThing, Sensor, and ObservedProperty. The following are a few example Datastream instances for the borehole log above:
+* **Datastream for ObservedProperty = "lithology classification" and Sensor = "Visual Soil and Rock Classification"**
+```json
+    {
+        "@iot.id": 29,
+        "description": "Datastream for B-001-0-20 lithology classification",
+        "name": "B-001-0-20 Lithology classification",
+        "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+        "unitOfMeasurement": {},
+        "Sensor": {"@iot.id": 12},
+        "ObservedProperty": {"@iot.id": 29},
+        "Thing": {"@iot.id": 11}
+    }
+```
 
 ### Observation and result
