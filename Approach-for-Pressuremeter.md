@@ -1,6 +1,6 @@
 # What is a Pressuremeter test?
 
-1. **Principle**
+**Principle**
 
 The principle of the test is to carry out an in-situ loading test, using an expandable cylindrical probe wich is place within the ground in a borehole. This probe, made up of three cells, is inflated with water and compressed air, thus exerting strictly uniform pressures on the wall of the borehole.
 
@@ -34,7 +34,7 @@ Please note that the diagram is defined for a range of _p_LM  up to 10 MPa, wich
 
 In conclusion, please keep in memory that the pressuremeter has a relatively wide range of application, from all typs of soils to soft and weathered rocks. However, it couldnot be properly use for the carractérisation of solid rocks.
 
-1. **Equipement**
+**Equipement**
 
 The following is mostly extracted from the norm NF EN ISO 22476-4, which is about the Ménard procedure of the pressurmeter test (the « classical » procedure. Please notice the existence of some variants of this procedure, depending principally of the way to instal the probe whithin the ground. These others spécific procedures are exposed on the norms listed in §XX.
 
@@ -53,7 +53,7 @@ _Following figure :_ _Photography of a pressuremeter set (Extracted from __https
 
 ![](RackMultipart20231221-1-y6ary0_html_1f1ad0591d6b0fb5.jpg)
 
-  1. **Probe description**
+  2. **Probe description**
 
 If expansion is followed by the volume of the measuring cell, the measuring cell shall be inflated by injecting a liquid of low compressibility. Alternatively air can be used to inflate the measuring cell and the expansion followed by displacement transducers.
 
@@ -76,7 +76,7 @@ _Following figure :_ _Diagram of a Ménard pressuremeter (Extracted from_ _NF EN
 - **5c :** lower guard cell
 **6 :** ground **7 :** pressuremeter test pocket **8 :** hollow probe body **9 :** probe rod coupling **10 :** transducers |
 
-  1. **Pressure and volume control unit**
+  3. **Pressure and volume control unit**
 
 The control unit shall include:
 
@@ -100,11 +100,11 @@ The pressurizing device shall allow:
 
 If volumetric measurement is used, a valve between the volumeter and the pressure measuring device shall allow stopping the injection.
 
-  1. **String of rod/connecting lines**
+  4. **String of rod/connecting lines**
 
 Not described here, to have information regarding this subject, please consult the norm.
 
-1. **Test procedure**
+**Test procedure**
 
 The test procedure will not be detailled her, to consult the exact procedure, please consult the associate norm.
 
@@ -114,7 +114,7 @@ A template of loading program is exposed in the following figure, extracted from
 
 ![](RackMultipart20231221-1-y6ary0_html_fb71cf1611cafcd1.png) ![](RackMultipart20231221-1-y6ary0_html_ec95ab645d65962a.png) ![](RackMultipart20231221-1-y6ary0_html_ec95ab645d65962a.png)
 
-1. **Results and interpretation**
+**Results and interpretation**
 
   1. **General**
 
@@ -135,7 +135,7 @@ If in a test, one group of readings is incomplete or missing, the following effe
 
 In the folowing, the methods of determination of the parameters will be synthetised to give a brief overview of the process, and may not be exhaustive. Please consult the norm to have the complete procedure of determination
 
-  1. **Pressuremeter creep pressure p**** f**
+  2. **Pressuremeter creep pressure p**** f**
 
 If there are at least two sets of readings both in the second and in the third group, the creep pressure pf shall be estimated, using the following graphical analysis of the (p, V 60/30) diagram: 2 straight lines shall be drawn on the (p, V 60/30) graph, one involving the data points in the second group, the second one involving the data points in the third group, as illustrated on Figure D.4; the abscissa of the intersection of the 2 straight lines give p f.
 
@@ -143,7 +143,7 @@ _Following figure : Pressuremeter creep pressure determination_ _(Extracted from
 
 ![](RackMultipart20231221-1-y6ary0_html_a59a7a8ec22896ce.png)
 
-  1. **Ménard pressuremeter limit pressure p**** LM**
+  3. **Ménard pressuremeter limit pressure p**** LM**
 
 The Ménard pressuremeter limit pressure is conventionally defined as the pressure leading to the doubling of the initial volume of the pocket.
 
@@ -153,7 +153,7 @@ _Following figure : Ménard pressuremeter limit pressure, with reciprocal fittin
 
 ![](RackMultipart20231221-1-y6ary0_html_fddd83dfbcaaad2c.png)
 
-  1. **Ménard pressuremeter modulus E**** M**
+  4. **Ménard pressuremeter modulus E**** M**
 
 The Ménard pressuremeter modulus is defined as the modulus of the pseudo-elastic part of the curve. The determination of this parameter should be done with great precaution and following the recommandation of the norm, that couldnot be detailled here.
 
@@ -173,7 +173,8 @@ _Following figure : Degradation laws E/EM = f(ε) (ARSCOP, 2017)_
 
 ![](RackMultipart20231221-1-y6ary0_html_9f631a86a223d497.png)
 
-1. **Normalization / Variants**
+
+**Normalization / Variants**
 
 There is differents variants of this kind of geotechnical test, depending mostly on the probe type and on the method to insert this probe within the groude. These variats are described in the folowing norms :
 
