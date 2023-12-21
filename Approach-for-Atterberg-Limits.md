@@ -52,6 +52,42 @@ The applicable US Standard is ASTM  D4943-18 Standard Test Method for Shrinkage 
 
 
 # Exposing Atterberg limits with the FROST Geotech Plugin
+To demonstrate how the final results, original measured values, and interim test information and related metadata are stored and organized within the FROST server, we offer the following example for an Atterberg limits test for liquid limit, plastic limit and plasticity index on a single sample. Relevant data are:
+
+**GENERAL TEST INFORMATION**
+
+1. Test procedure used: ASTM D4318-17, Method A (multipoint method)
+2. Name of sample tested: 1
+3. Sample location: Collected from a depth of 1.5 to 3 ft from borehole B-001-0-20
+4. Device used to collect sample: Geoprobe Interlocking Split-spoon sampler
+5. Length of sample recovered from the hole: 1.08 ft (72% recovery).
+6. Amount of Sample 1 used for Atterberg testing: 65 grams (wet weight).
+
+**LIQUID LIMIT RESULTS**
+* **Liquid limit: 25**
+
+**Casagrande test result used to determine liquid limit**
+
+Increment Number|Blow Count|Water content (%)
+---|---|---
+1|16|35.2
+2|22|28.6
+3|27|23.1
+4|32|17.4
+
+**PLASTIC LIMIT RESULTS**
+* **Plastic limit: 12**
+
+**Trials for determining plastic limit**
+
+Increment/Container Number|Water content (%)
+---|---
+1|11.9
+2|11.7
+3|11.4
+
+* **Plasticity Index: 13**
+
 
 ### Sensor
 
