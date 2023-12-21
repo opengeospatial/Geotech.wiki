@@ -92,6 +92,7 @@ CPT rods being added as a probe is advanced at a project site. Photo courtesy of
 Operator controlling the push rate as a CPT probe is advanced and data is automatically recorded by a data acquisition system. Photo courtesy of Minnesota Department of Transportation.
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/3776ad84-649a-4d81-8eb3-6790bdc32da9)
+
 A medium-sized truck-mounted CPT direct-push rig characterizing soils near an existing culvert. The truck is leveled on a set of jacks and the cone is pushed from a location near the center of gravity of the carrier.  Photo courtesy of Minnesota Department of Transportation.
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/ffea4ac4-a7a6-4d7c-8e7d-4fd4be5f2962)
