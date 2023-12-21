@@ -85,20 +85,20 @@ In addition to the advantages described for data acquisition in the field, the r
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/4113d0e4-9872-47a3-ab21-a1b3d2d0b70d)
 
-CPT rods being added as a probe is advanced at a project site. Photo courtesy of Minnesota Department of Transportation.
+_CPT rods being added as a probe is advanced at a project site. Photo courtesy of Minnesota Department of Transportation._
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/608fde04-630a-4d24-a3e4-7de09d65e4b0)
 
-Operator controlling the push rate as a CPT probe is advanced and data is automatically recorded by a data acquisition system. Photo courtesy of Minnesota Department of Transportation.
+_Operator controlling the push rate as a CPT probe is advanced and data is automatically recorded by a data acquisition system. Photo courtesy of Minnesota Department of Transportation._
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/3776ad84-649a-4d81-8eb3-6790bdc32da9)
 
-A medium-sized truck-mounted CPT direct-push rig characterizing soils near an existing culvert. The truck is leveled on a set of jacks and the cone is pushed from a location near the center of gravity of the carrier.  Photo courtesy of Minnesota Department of Transportation.
+_A medium-sized truck-mounted CPT direct-push rig characterizing soils near an existing culvert. The truck is leveled on a set of jacks and the cone is pushed from a location near the center of gravity of the carrier.  Photo courtesy of Minnesota Department of Transportation._
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/ffea4ac4-a7a6-4d7c-8e7d-4fd4be5f2962)
 
-A typical CPT output plot showing Sleeve Stress, Tip Stress, Friction Ratio, Pore Pressure and a calculated Soil Behavior Type (SBT). 
-Figure courtesy of Minnesota Department of Transportation
+_A typical CPT output plot showing Sleeve Stress, Tip Stress, Friction Ratio, Pore Pressure and a calculated Soil Behavior Type (SBT). _
+_Figure courtesy of Minnesota Department of Transportation_
 
 The applicable US Standard is ASTM D5778-20, Standard Test Method for Electronic Friction Cone and Piezocone Penetration Testing of Soils
 
