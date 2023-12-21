@@ -583,6 +583,8 @@ The Datastream object serves to link individual observation results to their ass
         "ObservedProperty": {"@iot.id": 29},
         "Thing": {"@iot.id": 11}
     }
-```
+```* **Datastream for ObservedProperty = "unconfined compressive stress" and Sensor = "Pocket Penetrometer"**
+```json
+
 
 ### Observation and result
