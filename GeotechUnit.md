@@ -63,6 +63,18 @@ DiscontinuityWaterPresence | Descriptive of estimated waterinflow in   excavatio
 | FrictionAngle | Derived from the Mohr-Coulomb failure criterion and used to describe the friction shear resistance of ground materials, together with the normal effective stress. |
 | K0            | Lateral Earth Pressure Coefficient                                                                                                                                 |
 
+
+# Extra properties 
+
+Property name | Definition
+-- | --
+PwaveVelocity | Value   of S wave (Shear wave (S)) measured through the unit.
+SwaveVelocity | Value   of P wave (pressure or primary elastic body wave (P)) measured through the   unit.
+Resistivity | Electrical   resistivity of a rock or soil (Ohm-m).       https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/Pset_SolidStratumCapacity.htm
+GroundwaterTemperature | Temperature   measured or assumed in the groundwater
+WetBulkDensity | Ratio   of the total mass to the unit total volume (material at its natural moisture   content)
+DryBulkDensity | Ratio   of the mass of solid to the unit total volume (dry material)
+
 # FAQ
 
 ## GitHub issue
