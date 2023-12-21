@@ -187,21 +187,13 @@ _Figure : Degradation laws E/EM = f(ε) (ARSCOP, 2017)_
 
 There is differents variants of this kind of geotechnical test, depending mostly on the probe type and on the method to insert this probe within the groude. These variats are described in the folowing norms :
 
-- NF EN ISO 22476-4, septembre 2021, Index : P 94-521-4, P 94-521-4 :
+- NF EN ISO 22476-4, septembre 2021, Index : P 94-521-4, P 94-521-4 : Geotechnical investigation and testing - Field testing - Part 4 : prebored pressuremeter test by Ménard procedure
 
-**Geotechnical investigation and testing - Field testing - Part 4 : prebored pressuremeter test by Ménard procedure**
+- NF EN ISO 22476-5, French Standard approved and published by AFNOR, 2023-04-12 : Geotechnical investigation and testing - Field testing - Part 5: prebored pressuremeter test
 
-- NF EN ISO 22476-5, French Standard approved and published by AFNOR, 2023-04-12 :
+- NF EN ISO 22476-6, octobre 2019, Index P 94-521-6 , ICS : 93.020 : Geotechnical investigation and testing - Field testing - Part 6 : self boring pressuremeter test**
 
-**Geotechnical investigation and testing - Field testing - Part 5: prebored pressuremeter test**
-
-- NF EN ISO 22476-6, octobre 2019, Index P 94-521-6 , ICS : 93.020 :
-
-**Geotechnical investigation and testing - Field testing - Part 6 : self boring pressuremeter test**
-
-- NF EN ISO 22476-8, janvier 2018, Index : P 94-521-8, ICS : 93.020 :
-
-Geotechnical investigation and testing - Field testing - Part 8 : full displacement pressuremeter test
+- NF EN ISO 22476-8, janvier 2018, Index : P 94-521-8, ICS : 93.020 : Geotechnical investigation and testing - Field testing - Part 8 : full displacement pressuremeter test
 
 
 
