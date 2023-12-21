@@ -15,6 +15,10 @@ A surface or a volume in which the mechanical behaviour and other design-relevan
 
 The GeotechUnit concept distinguish SoilLikeMaterial and IntactRockMaterial. Each having its own characteristics. The tables below list relevant properties for those types of GeotechUnit. Some being interpreted, calculated or derived from measurements.
 
+### Inherited properties from the GeologicUnit concept
+
+See [GeologicUnit](https://github.com/opengeospatial/Geotech/wiki/GeologicUnit)
+
 ### Relevant properties for soil like material
 
 | Property name          | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
