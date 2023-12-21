@@ -595,7 +595,7 @@ The Datastream object serves to link individual observation results to their ass
         "name": "B-001-0-20 Lithology description",
         "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
         "unitOfMeasurement": {},
-        "Sensor": {"@iot.id": 12},
+        "Sensor": {"@iot.id": 15},
         "ObservedProperty": {"@iot.id": 30},
         "Thing": {"@iot.id": 11}
     }
@@ -638,7 +638,7 @@ The Datastream object serves to link individual observation results to their ass
         "name": "B-001-0-20 Soil Classification for Graphic Log",
         "observationType": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
         "unitOfMeasurement": {},
-        "Sensor": {"@iot.id": 20},
+        "Sensor": {"@iot.id": 15},
         "ObservedProperty": {"@iot.id": 29},
         "Thing": {"@iot.id": 11}
     }
@@ -649,7 +649,7 @@ The Datastream object serves to link individual observation results to their ass
 The Observation object holds the result of an ObservedProperty for a BhFeatureOfInterest. Each Observation instance links directly to a BhFeatureOfInterest instance and indirectly to the result's ObservedProperty through the Observation's associated Datastream.
 
 On the example borehole log, every numeric, text or graphic entry below the log's header (with the exception of depth and elevation information) represents the result of an individual Observation instance. Below are a few examples:
-### * Observation for material description at depth interval between 4.5 and 10.5 feet
+* **Observation for material description at depth interval between 4.5 and 10.5 feet**
 ```json
     {
         "@iot.id": 881,
@@ -658,3 +658,14 @@ On the example borehole log, every numeric, text or graphic entry below the log'
         "FeatureOfInterest": {"@iot.id": 300},
         "Datastream": {"@iot.id": 29}
      }
+```
+* **Observation for graphic log symbolization at depth interval between 4.5 and 10.5 feet**
+```
+    {
+        "@iot.id": 882,
+        "phenomenonTime": "2021-01-11T00:00:00-05",
+        "result": "STONE FRAGMENTS WITH SAND, SILT, AND CLAY",
+        "FeatureOfInterest": {"@iot.id": 300},
+        "Datastream": {"@iot.id": 32}
+     }
+```
