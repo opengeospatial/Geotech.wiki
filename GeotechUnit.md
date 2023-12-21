@@ -64,7 +64,7 @@ DiscontinuityWaterPresence | Descriptive of estimated waterinflow in   excavatio
 | K0            | Lateral Earth Pressure Coefficient                                                                                                                                 |
 
 
-# Extra properties 
+### Extra properties 
 
 Property name | Definition
 -- | --
