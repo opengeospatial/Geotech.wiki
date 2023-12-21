@@ -55,22 +55,22 @@ Complete depth-based post-processed output frequently includes corrected measure
 - Resistivity/Conductivity
 - Seismic arrival times (P, S1, S2 waves at intervals)
 - Correlated parameters (by one or more methods)
-- o	Soil Behavior Type (SBT)
-- o	Soil Material Index (Ic)
-- o	Effective Friction Ratio (phi prime)
-- o	Undrained Shear Strength (su)
-- o	Unit weight
-- o	Preconsolidation Stress (sigma prime sub p)
-- o	Yield Stress Ratio (YSR)
-- o	Lateral Stress Coefficient (Ko)
-- o	Constrained Modulus (D’)
-- o	Drained Young’s Modulus (E’)
-- o	Bulk Modulus (K’)
-- o	Subgrade Reaction Modulus (ks)
-- o	Resilient Modulus (ks)
-- o	Small Strain Shear Modulus (Gmax)
-- o	Coefficient of Permeability (k)
-- o	Coefficient of Consolidation (Cv)
+> - Soil Behavior Type (SBT)
+> - Soil Material Index (Ic)
+> - Effective Friction Ratio (phi prime)
+> - Undrained Shear Strength (su)
+> - Unit weight
+> - Preconsolidation Stress (sigma prime sub p)
+> - Yield Stress Ratio (YSR)
+> - Lateral Stress Coefficient (Ko)
+> - Constrained Modulus (D’)
+> - Drained Young’s Modulus (E’)
+> - Bulk Modulus (K’)
+> - Subgrade Reaction Modulus (ks)
+> - Resilient Modulus (ks)
+> - Small Strain Shear Modulus (Gmax)
+> - Coefficient of Permeability (k)
+> - Coefficient of Consolidation (Cv)
 
 Some specialty tests are performed at intervals during a regular CPT advance. Pore water pressure dissipation tests may include the time and a series of pore pressure measurements taken at a specific depth. These time-domain tests are typically conducted at selected depths (rather than at regular intervals) and may take a few minutes to several hours to complete. The test data is typically recoded in a separate CPT data file, at each depth where a test is conducted, with a different data structure, associated with the main data file by test ID.
 
