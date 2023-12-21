@@ -17,10 +17,11 @@ The Sampling, Sampler, SamplingProcedure, PreparationStep and PreparationProcedu
 The many extra self-relations that were added to many entities (RelatedBhCollarThings, RelatedDatastreams, RelatedObservations and RelatedFeatures) have also been improved upon in the WaterQualityIE and will most likely also be added as a standard extension to version 2 of the SensorThings API.
 
 ## GeoSciML
-Needs an update
+The O&M based GeoSciML was last updated to V4.1 in 2017. This standard should be revisited in light of the developments in both O&M (updated to OMS) as well as the use of SensorThings API.
 
 ## Ground Water ML
-???
+While GroundWaterML (OGC WaterML 2: Part 4 - GroundWaterML 2 (GWML2)) was last updated in 2019, this was before the introduction of OMS. Revisiting this standard in order to integrate the new concepts from OMS would be valuable.
+
 ## Geophysics
 
 ## Profiles and 2D sections
@@ -30,8 +31,42 @@ Trial pit, trench walls
 ## 3D subsurface models
 
 ## Semantic transposition
-Approach for providing geometry & number, simple views on STA data
+OMS allows for provision of explicit information on observational or measurement data, providing detailed information on how these observations were created. Such additional measurement metadata is essential in order to determine if a specific dataset is fit for purpose within a specific use case.
+However, the complexity of the underlying data models can make interaction with OMS based systems difficult for inexperienced users, who can easily get lost in the many options. Based on these reflections, we came to the insight that within individual use cases, there are often two very different user groups interacting with OMS data:
+- Thematic experts analyzing the data for usefulness within the UC. These experts require access to the full complexity of the underlying OMS data model to understand if the data being provided is truly fit for purpose.
+- Data analysts or developers utilizing an already vetted dataset no longer need the details provide by the OMS model, for their purposes all they need is a geometry and some numbers, as shown in the example below.
+
+```
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            125.6,
+            10.1
+        ]
+    },
+    "properties": {
+        "O3": {
+            "value": 24.3,
+            "uom": "mg/L"
+        },
+        "NO2": {
+            "value": 16.8,
+            "uom": "ppb"
+        }
+    }
+}
+```
+The challenge in such a transformation pertains to how to transfer the content of the ObservableProperty (name="O3" or name="NO2") to the data structure of the simplified view, as we're transferring information from data content to structure. For this purpose, we've coined the term "Semantic Transposition", defined in [View points on data points: A shared vocabulary for cross-domain conversations on data and metadata](https://doi.org/10.29173/iq1051)
+
+Within the current work on updating SensorThings API to V2.0, integration of Semantic Transposition will be investigated.
 
 ## Simple import options for complex models
+In order to enable simple import to the complex models defined utilizing OMS and STA, once the structure for standard tests has been defined, simplified tools enabling data providers to easily provide their data must be investigated. Simple wizards could be of great help in enabling data provision.
+
+## Tabular options for complex models
+
+Related to the point above on Semantic Transposition, a further approach to simplified interaction with STA endpoints pertains to tabular views.
 
 ## Visualization options for results
