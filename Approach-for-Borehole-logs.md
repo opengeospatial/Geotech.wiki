@@ -347,54 +347,62 @@ BhSamplingProcedure is the process used perform a sampling activity. Both drilli
 * properties:type is defined to distinguish sampling procedures that specifically is designed to collect material samples (Sampling Method) from those that are primarily designed to advance the hole (Drilling Method).        
 
 ### BhFeatureType
-BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), six dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
+BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), five dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
 * **Hole** - feature derives from the hole
 * Core
 * Hole
 * Point
 * Segment
 * Entirety
-* Specimen
 
-With the exception of Specimen, the other feature types are used in combination to provide the appropriate context for the feature. Features Hole points and segments serve as feature types for BhFeaturesOfInterest that are simply locations where observations are made in the hole. Core holes and segments, on the other hand, are feature types for BhFeaturesOfInterest that are material samples collected from the borehole core. Instances for these dedicated types are:
+These feature types are used in combination to provide the appropriate context for the feature. Features that derive from the Hole (thus simply locations where observations are made in-situ), are assigned a feature type of Hole, plus a feature type of either Point, Segment, or Entirety depending on the feature's linear extent. Material samples recovered from the hole (features of interest typically subjected to ex-situ observation), are assigned a type of Core, plus a Point, Segment, or Entirety feature type as with Hole features. Instances for these dedicated types are:
 
-**Core Point**
+**Hole**
+```json
+    {
+        "@iot.id": 1,
+        "definition": "https://ogc.org/Hole",
+        "description": "A Sample from a Borehole-Hole",
+        "name": "Hole"
+    }
+```
+**Core**
+```json
+    {
+        "@iot.id": 2,
+        "definition": "https://ogc.org/Core",
+        "description": "A Sample from a Borehole-Core",
+        "name": "Core"
+    }
+```
+**Point**
 ```json
     {
         "@iot.id": 3,
-        "definition": "https://ogc.org/CorePoint",
+        "definition": "https://ogc.org/Point",
         "description": "A Sample obtained at a Point",
-        "name": "Core Point",
+        "name": "Point"
     }
 ```
-**Core Segment**
+**Segment**
 ```json
     {
         "@iot.id": 4,
-        "definition": "https://ogc.org/CoreSegment",
+        "definition": "https://ogc.org/Segment",
         "description": "A Sample obtained at a Segment",
-        "name": "Core Segment",
+        "name": "Segment"
     }
 ```
-**Hole Segment**
+**Entirety**
 ```json
     {
-        "@iot.id": 7,
-        "definition": "https://ogc.org/HoleSegment",
-        "description": "A segment of a hole where an Observation is made",
-        "name": "Hole Segment",
+        "@iot.id": 5,
+        "definition": "https://ogc.org/Entirety",
+        "description": "A Sample taken from the Entirety",
+        "name": "Entirety"
     }
 ```
-**Hole Point**
-```json
-    {
-        "@iot.id": 8,
-        "definition": "https://ogc.org/HolePoint",
-        "description": "A point in a hole where an Observation is made",
-        "name": "Hole Point",
-    }
-```
-For BhFeaturesOfInterest that are material samples, it is often important to distinguish by type the primary samples from those that are derived from collected samples either by subsampling (Subsample) or aggregation (Amalgamate). In addition, samples subject to laboratory testing are typically extracted from collected samples and prepared in various ways prior to testing. These samples are commonly called  specimens and should be identified as such by a BhFeatureType for our log example:
+For BhFeaturesOfInterest that are material samples, it is often important to distinguish by type the primary samples from those that are derived from collected samples either by subsampling (Subsample) or aggregation (Amalgamate). In addition, for the example borehole log, samples subject to laboratory testing are extracted from source samples and prepared in various ways prior to testing. These samples are commonly called  specimens and should be identified as such by a BhFeatureType:
 
 **Specimen**
 ```json
@@ -405,10 +413,10 @@ For BhFeaturesOfInterest that are material samples, it is often important to dis
         "name": "Specimen",
     }
 ```
-The preparation steps taken to produce a specimen are described in BhPreparationProcedure and BhPreperationStep
+The procedure used to produce a specimen are described in BhPreparationProcedure and BhPreparationStep (see [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits))
 
 **NOTES:**
-* BhFeature type names should come from a controlled list of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for sample types (eg. disturbed, remolded, soil, rock, etc.). Beyond the generic feature types discussed above, this IE has not attempted to harmonize other sample types or develop standard codelists for BhFeatureType names. 
+* BhFeatureType names should come from a controlled list of terms. Different organizations and existing transfer standards (such as AGS and DIGGS) have their own keys and allowable values for sample types (eg. disturbed, remolded, soil, rock, etc.). Beyond the generic feature types discussed above, this IE has not attempted to harmonize other sample types or develop standard codelists for BhFeatureType names. 
                                                                      
 ### BhSampling and BhFeatureOfInterest
 BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log. Below are example instances of BhSampling and BhFeatureOfInterest for selected elements of the example log.
