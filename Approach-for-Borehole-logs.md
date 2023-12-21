@@ -648,7 +648,7 @@ The Datastream object serves to link individual observation results to their ass
 ### Observation
 The Observation object holds the result of an ObservedProperty for a BhFeatureOfInterest. Each Observation instance links directly to a BhFeatureOfInterest instance and indirectly to the result's ObservedProperty through the Observation's associated Datastream.
 
-On the example borehole log, every numeric, text or graphic entry below the log's header (with the exception of depth and elevation information) represents the result of an individual Observation instance. Below are a few examples:
+On the example borehole log, every numeric, text or graphic entry below the log's header (with the exception of depth and elevation information) is the result of an individual Observation instance. Below are a few examples:
 * **Observation for material description at depth interval between 4.5 and 10.5 feet**
 ```json
     {
@@ -669,3 +669,37 @@ On the example borehole log, every numeric, text or graphic entry below the log'
         "Datastream": {"@iot.id": 32}
      }
 ```
+* **Observation for material description (physical property change) at 6 ft depth**
+```
+    {
+        "@iot.id": 883,
+        "phenomenonTime": "2021-01-11T00:00:00-05",
+        "result": "@6.0'; DENSE",
+        "FeatureOfInterest": {"@iot.id": 301},
+        "Datastream": {"@iot.id": 29}
+     }
+```
+* **Observation of uniaxial compressive strength, from hand penetrometer test on sample from 1.5 to 3 ft depth**
+```
+    {
+        "@iot.id": 884,
+        "phenomenonTime": "2021-01-11T00:00:00-05",
+        "result": 1.75,
+        "FeatureOfInterest": {"@iot.id": 303},
+        "Datastream": {"@iot.id": 30}
+     }
+```
+* **Observation of ODOT Soil Classification, from sample collected from 1.5 to 3 ft depth**
+```
+    {
+        "@iot.id": 885,
+        "phenomenonTime": "2021-01-11T00:00:00-05",
+        "result": "A-4a (1)",
+        "FeatureOfInterest": {"@iot.id": 303},
+        "Datastream": {"@iot.id": 31}
+     }
+```
+**NOTE:**
+* The Observation property "phenomenonTime" is required and will default to the server time if the phenomenonTime is not provided when an Observation instance is created. In geotechnics, the time of an observation is often not reported for laboratory tests and many in-situ tests. If the observation time is unknown to the data provider, phenomenonTime must be estimated to circumvent the default behavior. In either case, an estimated or default phenomenonTime for an observation should be identified as such in an additional Observation property.
+* Some kinds of tests, such as SPT and Atterberg limits, produce complex sets of Observation results that require that links be created to group related Observations and Datastreams together in order to distinguish interim or procedural observations from the final reported test results. Examples of these are shown in the detailed discussions for [SPT](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) and [Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-SPT) tests.
+
