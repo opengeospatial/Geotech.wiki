@@ -66,7 +66,9 @@ Within the current work on updating SensorThings API to V2.0, integration of Sem
 In order to enable simple import to the complex models defined utilizing OMS and STA, once the structure for standard tests has been defined, simplified tools enabling data providers to easily provide their data must be investigated. Simple wizards could be of great help in enabling data provision.
 
 ## Tabular options for complex models
-
-Related to the point above on Semantic Transposition, a further approach to simplified interaction with STA endpoints pertains to tabular views.
+Related to the points above on Semantic Transposition and simplified import, a further approach to simplified interaction with STA endpoints pertains to tabular views. This approach can be useful both in provided data as well as accessing data.
+- On data provision, work is ongoing at the European Environment Agency (EEA) on how to enable provision of OMS data via tabular views, especially in cases where most of the observational metadata has default values, as common under reporting obligations (e.g. the UoM and measurement methodology are predefined.
+- On data access, once the observational metadata has been checked by the relevant experts, a simple tabular download format would be valuable for further analysis as well as portrayal.
 
 ## Visualization options for results
+Within this IE, the focus was on utilizing the OMS model as well as the STA implementation for sharing of borehole data. A next step involved implementing various visualization options for better access to the retrieved data.
