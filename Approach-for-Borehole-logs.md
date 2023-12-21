@@ -420,7 +420,7 @@ The procedure used to produce a specimen are described in BhPreparationProcedure
 ### BhSampling and BhFeatureOfInterest
 BhSampling is used to expose the location of a sampling activity within the borehole and therefore must be associated with a borehole trajectory (BhTrajectoryThing). BhSampling is also optionally associated with both a BhSampler and a BhSamplingProcedure and produces one or more BhFeaturesOfInterest. BhFeatureOfInterest is associated with an Observation and can either be a material sample (BhFeatureType of Core, Core Point or Core Segment) or in the case of an in-situ observation, an Observation location (BhFeatureType of Hole, Hole Point or Hole Segment). Many BhSampling and BhFeatureOfInterest instances are required to represent the data in the example borehole log. Below are example instances of BhSampling and BhFeatureOfInterest for selected elements of the example log.
 
-**MATERIAL DESCRIPTIONS FROM 4.5 TO 10 FT DEPTH**
+**MATERIAL DESCRIPTIONS FROM 4.5 TO 10.5 FT DEPTH**
 
 &nbsp;&nbsp;&nbsp;**BhSampling** _(Sampler="ODOT/CAREY", Sampling Procedure = "3.25\" HSA")_
 
@@ -437,14 +437,14 @@ BhSampling is used to expose the location of a sampling activity within the bore
         "BhSamplingProcedure": {"@iot.id": 13}
     } 
 ```
-&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Type="CORE SEGMENT")_
+&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Type="CORE, SEGMENT")_
 ```json
     {
         "@iot.id": 300,
-        "description": "Cuttings observed from 4.5-10 ft",
+        "description": "Cuttings observed from 4.5-10.5 ft",
         "name": "Cuttings 4-10.5 ft",
         "BhSampling": {"@iot.id": 299},
-        "BhFeatureTypes": [{"@iot.id": 4}]
+        "BhFeatureTypes": [{"@iot.id": 2},{"@iot.id": 4}]
     }
 
 ```
@@ -464,14 +464,14 @@ BhSampling is used to expose the location of a sampling activity within the bore
         "BhSamplingProcedure": {"@iot.id": 13}
     } 
 ```
-&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Type="HOLE POINT")_
+&nbsp;&nbsp;**BhFeatureOfInterest** _(Feature Types="HOLE, POINT")_
 ```json
     {
         "@iot.id": 301,
         "description": "Observation location at 6 ft",
         "name": "Location at 6 ft",
         "BhSampling": {"@iot.id": 300},
-        "BhFeatureTypes": [{"@iot.id": 8}]
+        "BhFeatureTypes": [{"@iot.id": 1},{"@iot.id": 3}]
     }
 
 ```
@@ -492,18 +492,18 @@ BhSampling is used to expose the location of a sampling activity within the bore
         "BhSamplingProcedure": {"@iot.id": 13}
     } 
 ```
-&nbsp;&nbsp;**BhFeatureOfInterest #1** _(Feature of interest for SPT observation itself, Feature Type="HOLE SEGMENT")_
+&nbsp;&nbsp;**BhFeatureOfInterest #1** _(Feature of interest for SPT observation itself, Feature Types="HOLE ,SEGMENT")_
 ```json
     {
         "@iot.id": 302,
         "description": "Observation location 1.5 to 3 ft",
         "name": "Location from 1.5-3.0 ft",
         "BhSampling": {"@iot.id": 301},
-        "BhFeatureTypes": [{"@iot.id": 7}]
+        "BhFeatureTypes": [{"@iot.id": 1},{"@iot.id": 4}]
     }
 
 ```
-&nbsp;&nbsp;**BhFeatureOfInterest #2** _(Sample collected from the SPT test, Feature Type="CORE SEGMENT")_
+&nbsp;&nbsp;**BhFeatureOfInterest #2** _(Sample collected from the SPT test, Feature Types="CORE, SEGMENT")_
 ```json
     {
         "@iot.id": 303,
@@ -513,7 +513,7 @@ BhSampling is used to expose the location of a sampling activity within the bore
         "lengthUom": "ftUS",
         "recoveryPercentage": 72,
         "BhSampling": {"@iot.id": 301},
-        "BhFeatureTypes": [{"@iot.id": 4}]
+        "BhFeatureTypes": [{"@iot.id": 2},{"@iot.id": 4}]
     }
 ```
 &nbsp;&nbsp;**BhFeatureOfInterest #3** _(Specimen created for particle size testing, Feature Type="SPECIMEN", Source sample (BhSampledFeature) = "SS-1")_
@@ -523,7 +523,7 @@ BhSampling is used to expose the location of a sampling activity within the bore
         "description": "Particle size specimen 1.5 to 3 ft",
         "name": "Acme 123",
         "BhSampling": {"@iot.id": 301},
-        "BhFeatureTypes": [{"@iot.id": 6}],
+        "BhFeatureTypes": [{"@iot.id": 2},{"@iot.id": 4},{"@iot.id": 6}],
         "BhSampledFeatures": [{"@iot.id": 303}]
     }
 ```
@@ -531,7 +531,7 @@ BhSampling is used to expose the location of a sampling activity within the bore
 
 * In the example log, a Specimen BhFeatureOfInterest instance is required each time a source sample (eg. SS-1) is prepared for testing (eg. particle size, Atterberg limits, etc.). 
 * A Specimen is assumed to be subsampled from its source sample(s).
-* A Specimens dthat constitutes the entire spatial extent of its source sample should link to the same BhSampling entity as its source sample. However, if a specimen is extracted from only a portion of a source core sampl, an additional BhSampling instance would be reuired to identify the specific location of the Specimen within the borehole trajectory.
+* A Specimens that constitute the entire spatial extent of its source sample may link to the same BhSampling entity as its source sample. However, if a specimen is extracted from only a portion of a source core sample, an additional BhSampling instance would be required to identify the specific location of the Specimen within the borehole trajectory.
 * A Specimen BhFeatureOfInterest instance need not be created if the entire source sample is consumed in testing.
 
 ### ObservedProperty
@@ -631,5 +631,10 @@ The Datastream object serves to link individual observation results to their ass
     }
 
 ```
+### Observation
+The Observation object holds the result of an ObservedProperty for a BhFeatureOfInterest. Each Observation instance links directly to a BhFeatureOfInterest instance and indirectly to the result's ObservedProperty through the Observation's associated Datastream.
 
-### Observation and result
+On the example borehole log, every numeric, text or graphic entry below the log's header (with the exception of depth and elevation information) represents the result of an individual Observation instance. Below are a few examples:
+### *Observation for material description at depth interval between 4.5 and 10.5 feet
+```json
+
