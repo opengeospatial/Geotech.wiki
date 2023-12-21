@@ -101,5 +101,5 @@ _Note: A third trial was run because of concerns that the second container was n
 
 # Object Diagram
 
-[![Unbenannt](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
+[![Atterberg Object Diagram](https://github.com/opengeospatial/Geotech/assets/11915304/a4cfd634-b74a-49aa-ab79-bc40c93ebdb4)](https://umltool.ogc.org/index.php?m=7&o=C1470BA2-326E-47ec-8230-08FDB1EF2E32)
 
