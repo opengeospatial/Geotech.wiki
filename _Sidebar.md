@@ -40,6 +40,7 @@
 #### For Geotechnical Modeling
 - [GeotechUnit](GeotechUnit)
 - [DiscreteDiscontinuity](DiscreteDiscontinuity)
+- [Void](Void)
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
