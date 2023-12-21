@@ -53,6 +53,16 @@ DiscontinuityInfilling | The infilling material between discontinuity   surfaces
 DiscontinuityRoughness | The surface condition and the shape of   discontinuities shall be described on the basis of three scales of   observation, respectively, and using the terms given in Table 9 and   illustrated in Figure 2:     a) small scale (several millimetres) — smooth or rough;     b) medium scale (several centimetres) — planar, stepped or   undulating;     c) large scale (several metres) — straight, curved or wavy. (ISO14689)
 DiscontinuityWaterPresence | Descriptive of estimated waterinflow in   excavation, to be used to define Jw(Barton), or RMR groudnwater inflow   rating.
 
+### Properties for rock mass
+
+| Property name | Definition                                                                                                                                                         |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| RQD           | Quotient of the cumulative length of cores with a length greater than 10 cm, by the total length of the core pass with a length greater than or equal to 1m        |
+| RMR           | The rock mass rating (RMR) is a geomechanical classification system for rocks, developed by Z. T. Bieniawski                                                       |
+| GSI           | The Geological Strength Index (GSI): A characterization tool for assessing engineering properties for rock masses.                                                 |
+| FrictionAngle | Derived from the Mohr-Coulomb failure criterion and used to describe the friction shear resistance of ground materials, together with the normal effective stress. |
+| K0            | Lateral Earth Pressure Coefficient                                                                                                                                 |
+
 # FAQ
 
 ## GitHub issue
