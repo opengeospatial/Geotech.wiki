@@ -1,24 +1,22 @@
 # Geometries in OGC
 
-This page is about how geometries are currently handled by OGC standards.
+This page is about how geometries are currently handled by OGC standards. OGC Standards consider two- and three-dimensional (2D and 3D) geometries. All OGC feature (vector) geometries ultimately are based on the OGC Abstract Specification Topic 1 - Spatial Schema (published as [ISO 19107:2019](https://docs.ogc.org/as/17-087r13/17-087r13.html)).
 
-# Simple Features
+# Simple Features (2D)
 
-OGC's oldest and most-implemented Standard, [Simple Features](https://www.ogc.org/standard/sfa/), describes how to define and encode feature (vector) geometries. Simple Features representation is used in all other OGC and similar Standards for feature geometry, including the list below. Simple Features is also the native geometry for geospatial-enabled commercial and open source database systems.
+OGC's oldest and most-implemented Standard, [Simple Features](https://www.ogc.org/standard/sfa/), describes how to define and encode 2D feature geometries. Simple Features representation is used in all other OGC and similar Standards for feature geometry, including the list below. Simple Features is also the native geometry for geospatial-enabled commercial and open source database systems.
 
-# GML
+# GML (2D and 3D)
 
 As written [here](https://www.ogc.org/standard/gml/), the Geography Markup Language (GML) from OGC is 
 
 > an XML grammar for expressing geographical features. GML serves as a modeling language for geographic systems as well as an open interchange format for geographic transactions on the Internet. GML is also an ISO standard ([ISO 19136:2007](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=32554)).
 
-
-# GeoJSON
+# GeoJSON (2D)
 
 Contrary to some belief, GeoJSON is not authored by OGC but by the [IETF](https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force). One current limitation of GeoJSON is the fact that it is only handling one coordinate reference system (CRS): EPSG:4326. Yet the big interest of the internet for JSON based format makes it worth considering.
 
-
-# OGC Features and Geometries JSON
+# OGC Features and Geometries JSON (2D and 3D)
 
 The work-in-progress OGC Features and Geometries JSON is designed to be the successor of GeoJSON. It is designed such that it can be used in a way that is fully backwards-compatible with GeoJSON. It does this by leaving all fields and structures defined by GeoJSON in place, and only defining new functionality in new fields that do not conflict with existing properties.
 
@@ -32,14 +30,13 @@ OGC Features and Geometries JSON will:
 
 The development of FG-JSON happens on: https://github.com/opengeospatial/ogc-feat-geo-json
 
-
-# Geo3DML
+# Geo3DML (3D)
 
 In [Geo3DML: A standard-based exchange format for 3D geological models](https://www.sciencedirect.com/science/article/abs/pii/S0098300417302716), the China Geological Survey studied the topic of 3D space geomodels. They proposed extensions of OGC standards are proposed, especially for geometries.
 
+# Voxels (3D)
 
-# Voxels
-
+Voxels (or volumetric cells) are a 3D gridded representation of a volume, with attributed values. Voxels can be expressed directly as modeled cubes in Standards such as [CityGML](https://www.ogc.org/standard/citygml/) or as datacubes represented by [coverages](https://portal.ogc.org/files/?artifact_id=19820) or in formats such as [HDF5](https://www.ogc.org/standard/HDF5/) or [Zarr](https://portal.ogc.org/files/100727), amongst others.
 
 # The concept of gsml:MappedFeature in GeoSciML
 
