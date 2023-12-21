@@ -7,7 +7,7 @@ Any interuption of the continuity in the rock material with its attendant mechan
 |Data model|Concept name|Definition|
 |-|-|-|
 |[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|DiscreteDiscontinuity|Any interuption of the continuity in the rock material with its attendant mechanical, hydraulic and thermal properties.|
-|OGC GeosciML|Joint|Same as IFC|
+|OGC GeosciML|Joint|Fracture across which there is no displacement at the scale of interest.|
 |DIGGS|DiscontinuityObservation|Descriptions of faults, fractures and joints and their spacing, with attendant mechanical and hydraulic properties.|
 
 # Properties
