@@ -349,7 +349,7 @@ BhSamplingProcedure is the process used perform a sampling activity. Both drilli
 ### BhFeatureType
 BhFeatureType is used to  classify different kinds of BhFeaturesOfInterest. A BhFeatureOfInterest may be associated with any number of BhFeatureTypes. From our previous discussion on [Borehole Sampling](https://github.com/opengeospatial/Geotech/wiki/Borehole-IE-and-Sampling-Boreholes), five dedicated generic feature types are defined for features of interest within a borehole (a BhFeatureOfInterest): 
 * Hole
-* Hole
+* Core
 * Point
 * Segment
 * Entirety
