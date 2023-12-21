@@ -61,13 +61,13 @@ A challenge for this common test is that while the basic data is often relativel
 
 Driller and lab technician comments can be important to interpreting otherwise unusual values, when compared with other in-situ tests or laboratory tests on collected samples conducted in association with the SPT testing. As such, the numeric measurements associated with the SPT test are frequently associated with supplemental text-based notes and comments, which may not be consistent among organizations, drilling staff, or even an individual driller. 
 
-![image](https://github.com/opengeospatial/Geotech/assets/17067226/5fbedcdc-97ce-4d49-b8ea-d35b7788a438)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/ddc7442a-85a5-482c-b356-9c3eaa5236d0)
 
-A drilling rig on a project site. Photo courtesy of Minnesota Department of Transportation.
+_A SPT drill rig on a project site; a work table with a SPT sampler is in the foreground. Photo courtesy of Minnesota Department of Transportation._
 
-![image](https://github.com/opengeospatial/Geotech/assets/17067226/814690f2-2f1c-40a9-9440-13a52e3ddc33)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/4726edfd-34ba-43bc-a504-2170a6401f43)
 
-Drill rods being pulled from the casing in preparation for replacement with a SPT soil sampler (right). Photo courtesy of Minnesota Department of Transportation
+_A SPT sampler rests on a work table, ready to be attached to the drill rods when the drill tooling is removed at the desired sample depth. Photo courtesy of Minnesota Department of Transportation._
 
 The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils.
 
