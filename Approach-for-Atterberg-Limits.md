@@ -52,7 +52,7 @@ The applicable US Standard is ASTM  D4943-18 Standard Test Method for Shrinkage 
 
 
 # Exposing Atterberg limits with the FROST Geotech Plugin
-To demonstrate how the final results, original measured values, and interim test information and related metadata are stored and organized within the FROST server, we offer the following example for an Atterberg limits test for liquid limit, plastic limit and plasticity index on a single sample. Relevant data are:
+To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example Atterberg limits test for a single sample. Relevant data are:
 
 **GENERAL TEST INFORMATION**
 
