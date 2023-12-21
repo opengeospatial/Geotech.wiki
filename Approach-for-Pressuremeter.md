@@ -51,17 +51,20 @@ The pressuremeter shown schematically in §2.2 shall include:
 
 Some means of measuring the depth of the test with appropriate measurement error shall be provided.
 
-_Following figure :_ _Photography of a pressuremeter set (Extracted from __https://www.apageo.com__._
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/a2207cd1-e2a7-4d83-a24c-35be42f59632)
 
-![](RackMultipart20231221-1-y6ary0_html_1f1ad0591d6b0fb5.jpg)
+_Figure :_ _Photography of a pressuremeter set (Extracted from __https://www.apageo.com__._
+
 
   2. **Probe description**
 
 If expansion is followed by the volume of the measuring cell, the measuring cell shall be inflated by injecting a liquid of low compressibility. Alternatively air can be used to inflate the measuring cell and the expansion followed by displacement transducers.
 
-_Following figure :_ _Diagram of a Ménard pressuremeter (Extracted from_ _NF EN ISO 22476-4)._
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/e648c656-75c2-4e13-99c9-dd5d0322fd07)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/14ae181a-af76-4f22-8e9c-3dd85f0f32d9)
 
-![](RackMultipart20231221-1-y6ary0_html_ed919f6e088ccc51.png) ![](RackMultipart20231221-1-y6ary0_html_12f44a510811b013.png)
+_Figures :_ _Diagram of a Ménard pressuremeter (Extracted from_ _NF EN ISO 22476-4)._
+
 
 | **Key :** |
  |
@@ -86,9 +89,10 @@ The control unit shall include:
 - equipment to maintain an appropriate pressure difference between the central measuring cell and the guard cells, if relevant;
 - device which permits, according to the type defined in Table 1, the reading and recording of the parameters to be measured: time, pressure and volume.
 
-_Following ftable :_ _Types of pressuremeter control units (Extracted from_ _NF EN ISO 22476-4)._
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/96a036d6-45a6-424a-b512-9c56ca584d49)
 
-![](RackMultipart20231221-1-y6ary0_html_82047b94c14221b1.png)
+_Table :_ _Types of pressuremeter control units (Extracted from_ _NF EN ISO 22476-4)._
+
 
 The control unit shall control the probe cell expansion and permit the simultaneous reading of liquid and/or gas pressures and injected liquid volume or radius of the measuring cell as a function of time.
 
@@ -114,7 +118,9 @@ However, the principle is to establish a loading programm in at least 8 to 10 st
 
 A template of loading program is exposed in the following figure, extracted from the norm.
 
-![](RackMultipart20231221-1-y6ary0_html_fb71cf1611cafcd1.png) ![](RackMultipart20231221-1-y6ary0_html_ec95ab645d65962a.png) ![](RackMultipart20231221-1-y6ary0_html_ec95ab645d65962a.png)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/919b6bf2-377c-4b96-87fd-792ac45e3d01)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/36d303b2-cfeb-45e9-becb-08812fa162a8)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/582b665f-d78e-473d-823e-66756540245b)
 
 **Results and interpretation**
 
@@ -131,9 +137,9 @@ If in a test, one group of readings is incomplete or missing, the following effe
 - when the pressuremeter curve includes only the second and third groups of readings and with fewer than two data points in the second group, values of E M and p f cannot be obtained;
 - when the pressuremeter curve includes only the first and second groups of readings (i.e. only one or no points in the third group), p LM and p f cannot be obtained.
 
-![](RackMultipart20231221-1-y6ary0_html_353f751b351be0bb.png)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/3e8fcb1d-de26-44a7-b12e-753c4a67a6d9)
 
-![](RackMultipart20231221-1-y6ary0_html_70f0ee3bb64a1798.png)
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/2b0e9f0c-f4a4-4dca-9d45-a01a2122ec60)
 
 In the folowing, the methods of determination of the parameters will be synthetised to give a brief overview of the process, and may not be exhaustive. Please consult the norm to have the complete procedure of determination
 
@@ -141,9 +147,10 @@ In the folowing, the methods of determination of the parameters will be syntheti
 
 If there are at least two sets of readings both in the second and in the third group, the creep pressure pf shall be estimated, using the following graphical analysis of the (p, V 60/30) diagram: 2 straight lines shall be drawn on the (p, V 60/30) graph, one involving the data points in the second group, the second one involving the data points in the third group, as illustrated on Figure D.4; the abscissa of the intersection of the 2 straight lines give p f.
 
-_Following figure : Pressuremeter creep pressure determination_ _(Extracted from_ _NF EN ISO 22476-4)_
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/8daa4b19-1f1d-4527-9f40-ffd49b27152d)
 
-![](RackMultipart20231221-1-y6ary0_html_a59a7a8ec22896ce.png)
+_Figure: Pressuremeter creep pressure determination_ _(Extracted from_ _NF EN ISO 22476-4)_
+
 
   3. **Ménard pressuremeter limit pressure p**** LM**
 
@@ -151,29 +158,29 @@ The Ménard pressuremeter limit pressure is conventionally defined as the pressu
 
 It can be either obtained by direct measurement or determined using extrapolation methods.
 
-_Following figure : Ménard pressuremeter limit pressure, with reciprocal fitting and extrapolation method (Extracted from_ _NF EN ISO 22476-4)_
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/585770da-8e06-4c7d-9391-ae4990918d10)
 
-![](RackMultipart20231221-1-y6ary0_html_fddd83dfbcaaad2c.png)
+_Figure : Ménard pressuremeter limit pressure, with reciprocal fitting and extrapolation method (Extracted from_ _NF EN ISO 22476-4)_
 
   4. **Ménard pressuremeter modulus E**** M**
 
 The Ménard pressuremeter modulus is defined as the modulus of the pseudo-elastic part of the curve. The determination of this parameter should be done with great precaution and following the recommandation of the norm, that couldnot be detailled here.
 
-_Following figure Plot of a corrected pressuremeter curve, creep curve and slopes (Extracted from_ _NF EN ISO 22476-4)_
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/2c077cd4-0ab0-4247-b7d2-fa0c5395eb25)
 
-![](RackMultipart20231221-1-y6ary0_html_9cf278d6d59cccf6.png)
+_Figure Plot of a corrected pressuremeter curve, creep curve and slopes (Extracted from_ _NF EN ISO 22476-4)_
 
 Please note that the The Ménard pressuremeter modulus is not a Young Modulus of the tested soil. This Young Modulus could be calcaulated using the rhéologic coefficent α, defined by Ménard, and depending on the soil type.
 
 In addition, please note that the young modulus of soils depend on the strain level : it should be corrected to be properly use in geotechnical calculation.
 
-_Following figure : Variation of the deformation modulus in function of the strain level (Reiffsteck 2002)_
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/f8cb91ee-eff0-415a-97c9-ec3edf773532)
 
-![](RackMultipart20231221-1-y6ary0_html_6cc10c8373b6d813.png)
+_Figure : Variation of the deformation modulus in function of the strain level (Reiffsteck 2002)_
 
-_Following figure : Degradation laws E/EM = f(ε) (ARSCOP, 2017)_
+![image](https://github.com/opengeospatial/Geotech/assets/17067226/fd2e7f3d-072e-44bd-beb6-b49835dbf49b)
 
-![](RackMultipart20231221-1-y6ary0_html_9f631a86a223d497.png)
+_Figure : Degradation laws E/EM = f(ε) (ARSCOP, 2017)_
 
 
 **Normalization / Variants**
