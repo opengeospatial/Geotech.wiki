@@ -52,10 +52,6 @@ The applicable US Standard is ASTM  D4943-18 Standard Test Method for Shrinkage 
 
 ### Observation and result
 
-Here is a simple footnote[^1]. With some additional text after it.
-
-[^1]: My reference.
-
 
 # Object Diagram
 
