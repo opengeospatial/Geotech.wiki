@@ -2,15 +2,15 @@
 
 **Principle**
 
-The principle of the test is to carry out an in-situ loading test, using an expandable cylindrical probe wich is place within the ground in a borehole. This probe, made up of three cells, is inflated with water and compressed air, thus exerting strictly uniform pressures on the wall of the borehole.
+The principle of the test is to carry out an in-situ loading test, using an expandable cylindrical probe which is placed within the ground in a borehole. This probe, made up of three cells, is inflated with water and compressed air, thus exerting strictly uniform pressures on the wall of the borehole.
 
 The strain of this wall are therefore accompanied by an increase in the volume of the probe which is then read, for each of the pressures, as a function of time. Thus, the pressureometer allows to obtain a relationship between stress (applied pressure) and deformation (variation in the volume of water in the probe, directly linked to the strain of the soil).
 
-Please note that unlike others in-situ test such as the CPT test, the pressuremeter test give a « ponctual information », determinated by the measurement step chosen by the experimentator. This measurement step is itself limited by the size of the probe, and it can be, generally,at least one meter or more.
+Please note that unlike others in-situ test such as the CPT test, the pressuremeter test give a « ponctual information », determinated by the measurement step chosen by the experimentator. This measurement step is itself limited by the size of the probe, and it can be, generally, at least one meter or more.
 
 The purpose and main interest of the pressurmeter test is to mesure, trough the same test quantitative parameters of strength and deformation of the ground tested.
 
-These parameters, calculating after the results of the test, are the following :
+These parameters, calculated after the results of the test, are the following :
 
 - _p_LM : Ménard pressuremeter limit pressure ;
 - _p_f : p pressuremeter creep pressure ;
@@ -34,11 +34,11 @@ Please note that the diagram is defined for a range of _p_LM  up to 10 MPa, wich
 - 5 MPa \<_p_LM \< 8 MPa : Range of values mesurable by a « specific probe », corresponding to the values encountered in most soft and weathered rocks.
 - _p_LM \> 8 MPa : This range of values couldn't be mesaured with the actual equipment, and correspond to a roccky domain
 
-In conclusion, please keep in memory that the pressuremeter has a relatively wide range of application, from all typs of soils to soft and weathered rocks. However, it couldnot be properly use for the carractérisation of solid rocks.
+In conclusion, please keep in mind that the pressuremeter has a relatively wide range of application, from all types of soils to soft and weathered rocks. However, it could not be properly use for the characterisation of solid rocks.
 
 **Equipement**
 
-The following is mostly extracted from the norm NF EN ISO 22476-4, which is about the Ménard procedure of the pressurmeter test (the « classical » procedure. Please notice the existence of some variants of this procedure, depending principally of the way to instal the probe whithin the ground. These others spécific procedures are exposed on the norms listed at the end of this page.
+The following is mostly extracted from the standard NF EN ISO 22476-4, which is about the Ménard procedure of the pressurmeter test (the « classical » procedure). Please notice the existence of some variants of this procedure, depending principally of the way to instal the probe whithin the ground. These others spécific procedures are exposed on the norms listed at the end of this page.
 
   1. **Général description**
 
