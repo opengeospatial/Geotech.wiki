@@ -1,4 +1,4 @@
-# What is an RiskZone?
+# What is a RiskZone?
 
 Discrete spatial objects representing the spatial extent of a combination of the consequences of an event (hazard) and the associated probability/likelihood of its occurrence.
 
