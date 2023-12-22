@@ -31,7 +31,7 @@ Basic measurement output from a SPT test includes:
 
 Basic measurement output from a SPT test includes:
 - Depth of each test location along the extent of the borehole [measured by the operator based on the amount of drilling tooling in the ground and the ground elevation],
-- The increment blow values of the 1st, 2nd, and 3rd increments, in addition to any special notations associated, such as the distance penetrated if less than 6-inches [750 mm]
+- The increment blow values of the 1st, 2nd, and 3rd increments, in addition to any special notations associated, such as the distance penetrated if less than 6-inches [150 mm]
 - Notations if any of the termination criteria are reached other than penetration or if the sampler advances under the weight of rods or hammer.
 - The % recovery of each sample within the SPT sampler
 - Other driller notations such as equipment and tooling, method of keeping the borehole open, depth of the water surface, size of casing, hammer systems used, etc.
