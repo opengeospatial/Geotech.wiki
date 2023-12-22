@@ -1,6 +1,6 @@
 # AGS & DIGGS mapping to STA
 
-This chapter propose to expose how to map AGS and DIGGS data to the OGC SensorThingsAPI data model
+This chapter provides a road map for how to map AGS and DIGGS data to the OGC SensorThingsAPI data model
 
 ## Overview of the AGS format / data organization
 
@@ -15,6 +15,10 @@ The AGS data transfer format adopts a CSV-like format for output. The data struc
 AGSi (for ground models and interpretative/design data) is object model based and the output is JSON. AGSi adopted a concise but very flexible data model. It does not include schema for complex geometry, instead allowing users to adopt existing standards for model geometry.
 
 ## Overview of the DIGGS format / data organization
+
+![DiggsDataModel](https://github.com/opengeospatial/Geotech/assets/26747679/91d6d1de-e483-4e42-a57b-74ef3f488439)
+
+
 
 ## Mapping information
 Mapping from the various AGS and DIGGS formats to the harmonized GeoTech Model are available from Annex XXX
