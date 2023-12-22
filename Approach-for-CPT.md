@@ -46,12 +46,8 @@ Other measured real-time values could include the measured down pressure of the 
 The pore pressure is typically measured immediately behind the tip element at the cone shoulder (the u2 position). Some specialty cones have the pore pressure element at the cone nose tip (the u1 position) or behind the friction sleeve (the u3 position), though these are far less common in non-research [production] applications. The location of the pressure sensor element is usually included in the test metadata. 
 The CPT test measurements are usually post-processed and information about the site location (coordinates and elevation) is often added into the file along with other site information, such as the sounding number, time, weather, rig idendification, etc. 
 Complete depth-based post-processed output frequently includes corrected measurements and calculated parameter values:
-- Time
-- Depth [measured by an up-hole sensor] 
 - Corrected Tip stress
 - Friction Ratio
-- Pore-water pressure
-- X-Y Inclination [measured by a pair of accelerometers]
 - Resistivity/Conductivity
 - Seismic arrival times (P, S1, S2 waves at intervals)
 - Correlated parameters (by one or more methods)
