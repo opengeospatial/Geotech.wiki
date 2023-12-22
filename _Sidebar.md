@@ -88,6 +88,14 @@
 - [A brief introduction to the EPOS TCS GIM](About-EPOS-TCS-GIM)
 - [Extending eposl:Modelview](Extending-eposl-ModelView)
 
+### LandInfra & InfraGML
+- [A brief introduction to LandInfra and InfraGML](About-LandInfra)
+- [Extending LandInfra:Alignment](Extending-LandInfra-Alignment)
+
+### INSPIRE Theme III: Natural Risk Zone
+- [A brief introduction to INSPIRE NZ](About-INSPIRE-NZ)
+- [Extending NZ:HazardArea](Extending-NZ-HazardArea)
+
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
 - [About OGC APIs](OGC-APIs)
