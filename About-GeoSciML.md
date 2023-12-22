@@ -13,7 +13,7 @@ The latest version of the specifications of that joint CGI-IUGS and OGC standard
 - [gsml:ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)
 - [gsml:Fold](Extending-gsml-Fold)
 - [gsml:Contact](Extending-gsml-Contact)
+- [gsml:Joint](Extending-gsml-Joint)
 
 # Which concepts do we propose to add for geotechnics?
 - [gsml:GeotechUnit](Adding-gsml-GeotechUnit)
-- [gsml:DiscreteDiscontinuity](Adding-gsml-DiscreteDiscontinuity)
