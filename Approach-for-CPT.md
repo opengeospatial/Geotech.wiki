@@ -104,16 +104,82 @@ The applicable US Standard is ASTM D5778-20, Standard Test Method for Electronic
 
 
 # Exposing CPT with the FROST Geotech Plugin
+To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single test interval. Relevant data are:
+
+**GENERAL TEST INFORMATION**
+
+1. Test procedure used: ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils
+2. Location: Test run from 1.5 to 3 ft depth in borehole B-001-0-20
+3. Borehole is is 41 ft deep and its collar is located at lat/lon 39.47466/-81.796858, elevation 249.50928 meters (WGS84)
+4. Hammer used: CME Automatic
+5. Hammer Efficiency: 84%
+
+**OBSERVATIONS MADE DURING THE TEST**
+
+Drive Set Number|Blow Count|Penetration (ftUS)
+---|---|---
+1|9|0.5
+2|8|0.5
+3|9|0.5
+
+**FINAL REPORTED RESULTS**
+* **N-Value: 17**
+* **N<sub>1-60</sub>: 24**
+
+_Note: This example focuses only on the in-situ test procedure and its results; it does not provide any information regarding the recording of any material samples that may have been recovered as a result of the test. Use of the FROST plug-in for recording material sample information is discussed in [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)_
+
+### Instance Diagram
+Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in are shown in the following object diagram:
+
+[![SPT Example](https://github.com/opengeospatial/Geotech/assets/11915304/c08a1388-b710-42e4-b039-f18b6e01fe07)](https://umltool.ogc.org/index.php?m=7&o=2BF8B0EC-8F8F-435d-820E-561D6921C4EF)
+
+The following summarizes the various entities in the diagram:
 
 ### Sensor
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test. In this example, the hammer information and hammer efficiency data would be held in the properties object of the Sensor. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
 
-### ObservedProperty and DataStream
+### ObservedProperty
+The ObservedProperty object instances identify the properties that are observed by the SPT test. There are 5 ObservedProperty instances (top of diagram, below Sensor):
+* **2 properties observed that constitute the final reported summary results of the test:** 
 
-### BhCollarThing and BhTrajectory
+* 1. n_value (standard penetration resistance)
+* 2. n1_60 (standard penetration resistance corrected for hammer energy and overburden conditions
+
+* **3 properties observed as the test is being run**
+
+* 3. driveSetIndex (a counter for each set of hammer blows to drive the rod 150 cm)
+* 4. blowCount (number of blows during the drive set (increment)
+* 5. penetration (the distance the sampler travels during the drive set.
+
+As with Sensor, the ObservedProperty instances can be reused for multiple tests.
+
+### DataStream
+All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedProperty objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and the borehole.
+
+5 Datastream instances are needed, one for each ObservedProperty instance. 
+
+### BhCollarThing, BhTrajectoryThing and Location
+The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance, which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance.
+
+More detail about properties of BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
 
 ### BhSampling and BhFeatureOfInterest
+Sampling in the context of an SPT test or any in-situ test is the act of observing properties in a segment of the hole. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of the test run (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
 
-### Observation and result
+BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the borehole (below the BhSampling object instance in the diagram).
+
+## Observation
+The remaining entities on the diagram are Observation instances that provide the results for their associated observed properties. Each Observation instance links to the BhFeatureOfInterest (sampling location) and to the Datastream instance associated with the appropriate ObservedProperty.
+
+This SPT test consists of 11 individual observations. Two of them (results for n_value and n1_60) are reported summary results that derive from the driveSet (blowCount and penetration) results that are observed directly during the test. The links shown in the diagram that relate observations to each other provide the means for distinguishing between the driveSet and summary/derived results.
+
+Each driveSet increment is a set of three observation results. These results are useless independently - for example, the blowCount in a driveSet has no meaning without the associated penetration result for that drivesetIndex, and vice versa. To model the driveSet, the driveSetIntex result is linked to its associated blowCount and penetration results, and the blowCount result is linked to its associated penetration result. These three observations, as a set, contribute to the determination of the final n_value result, and to model that association, the driveSetIndex observations are linked to the n-value observation. In this way, one can traverse from the n_value observation to access those blow count and penetration observations that contributed to the n_value result. 
+
+Finally, the n1_60 observation instance is linked to the n_value observation instance to demonstrate that the n1_60 result relies on n_value.
+
+To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations, as seen in the diagram.
+
+The current STA model does not provide for one-way links where an association role can be assigned. Such capability would be useful in modeling evem more complex geotechnical test results.
 
 
 # Instance diagram
