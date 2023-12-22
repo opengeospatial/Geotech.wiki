@@ -5,23 +5,22 @@ The main idea of the Book A phasis is to collect factual data and express their 
 ## Acts
 
 Geotechnical engineers and team can perform several acts in order to better understand the environment:
-- Observations & Measurements (O&M): https://github.com/opengeospatial/Geotech/wiki/Observation
-- Sampling: https://github.com/opengeospatial/Geotech/wiki/Sampling
+- [Observations](Observation)
+- [Geotech Procedures (codelist)](ObservingProcedure)
+- [Geotech Observable Properties (codelist)](ObservableProperties)
+- [Sampling and Preparation](Sampling-and-Preparation)
 
 ## Proxies
 
 O&M activities are applied on features of interest that act as proxies.
 
-Some proxies can be in-situ, they are called:
-- SpatialSample: https://github.com/opengeospatial/Geotech/wiki/SpatialSample
-
 This includes:
-- Borehole: https://github.com/opengeospatial/Geotech/wiki/Borehole
-- TrialPit: https://github.com/opengeospatial/Geotech/wiki/TrialPit
-- Trench : https://github.com/opengeospatial/Geotech/wiki/Trench
+- [Borehole](Borehole)
+- [TrialPit](TrialPit)
 
 Some proxies can be collected on the field, to be studied elsewhere (eg. in a laboratory), they are called:
-- MaterialSample: https://github.com/opengeospatial/Geotech/wiki/MaterialSample and are obtained from a Sampling activity.
+- [MaterialSample](MaterialSample)
+
 
 Note: A borehole core is considered as a MaterialSample.
 
