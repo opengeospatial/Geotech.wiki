@@ -12,7 +12,7 @@ The scope of the AGS data transfer format is limited to factual ground investiga
 
 The AGS data transfer format adopts a CSV-like format for output. The data structure does not adopt an object model approach as such, but is broadly comparable comprising Groups (--> objects / database tables) and Headings ( --> attributes / table fields) and utilising parent-child relationships between groups. The AGS 'data dictionary' is very comprehensive, covering almost all field and laboratory test data that may be published in a factual ground investigation report. There are about 150 Groups and over 2000 Headings.
 
-AGSi (for ground models and interpretative/design data) is object model based and the output is JSON. AGSi adopted a concise but very flexible data model. It does not include schema for complex geometry, instead allowing users to adopt existing standards for model geometry.
+AGSi (for ground models and interpretative/design data) is object model based and the output is JSON. AGSi adopts a concise but very flexible data model. It does not include schema for complex geometry, instead allowing users to adopt existing standards for model geometry.
 
 ## Overview of the DIGGS format / data organization
 DIGGS is an XML-based schema and associated dictionaries for the storage and transfer of the properties of real-world objects and activities, amd their associations, that occur within the geotechnical and geoenvironmental domains. DIGGS is designed as a GML application schema insofar as all objects within the DIGGS namespace derive from GML abstract types and encoding follows GML’s object-property convention.  Additionally, it incorporates GML 3.3 objects to support linear referencing for linear sampling features like boreholes, and vector linear referencing for 2D and 3D objects. DIGGS also relies on another XML vocabulary, WITSML, developed for the oil industry, for measure types and units symbology which allows for schema validation of unit symbols for measure type properties.
@@ -57,6 +57,10 @@ For field observations/in situ tests:
   - result from the DataStream that has as ObservedProperty: name = AGS Heading, e.g. ISPT_NVAL
 
 Note that BHSampling is used for both insitu and lab test, despite in situ tests not using sampling as such.
+
+For a lab test, the mapping is similar to the above but with the following differences:
+- BHSampling along with BHSampler and BHSamplingProcedure are be used for the sample (SAMP data)
+-  BHFeatureofInterest used for the specimen (defined in lab test results in AGS) but note that it is not currently possible to map the specific from/to depths of the specimen reported by AGS data.
 
 Whilst the above approach is in keeping with the intent of SensorThings, there is a difficulty in practice as a judgement has to be made about whether a field represents test metadata or a test result. Sometimes this is obvious, but quite often it is not and this introduces the risk of an inconsistent in approach between users. This could be addressed by the publication of an official mapping, but it would be an onerous tasks to cover the entire AGS data dictionary as no such thing exists at present. Applications would also need to be able to deal with this programmatically.
 
