@@ -97,7 +97,7 @@ Object instances and the associations required to properly expose the example te
 The following summarizes the various entities in the diagram:
 
 ### Sensor
-The Sensor object serves as the observing procedure in STA. One instance is needed for this example (diggs_geo:AtterbergLimitsTest:Sensor, id=11, top center of diagram), and in this example holds the information about the test procedure used. One Sensor instance is needed for Atterberg limits tests and the test procedure is specified in its sensorType property and fully referenced in its metadata property. As constructed, this Sensor instance can be reused for multiple Atterberg tests.
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (title= diggs_geo:AtterbergLimitsTest:Sensor, top center of diagram), and in this example holds the information about the test procedure used. One Sensor instance is needed for Atterberg limits tests and the test procedure is specified in its sensorType property and fully referenced in its metadata property. As constructed, this Sensor instance can be reused for multiple Atterberg tests.
 
 
 ### ObservedProperty
@@ -118,23 +118,31 @@ The ObservedProperty object instances identify the properties that are observed 
 * 7. manualPlasticLimitTrialNumber (the Increment/Container Njmber column in the above table
 * 8. plWaterContent
 
-_Note: This plWaterContent observed property is not necessary as it duplicates waterContent, but ijs included in this example to better distinguish the water contents determined for liquid limit from those for plastic limit_
+_Note: The plWaterContent observed property is not necessary (aand probably should not be used) as it is identical to waterContent, but is included in this example to better distinguish the water contents determined for liquid limit from those for plastic limit_
 
 As with Sensor, the ObservedProperty instances can be reused for multiple tests.
 
 
 ### DataStream
-All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedPropoety objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and then to the borehole.
+All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedPropoety objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and the borehole.
 
 8 Datastream instances are needed, one for each ObservedProperty instance. 
 
 _Note: if the plWaterContent ObservedProperty were not used, there would still need to be 8 Datastream instances. Two DataStreams would link to the waterContent ObservedProperty instance. One of these DataStreams would link to the liquid limit water content Observation instances, the other to the plastic limit water content Observation instances._
 
-### BhCollarThing and BhTrajectoryThing and Location** 
-The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (name: B-001-0-20 Trajectory, id = 11, left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance (name: B-001-0-20 TrajectoryLocation, id = 11). BhTrajectoryThing is associated with BhCollarThing, which represents the borehole as a whole
+### BhCollarThing, BhTrajectoryThing and Location** 
+The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (title=B-001-0-20 Trajectory:BH_TrajectoryThing, left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance (title=B-001-0-20 Trajectory Location:Location). BhTrajectoryThing must be associated with a BhCollarThing instance (title_B-001-0-20:BH_CollarThing), which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance (title=B-001-0-20 Collar Location:Location).
+
+More about BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
 
 ### BhSampling and BhFeatureOfInterest
+The act of collecting a sample from the borehole for testing is represented by the single BhSampling instance object (title=B-001-0-20 Sampling Interval:BH_Sampling below and to the right of the BhTrajectoryThing instance). BhSampling holds the sample depths (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to fix the linear referenced sample positions to the trajectory geometry. In addition.BhSampling also links to a BhSampler object instance which identifies the type of sampler used in the sampling act (eg. the Geoprobe split-spoon sampler).
 
-### Observation and result
+BhSampling produces a BhFeatureOfInterest object, which represents Sample 1 that is collected from the borehole (title=Sample 1:BH_Foi, below and to the right of the BhSampling instance object). This object holds the sample length and recovery percentage of the sample. That this BhFeatureOfInterest is a physical material sample from the borehole is given by the associated BhFeatureType Core and Segment instances.
 
+As part of the Atterberg limits test procedure, a 65 gram specimen of Sample 1 is prepared using the "Wet method". This is represented by an additional BhFeatureOfInterest object instance (title=Atterberh specimen for Saample 1:BH_Foi) linked to Specimen, Core and Segment feature types. The linked BhPreparationStep object instance holds the specimen weight, and the further linked BhPreparationProcedure object carries the procedure method used to obtain the specimen. All of the Atterberg observations link to the Specimen-type BhFeatureOfInterest.
 
+### Observation
+The remaining entities on the diagram are Observation instances. Each Observation instance links to the BhFeatureOfInterest specimen and the Datastream instance associated with the appropriate ObservedProperty.
+
+Critical to 
