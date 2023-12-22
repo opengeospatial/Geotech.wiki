@@ -16,4 +16,5 @@ Part 6 addresses the Survey, Equipment, Observations and Survey Results Requirem
 Part 7 addresses the Land Division and Condominium Requirements Classes from LandInfra.
 
 # Which existing concepts do we propose to reuse and extend for geotechnics?
-- [LandInfra:Alignment](Extending-LandInfra-Alignment)
+- [InfraGML:Alignment](Extending-LandInfra-Alignment)
+- [InfraGML:Facility and FacilityPart](Reusing-Facility-and-FacilityPart)
