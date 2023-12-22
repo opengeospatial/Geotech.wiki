@@ -46,11 +46,8 @@ Interval   along the alignment/building structure with similar ground conditions
 | CurativeTreatment         | Description of the curative treatment                                                                                       |
 # FAQ
 
-## How to deal with DiscontinuitySets in a GeotechnicalUnit?
-A description of the sets of discontinuities can be described as properties of a GeotechnicalUnit.
-
 ## GitHub issue
-https://github.com/opengeospatial/Geotech/issues/23
+https://github.com/opengeospatial/Geotech/issues/44
 
 
 
