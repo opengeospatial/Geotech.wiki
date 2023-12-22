@@ -1,4 +1,4 @@
-<div align="right">**Open Geospatial Consortium**
+**<div align="right">Open Geospatial Consortium**
 
 Submission Date:   2023-12-22
 
