@@ -225,8 +225,12 @@ As a PressuremeterTest in an in-situ test with ponctual measures (at depth), the
 #### For intepreted or calculated values
 
 In this case, there shall be one Observation and Result per combination of DataStream / FeatureOfInterest.
-For example, if there are 3 DataStreams (the different ObservedProperties) and 10 FeaturesOfInterests (the different depth), then there shall be 30 Observations declared
+For example, if there are 3 DataStreams (the different ObservedProperties) and 10 FeaturesOfInterests (the different depth), then there shall be 30 Observations declared.
 
 #### For raw measurements
 
-The Pressuremeter test imply several measurements of the same parameter at the same depth. Each measurement being associated to a 
+The Pressuremeter test imply several measurements of the same parameter at the same depth. Each measurement being associated to a step.
+In this case, there shall be for each FeatureOfInterest (the different depth) as much Observations as steps.
+For example, if the test imply 10 steps at one depth, then there shall be 10 observations associated to that depth.
+The number of the step shall be declared as a Parameter of the Observation.
+
