@@ -13,9 +13,9 @@ An Alignment is defined as a:
 
 # For which geotech concept do we want to use LandInfra:Alignment?
 
-LandInfra:Alignment is identified to realize the geotech concept called [GeotechTypicalSection](GeotechTypicalSection).
+LandInfra:Alignment is identified to realize the geotech concept called [Alignment](alignment).
 
 
 # Geotechnical properties
 
-Additionnal properties specific to the GeotechTypicalSection includes:
+No additionnal geotechnical properties identified.
