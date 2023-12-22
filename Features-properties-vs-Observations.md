@@ -40,7 +40,6 @@ A basic need for semantized objects is to be able to associate them with informa
 
 In this simplified version of GeoSciML, a direct association between the "ObservedProperty" and the "Result" is provided.
 
-
 **Approach 2: Association of one ObservedProperty to a Measurement, as in GroundWaterML2**
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/4d71b35d-47cb-41e9-90cb-10f1e3381664)
