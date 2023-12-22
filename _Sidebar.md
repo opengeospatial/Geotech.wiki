@@ -39,7 +39,9 @@
 - [GeotechUnit](GeotechUnit)
 - [DiscreteDiscontinuity](DiscreteDiscontinuity)
 - [Void](Void)
+#### For Hazard Modeling
 - [HazardArea](HazardArea)
+- [SurroundingConstruction](SurroundingConstruction)
 
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
