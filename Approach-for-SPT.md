@@ -95,7 +95,7 @@ Drive Set Number|Blow Count|Penetration (ftUS)
 * **N-Value: 17**
 * **N<sub>1-60</sub>: 24**
 
-_Note: This example focuses only on the in-situ test procedure and its results; it does not provide any information regarding the recording of any material samples that may have been recovered as a result of the test. Use of the FROST plug-in to for recording material sample information is discussed in [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)_
+_Note: This example focuses only on the in-situ test procedure and its results; it does not provide any information regarding the recording of any material samples that may have been recovered as a result of the test. Use of the FROST plug-in for recording material sample information is discussed in [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)_
 
 ### Instance Diagram
 Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in are shown in the following object diagram:
