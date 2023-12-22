@@ -22,9 +22,9 @@ Details about the mapping are then provided concept per concept.
 | A          | A location of the borehole core |   [oms:MaterialSample](oms://MaterialSample/)                                                                  | BhFeatureOfInterest (with BhFeatureType = Core & Point)            |
 | A          | EnvironmentalMonitoringFacility | ef:environmentalMonitoringFacility                                 | Sensor                                                             |
 | A          | [Observation](Observation)                     | oms:observation                                                    |                                                                    |
-| A          | Geotech test                    |                                                                    | Sensor                                                             |
-| A          | Serie of observations           |                                                                    | DataStream                                                         |
-| A          | Individual observation          |                                                                    | Observation                                                        |
+| A          | Geotech test                    |  oms:observationCollection                                                                   | Sensor                                                             |
+| A          | Serie of observations           |  oms:observationCollection                                                                   | DataStream                                                         |
+| A          | Individual observation          |  oms:observation                                                                   | Observation                                                        |
 | A          | [Sampling](Sampling)                        | [oms:Sampling](oms://Sampling/)                                    | BhSampling                                                         |
 | A          | TrialPit                        |                                                                    |                                                                    |
 | B          | [Geomodel](Geomodel)                        | epos:ModelView                                                     |                                                                    |
