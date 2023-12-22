@@ -88,7 +88,8 @@
 
 ### LandInfra & InfraGML
 - [A brief introduction to LandInfra and InfraGML](About-LandInfra)
-- [Extending LandInfra:Alignment](Extending-LandInfra-Alignment)
+- [Reusing LandInfra:Alignment](Reusing-LandInfra-Alignment)
+- [Reusing LandInfra:Facility](Reusing-Facility)
 
 ### INSPIRE Theme III: Natural Risk Zone
 - [A brief introduction to INSPIRE NZ](About-INSPIRE-NZ)
