@@ -1,7 +1,5 @@
 **<div align="right">Open Geospatial Consortium**
 
-&nbsp;
-
 Submission Date:   2023-12-22
 
 Approval Date:   YYYY-MM-DD
@@ -19,7 +17,7 @@ Editors: Mickael Beaufils
 &nbsp;
 
 
-# **<div align="center">OGC Geotech Interoperability Experiment Engineering Report**
+**<div align="center">OGC Geotech Interoperability Experiment Engineering Report**
 
 &nbsp;
 
