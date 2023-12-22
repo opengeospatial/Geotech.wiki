@@ -96,7 +96,7 @@
 ### INSPIRE Theme III: Natural Risk Zone
 - [A brief introduction to INSPIRE NZ](About-INSPIRE-NZ)
 - [Extending NZ:HazardArea](Extending-NZ-HazardArea)
-- [Extending NZ:RiskZone](Extending-NZ-HazardArea)
+- [Extending NZ:RiskZone](Extending-NZ-RiskZone)
 
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
