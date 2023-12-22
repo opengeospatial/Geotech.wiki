@@ -1,4 +1,4 @@
-# What are Sampling and Sampling Procedure?
+# What are Sampling and Preparation?
 
 Sampling is an act applying a SamplingProcedure to create or transform one or more MaterialSamples (https://github.com/opengeospatial/Geotech/wiki/MaterialSample).
 
