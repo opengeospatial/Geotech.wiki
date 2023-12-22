@@ -35,7 +35,8 @@ Suggested additions, changes and comments on this document are welcome and encou
 
 # Geotech Interoperability Experiment
 
-<!--->
+<!---
+
 # Welcome to the Geotech IE wiki!
 
 This wiki provides an overview of the vision that is built in this Interoperability Experiment.
@@ -45,6 +46,7 @@ This wiki provides an overview of the vision that is built in this Interoperabil
 Most pages of this wiki are associated to a GitHub issue that you can use for providing feedback.
 
 For more information about the initiative, please see : https://www.ogc.org/projects/initiatives/geotechie
+
 --->
 
 ## Introduction
