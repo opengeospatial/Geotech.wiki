@@ -214,11 +214,11 @@ BhCollarThing and BhTrajectory shall be used to respectively describe the Boreho
 ### BhSampling and BhFeatureOfInterest
 
 BhSampling enable to declare each depth at which a test has been performed.
-For example, if a test has been performed from the Depth 1m to the Depth 10m every 1m, then there shall be BhSampling for the Depth = 1m, 2m, ..., 9m, 10m.
+For example, if a test has been performed from the Depth 1m to the Depth 10m every 1m, then there shall be BhSamplings for the Depths = 1m, 2m, ..., 9m, 10m.
 
 One BhFeatureOfInterest shall then be declared per Sampling.
 
-As a PressuremeterTest in an in-situ test with ponctual measures (at depth), the BhFeatureTypes that shall be declared are : Hole & Point
+As a PressuremeterTest is an in-situ test with ponctual measures (at depth), the BhFeatureTypes that shall be declared are : Hole & Point
 
 ### Observation and result
 
