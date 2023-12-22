@@ -1,12 +1,15 @@
 # Plans for Future Work
 "Paths are made by walking" - Franz Kafka
 
-## Endorsement of the proposed extensions by the differents SWGs
+## GeoSciML Update
+The O&M based GeoSciML was last updated to V4.1 in 2017. This standard should be revisited in light of the developments in both O&M (updated to OMS) as well as the use of SensorThings API.
+
+## GroundWaterML2 Update
+While GroundWaterML (OGC WaterML 2: Part 4 - GroundWaterML 2 (GWML2)) was last updated in 2019, this was before the introduction of OMS. Revisiting this standard in order to integrate the new concepts from OMS would be valuable.
 
 ## JSON-LD Context for properties
 
 Adding JSON-LD features to the SensorThings API has been a feature request for a long time, but making the entire API compatible with JSON-LD is not likely to happen very soon. A possible intermediate approach may be to add a JSON-LD context to the properties of each entity type. This won't make the entire response JSON-LD compatible, but may help with interpreting the free-form properties objects available in the SensorThings API.
-
 
 ## Thing vs. FeatureOfInterest
 
@@ -16,19 +19,11 @@ The Sampling, Sampler, SamplingProcedure, PreparationStep and PreparationProcedu
 
 The many extra self-relations that were added to many entities (RelatedBhCollarThings, RelatedDatastreams, RelatedObservations and RelatedFeatures) have also been improved upon in the WaterQualityIE and will most likely also be added as a standard extension to version 2 of the SensorThings API.
 
-## GeoSciML
-The O&M based GeoSciML was last updated to V4.1 in 2017. This standard should be revisited in light of the developments in both O&M (updated to OMS) as well as the use of SensorThings API.
+## Geophysics, Profiles and 2D sections, 3D subsurface models
 
-## Ground Water ML
-While GroundWaterML (OGC WaterML 2: Part 4 - GroundWaterML 2 (GWML2)) was last updated in 2019, this was before the introduction of OMS. Revisiting this standard in order to integrate the new concepts from OMS would be valuable.
-
-## Geophysics
-
-## Profiles and 2D sections
-
-Trial pit, trench walls
-
-## 3D subsurface models
+This work was mainly semantic focused with the principal intention to harmonize geotech concepts.
+A next focus should be made on the provision of geometry, including notably the capacity to share and query cross sections and 3D models.
+This topic, as well as Geophysics are in discussion as possible new activities of the OGC GeoScienceDWG.
 
 ## Semantic transposition
 OMS allows for provision of explicit information on observational or measurement data, providing detailed information on how these observations were created. Such additional measurement metadata is essential in order to determine if a specific dataset is fit for purpose within a specific use case.
