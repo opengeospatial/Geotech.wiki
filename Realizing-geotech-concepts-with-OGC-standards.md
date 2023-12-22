@@ -1,15 +1,35 @@
 # General mapping
 
-This table propose an overview of how the geotech concepts are proposed to be realized with existing ISO and OGC standards.
+This table propose an overview of how the geotech concepts are proposed to be realized with existing ISO and OGC standards (with a blue border) but also IFC (with a red border).
 
 Details about the mapping are then provided concept per concept.
 
-## For Geological Modeling realization
+
+### Model Typology
+
+![Models](https://github.com/opengeospatial/Geotech/assets/17067226/c1ab282b-f13a-44ab-a1f3-56b8a13ab3b1)
+
+
+### For Geological Modeling realization
 
 ![Geological Model realization](https://github.com/opengeospatial/Geotech/assets/17067226/4ad2ae5d-42ae-4a06-830a-633cb96dbd4c)
 
-# For Hydrogeological Modeling
+### For Hydrogeological Modeling
 
+![Hydrogeological Model](https://github.com/opengeospatial/Geotech/assets/17067226/a43d6187-a962-4db1-971b-a4eef446e9f5)
+
+### For Geotechnical Modeling
+
+![Geotechnical Model](https://github.com/opengeospatial/Geotech/assets/17067226/779a978d-1f5d-4736-8b48-19623e4f5825)
+
+### For Hazard and Surrounding Construction Modeling
+
+![Hazard and Surrounding Construction Model](https://github.com/opengeospatial/Geotech/assets/17067226/d05ac31e-0edf-431e-837d-78cb00a0bdea)
+
+
+### For Book C
+
+![Book C](https://github.com/opengeospatial/Geotech/assets/17067226/b71fd152-8279-489c-8adb-6afea2ea478e)
 
 
 # Mapping table summary
