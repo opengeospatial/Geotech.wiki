@@ -1,6 +1,6 @@
 # What are Surrounding Construction?
 
-Any other construction that may be impacted by the construction.
+Any other construction that may be impacted by the construction of the building or infrastructure.
 
 # Realizations
 
