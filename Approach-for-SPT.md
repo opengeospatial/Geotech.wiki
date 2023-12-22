@@ -117,8 +117,8 @@ The ObservedProperty object instances identify the properties that are observed 
 * **3 properties observed as the test is being run**
 
 * 3. driveSetIndex (a counter for each set of hammer blows to drive the rod 150 cm)
-* 5. blowCount (number of blows during the drive set (increment)
-* 6. penetration (the distance the sampler travels during the drive set.
+* 4. blowCount (number of blows during the drive set (increment)
+* 5. penetration (the distance the sampler travels during the drive set.
 
 As with Sensor, the ObservedProperty instances can be reused for multiple tests.
 
