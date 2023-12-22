@@ -4,10 +4,6 @@ The INSPIRE Directive aims to create a European Union Spatial Data Infrastructur
 
 INSPIRE is based on the infrastructures for spatial information established and operated by the Member States of the European Union. The Directive addresses 34 spatial data themes needed for environmental applications.
 
-# INSPIRE Data Model
-
-
-
 # INSPIRE Theme III: Natural Risk Zone
 
 The approach taken to model Natural Risk Zones is generic in its treatment of each of hazard, exposure, vulnerability and risk, but five use cases have been created to demonstrate the fit of the model with specific examples for different types of hazard:
@@ -16,3 +12,7 @@ The approach taken to model Natural Risk Zones is generic in its treatment of ea
 - Landslides (hazard mapping, vulnerability assessment and risk assessment)
 - Forest fires (danger, vulnerability and risk mapping)
 - Earthquake insurance
+
+# Which existing concepts do we propose to reuse and extend for geotechnics?
+- [NZ:HazardArea](Extending-NZ-HazardArea)
+- [NZ:RiskZone](Extending-NZ-RiskZone)
