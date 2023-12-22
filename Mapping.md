@@ -52,12 +52,15 @@ For field observations/in situ tests:
 - Depth (e.g. to test) = 
   - BHSampling: from/to, and
   - BHFeatureOf Interest
-- Other data = Observation:
+- fields providing metadata about the test or observation = Sensor: properties comprising a JSON object that uses the AGS Headings as keys
+- other data, i.e. results = Observation:
   - result from the DataStream that has as ObservedProperty: name = AGS Heading, e.g. ISPT_NVAL
 
 Note that BHSampling is used for both insitu and lab test, despite in situ tests not using sampling as such.
 
-There is an alternative approach where some of the data that provides information or metadata about the test or observation is mapped to Sensor:properties, to form a JSON object that uses the AGS Headings as keys. However, whilst this is technically more in keeping with the intent of SensorThings, in practice it will be difficult to achieve as a judgement will have to be made about what data goes where. For some data the destination may be obvious, but there is data where this is ambiguous and different users or applications may adopt different approaches. Furthermore, this spilt cannot be determined at present without considering a mapping for each and every AGS group. It may also cause difficulties when interrogating the data if data is not found in the expected place.
+Whilst the above approach is in keeping with the intent of SensorThings, there is a difficulty in practice as a judgement has to be made about whether a field represents test metadata or a test result. Sometimes this is obvious, but quite often it is not and this introduces the risk of an inconsistent in approach between users. This could be addressed by the publication of an official mapping, but it would be an onerous tasks to cover the entire AGS data dictionary as no such thing exists at present. Applications would also need to be able to deal with this programmatically.
+
+An alternative approach would be to map all metadata as results, i.e. everything is treated as an Observation. This would make implementation easier, for both loading and querying data. However, it is not true to the intent of the SensorThings model.
 
 *Show how lab test is different (reconcile sample and specimen
 
