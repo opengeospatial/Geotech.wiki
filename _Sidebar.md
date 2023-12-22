@@ -18,7 +18,7 @@
 - [Geotech Procedures (codelist)](ObservingProcedure)
 - [Geotech Observable Properties (codelist)](ObservableProperties)
 
-#### For the activity of sampling
+#### For the activity of sampling and preparation
 - [MaterialSample](MaterialSample)
 - [Sampling and Preparation](Sampling-and-Preparation)
 
