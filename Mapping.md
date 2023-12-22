@@ -56,21 +56,19 @@ For field observations/in situ tests:
 - other data, i.e. results = Observation:
   - result from the DataStream that has as ObservedProperty: name = AGS Heading, e.g. ISPT_NVAL
 
+Geology information (GEOL, DETL) and borehole field observations (e.g. PTIM, CHIS) also adopt this general approach.
+
 Note that BHSampling is used for both insitu and lab test, despite in situ tests not using sampling as such.
 
 For a lab test, the mapping is similar to the above but with the following differences:
 - BHSampling along with BHSampler and BHSamplingProcedure are be used for the sample (SAMP data)
 -  BHFeatureofInterest used for the specimen (defined in lab test results in AGS) but note that it is not currently possible to map the specific from/to depths of the specimen reported by AGS data.
 
-Whilst the above approach is in keeping with the intent of SensorThings, there is a difficulty in practice as a judgement has to be made about whether a field represents test metadata or a test result. Sometimes this is obvious, but quite often it is not and this introduces the risk of an inconsistent in approach between users. This could be addressed by the publication of an official mapping, but it would be an onerous tasks to cover the entire AGS data dictionary as no such thing exists at present. Applications would also need to be able to deal with this programmatically.
+Where there is a set of 'child' readings within a 'parent' result, e.g. compaction test points (CMPT) within a compaction test (CMPG) then the results for each point are provided as sets of RelatedObservations where the first Observation would logically be the test/point number.
+
+The approach described here is in keeping with the intent of SensorThings. However, there is a difficulty in practice as a judgement has to be made about whether a field represents test metadata or a test result. Sometimes this is obvious, but quite often it is not and this introduces the risk of an inconsistent in approach between users. This could be addressed by the publication of an official mapping, but it would be an onerous tasks to cover the entire AGS data dictionary as no such thing exists at present. Applications would also need to be able to deal with this programmatically.
 
 An alternative approach would be to map all metadata as results, i.e. everything is treated as an Observation. This would make implementation easier, for both loading and querying data. However, it is not true to the intent of the SensorThings model.
-
-*Show how lab test is different (reconcile sample and specimen
-
-*Also to consider test with 2 levels of data, e.g. compaction test - how can we best describe this?*
-
-*may also need to mention GEOL?
 
 ### Mapping from DIGGS data
 
