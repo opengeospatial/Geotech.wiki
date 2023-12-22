@@ -73,19 +73,89 @@ The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for St
 
 
 # Exposing SPT with the FROST Geotech Plugin
+To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single interval. Relevant data are:
 
-### Sensor
+**GENERAL TEST INFORMATION**
 
-### ObservedProperty and DataStream
+1. Test procedure used: ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils
+2. Location: Test run from 1.5 to 3 ft depth in borehole B-001-0-20
+3. Borehole is is 41 ft deep and its collar is located at lat/lon 39.47466/-81.796858, elevation 249.50928 meters (WGS84)
+4. Hammer used: CME Automatic
+5. Hammer Efficiency: 84%
 
-### BhCollarThing and BhTrajectory
+**Observations made during the test**
 
-### BhSampling and BhFeatureOfInterest
+Drive Set Number|Blow Count|Penetration (ftUS)
+---|---|---
+1|9|0.5
+2|8|0.5
+3|9|0.5
 
-### Observation and result
+**FINAL REPORTED RESULTS**
+* **N-Value: 17**
+* **N<sub>1-60</sub>: 24**
 
+_Note: This example focuses only on the in-situ test procedure and its results; it does not provide any information regarding the recording of any material samples that may have been recovered as a result of the test. Use of the FROST plug-in to for recording material sample information is discussed in [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)_
 
-# Instance diagram
+### Instance Diagram
+Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in are shown in the following object diagram:
 
 [![SPT Example](https://github.com/opengeospatial/Geotech/assets/11915304/c08a1388-b710-42e4-b039-f18b6e01fe07)](https://umltool.ogc.org/index.php?m=7&o=2BF8B0EC-8F8F-435d-820E-561D6921C4EF)
 
+The following summarizes the various entities in the diagram:
+
+### Sensor
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, and equipment used. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
+
+### ObservedProperty
+The ObservedProperty object instances identify the properties that are observed by the SPT test. There are 5 ObservedProperty instances (top of diagram, below Sensor):
+* **2 properties observed that constitute the final reported summary results of the test:** 
+
+* 1. n-value (standard penetration resistance)
+* 2. n1-60 (standard penetration resistance corrected for hammer energy and overburden conditions
+
+* **3 properties observed as the test is being run                   **
+
+* 3. driveSetIndex (a counter for each set of hammer blows to drive the rod 150 cm)
+* 5. blowCount (number of blows during the drive set (increment)
+* 6. penetration (the distance the sampler travels during the drive set.
+
+* **2 properties* observed for the plastic limit measurements:**
+* 7. manualPlasticLimitTrialNumber (the Increment/Container Number column in the above table)
+* 8. plWaterContent
+
+As with Sensor, the ObservedProperty instances can be reused for multiple tests.
+
+### DataStream
+All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedProperty objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and the borehole.
+
+5 Datastream instances are needed, one for each ObservedProperty instance. 
+
+_Note: if the plWaterContent ObservedProperty were not used, there would still need to be 8 Datastream instances. Two DataStreams would link to the waterContent ObservedProperty instance. One of these DataStreams would link to the liquid limit water content Observation instances, the other to the plastic limit water content Observation instances._
+
+### BhCollarThing, BhTrajectoryThing and Location
+The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance , which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance.
+
+More detail about properties of BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
+
+### BhSampling and BhFeatureOfInterest
+Sampling in the context of an SPT test or any in-situ test is the act of accessing a segment of the hole where the observations are being made. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of the test run (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
+
+BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the borehole (below the BhSampling object instance).
+
+## Observation
+The remaining entities on the diagram are Observation instances that provide the results for their associated observed properties. Each Observation instance links to the BhFeatureOfInterest (sampling location) and to the Datastream instance associated with the appropriate ObservedProperty.
+
+This SPT test consists of 18 individual observations but only three of them (results for liquid limit, plastic limit and plasticity index) are the primary reportable results. The other observations are interim observations, made as part of the test procedure, that result in the determination of the primary results. The links shown in the diagram relating observations to each other provide the means for distinguishing among the various types of observations.
+
+Starting with the Observation instances associated with the Casagrande liquid limit measurements, each test increment is a set of three observation results. These results are useless independently - for example, the blow count in a Casagrande trial has no meaning without the associated water content observation, and vice versa. To model the observation set, the increment result is linked to its associated blow count and water content results, and the blow count result is linked to its associated water content result. These three observations, as a set contribute to the determination of the final liquid limit result, and to  model that association, the increment observations are linked to the liquid limit observation. In this way, one can traverse from the liquid limit observation to access only those blow count and water content observations that contributed to the liquid limit result. 
+
+A similar link structure is also made for the interim water content observations that contribute to the plastic limit result.
+
+Finally, the plasticity index observation instance is linked to both the liquid limit and plastic limit observation instances to demonstrate that plasticity index relies on those values for its results.
+
+Note that the liquid limit oand plastic limit observation instances are correctly not linked to show that those results are derived independently from each other.
+
+To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations as seen in the diagram.
+
+The current STA model does not provide for one-way links where an association role can be assigned. Such capability would be useful in modeling evem more complex geotechnical test results.
