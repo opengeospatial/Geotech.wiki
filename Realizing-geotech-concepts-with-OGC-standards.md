@@ -4,8 +4,15 @@ This table propose an overview of how the geotech concepts are proposed to be re
 
 Details about the mapping are then provided concept per concept.
 
+## For Geological Modeling realization
 
-# Realization schema
+![Geological Model realization](https://github.com/opengeospatial/Geotech/assets/17067226/4ad2ae5d-42ae-4a06-830a-633cb96dbd4c)
+
+# For Hydrogeological Modeling
+
+
+
+# Mapping table summary
 
 | AFTES Book | Geotech concept                     | OGC + EPOS + INSPIRE                                               | With OGC SensorThingsAPI                                           |
 | ---------- | ------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
@@ -42,3 +49,4 @@ Details about the mapping are then provided concept per concept.
 | C          | [GeotechSynthesisModel](GeotechSynthesisModel)           | gtml2:GeotechSynthesisModel                                        | BhFeatureOfInterest                                                |
 | C          | [GeotechTypicalSection](GeotechTypicalSection)               | gtml2:GeotechTypicalSection                                        | BhFeatureOfInterest                                                |
 | C          | [RiskZone](RiskZone)                        | nz:RiskZone                                                        | BhFeatureOfInterest                                                |
+
