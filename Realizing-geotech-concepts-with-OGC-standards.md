@@ -26,7 +26,6 @@ Details about the mapping are then provided concept per concept.
 | A          | Serie of observations           |  oms:observationCollection                                                                   | DataStream                                                         |
 | A          | Individual observation          |  oms:observation                                                                   | Observation                                                        |
 | A          | [Sampling](Sampling)                        | [oms:Sampling](oms://Sampling/)                                    | BhSampling                                                         |
-| A          | TrialPit                        |                                                                    |                                                                    |
 | B          | [Geomodel](Geomodel)                        | epos:ModelView                                                     |                                                                    |
 | B          | [Geologic Unit](GeologicUnit)                   | gsml:GeologicUnit (with GeologicUnitType = LithoStratigraphicUnit) | BhFeatureOfInterest                                                |
 | B          | [Contact](Contact)                         | gsml:Contact                                                       | BhFeatureOfInterest                                                |
