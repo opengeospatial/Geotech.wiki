@@ -7,7 +7,7 @@ Interval   along the alignment/building structure with similar ground conditions
 |Data model|Concept name|Definition|
 |-|-|-|
 |[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|GeotechTypicalSection|Interval   along the alignment/building structure with similar ground conditions, as   part of the GeotechSynthesis model that represents the connection between the   ground model and the building. Includes key-properties like expected   distribution of ground types (reference to GeotechUnits) and   baseline-definition of expected ground conditions and potential hazards, and   may also include key-information on design like excavation measures,   distribution of support types etc.|
-|OGC LandInfra|GeotechTypicalSection (as a type of Alignment)|Same as IFC|
+|OGC LandInfra|Observation|Same as IFC|
 
 # Properties
 
