@@ -71,7 +71,6 @@ _A SPT sampler rests on a work table, ready to be attached to the drill rods whe
 
 The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils.
 
-
 # Exposing SPT with the FROST Geotech Plugin
 To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single test interval. Relevant data are:
 
