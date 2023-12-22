@@ -8,7 +8,7 @@ An Alignment shall be continuous, non-branching, and non-overlapping. If it is a
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|OGC LandInfra|PositioningElement which provides a Linear Referencing System for locating PhysicalElements. An Alignment shall be continuous, non-branching, and non-overlapping. If it is a Project Alignment, it is for a single alternative, as specified by its owning ProjectPart.|
+|OGC LandInfra|Alignment|PositioningElement which provides a Linear Referencing System for locating PhysicalElements. An Alignment shall be continuous, non-branching, and non-overlapping. If it is a Project Alignment, it is for a single alternative, as specified by its owning ProjectPart.|
 |IFC 4.4+|Alignment|Same as OGC LandInfra|
 
 # Specializations (Types of Voids)
