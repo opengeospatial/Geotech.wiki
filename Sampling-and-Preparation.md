@@ -4,13 +4,18 @@ Sampling is an act applying a SamplingProcedure to create or transform one or mo
 
 Sampling Procedure is a description of steps performed by a Sampler in order to extract a Sample from its sampledFeature in the frame of a Sampling.
 
+Preparation Procedure is the description of preparation steps performed on a [Sample](MaterialSample).
+
 # Realizations
 
 |Data model|Concept name|Definition|
 |-|-|-|
 |OGC OMS|Sampling|Sampling is an act applying a SamplingProcedure to create or transform one or more Sample(s).|
+|OGC OMS|SamplingProcedure|Sampling Procedure is a description of steps performed by a Sampler in order to extract a Sample from its sampledFeature in the frame of a Sampling.|
+|OGC OMS|PreparationProcedure|Sampling is an act applying a SamplingProcedure to create or transform one or more Sample(s).|
 |AGS|SAMP|SAMP includes information for both the sample and the sampling activity|
 |DIGGS|SamplingActivity|The action taken to obtain or produce material samples even if the activity fails to produce a sample (eg. a core run that produces no recovery). The activity type must be specified, and indicates if the produced sample(s) are a result of collection at a sampling feature, sub-sampling, aggregation of two or more samples, or a sample created as a test or blank sample. All samples must refer to a SamplingActivity feature. SamplingActivity is restricted to the collection or creation of a new material sample, or a subsampling or aggregation of existing collected or created samples. The activity of transforming a material sample into a specimen that is being tested is described in the preparationProcedure property of a specimen object that derives from an existing material sample.|
+|DIGGS|AbstractSpecimen|AbstractSpecimen serves as the head of a substitution group for specimen specializations based on state or type: eg. soil, liquid, gas, rock. A specimen derives from one or more samples, is created as part of a test procedure, and exists only in the context of the test procedure that creates it.|
 
 
 # Properties
