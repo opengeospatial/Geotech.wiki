@@ -1,3 +1,41 @@
+**<div align="right">Open Geospatial Consortium**
+
+Submission Date:   2023-12-22
+
+Approval Date:   YYYY-MM-DD
+
+Publication Date:   YYYY-MM-DD 
+
+External identifier of this OGC® document: http://www.opengis.net/doc/per/XXX
+
+Internal reference number of this OGC® document: YY-XXX
+
+Category: OGC® Engineering Report
+
+Editors: Mickael Beaufils
+
+
+**<div align="center">OGC Geotech Interoperability Experiment Engineering Report**
+
+
+**Copyright notice**
+
+Copyright © 2023 Open Geospatial Consortium
+To obtain additional rights of use, visit http://www.opengeospatial.org/legal/.
+
+**Warning**
+
+<div align="left">This document is not an OGC Standard. This document presents a discussion of technology issues considered in an initiative of the OGC Innovation Program. This document does not represent an official position of the OGC. It is subject to change without notice and may not be referred to as an OGC Standard. However, the discussions in this document could very well lead to the definition of an OGC Standard.
+
+**LICENSE AGREEMENT**
+
+Use of this document is subject to the license agreement at https://www.ogc.org/license
+
+Suggested additions, changes and comments on this document are welcome and encouraged. Such suggestions may be submitted using the online change request form on OGC web site: http://ogc.standardstracker.org/
+
+# Geotech Interoperability Experiment
+
+<!--->
 # Welcome to the Geotech IE wiki!
 
 This wiki provides an overview of the vision that is built in this Interoperability Experiment.
@@ -7,6 +45,7 @@ This wiki provides an overview of the vision that is built in this Interoperabil
 Most pages of this wiki are associated to a GitHub issue that you can use for providing feedback.
 
 For more information about the initiative, please see : https://www.ogc.org/projects/initiatives/geotechie
+--->
 
 ## Introduction
 
