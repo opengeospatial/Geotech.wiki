@@ -70,7 +70,7 @@ This wiki is organized this way:
 - [A brief introduction to the SensorThingsAPI data model](Introduction_to_SensorThingsAPI_data_model)
 - [STA Borehole Model](https://github.com/opengeospatial/Geotech/wiki/STA-Borehole-Model)
 
-### GeoSciML
+#### GeoSciML
 - [A brief introduction to GeoSciML](About-GeoSciML)
 - [Extending gsml:GeologicUnit](Extending-gsml-GeologicUnit)
 - [Extending gsml:ShearStructureDisplacement](Extending-gsml-ShearDisplacementStructure)
@@ -79,22 +79,22 @@ This wiki is organized this way:
 - [Adding gsml:GeotechUnit](Adding-gsml-GeotechUnit)
 - [Extending gsml:Joint](Extending-gsml-Joint)
 
-### GroundWaterML2
+#### GroundWaterML2
 - [A brief introduction to GroundWaterML2](About-GWML2)
 - [Extending gwml2:HydroGeoUnit](Extending-gwml2-HydogeoUnit)
 - [Extending gwml2:FluidBody](Extending-gwml2-FluidBody)
 - [Extending gwml2:FluidBodySurface](Extending-gwml2-FluidBodySurface)
 - [Extending gwml2:HydroGeoVoid](Extending-gwml2-HydroGeoVoid)
 
-### EPOS WP15
+#### EPOS WP15
 - [A brief introduction to the EPOS TCS GIM](About-EPOS-TCS-GIM)
 - [Extending eposl:Modelview](Extending-eposl-ModelView)
 
-### LandInfra & InfraGML
+#### LandInfra & InfraGML
 - [A brief introduction to LandInfra and InfraGML](About-LandInfra)
 - [Extending LandInfra:Alignment](Extending-LandInfra-Alignment)
 
-### INSPIRE Theme III: Natural Risk Zone
+#### INSPIRE Theme III: Natural Risk Zone
 - [A brief introduction to INSPIRE NZ](About-INSPIRE-NZ)
 - [Extending NZ:HazardArea](Extending-NZ-HazardArea)
 
@@ -103,7 +103,7 @@ This wiki is organized this way:
 - [About OGC APIs](OGC-APIs)
 - [Data Sources](DataSources)
 
-### Exposing geotech investigation data with OGC SensorThings API
+#### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
 - [Approach for CPT](Approach-for-CPT)
@@ -115,7 +115,7 @@ This wiki is organized this way:
 - [EndPoints](STA-endpoints)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
 
-### Vocabulary and codelist for geotech
+#### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
 
 # Conclusions
