@@ -6,8 +6,8 @@ Discrete spatial objects representing a natural hazard.
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|OGC / INSPIRE Natural Risk Zones|Hazard Area|Discrete spatial objects representing a natural hazard.|
-|IFC 4.4+|HazardArea|Same as OGC INSPIRE Natural Risk Zone|
+|OGC / INSPIRE Theme III: Natural Risk Zones|Hazard Area|Discrete spatial objects representing a natural hazard.|
+|[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|HazardArea|Same as OGC INSPIRE Natural Risk Zone|
 
 # Properties
 
