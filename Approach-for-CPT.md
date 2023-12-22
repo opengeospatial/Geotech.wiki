@@ -93,100 +93,80 @@ _A medium-sized truck-mounted CPT direct-push rig characterizing soils near an e
 
 ![image](https://github.com/opengeospatial/Geotech/assets/17067226/ffea4ac4-a7a6-4d7c-8e7d-4fd4be5f2962)
 
-_A typical CPT output plot showing Sleeve Stress, Tip Stress, Friction Ratio, Pore Pressure and a calculated Soil Behavior Type (SBT). _
+_A typical CPT output plot showing Sleeve Stress, Tip Stress, Friction Ratio, Pore Pressure and a calculated Soil Behavior Type (SBT)._
 _Figure courtesy of Minnesota Department of Transportation_
 
 The applicable US Standard is ASTM D5778-20, Standard Test Method for Electronic Friction Cone and Piezocone Penetration Testing of Soils
 
 
 # Exposing CPT with the FROST Geotech Plugin
-To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single test interval. Relevant data are:
+A typical CPT sounding includes the measurement of several soil properties at numerous closely spaced points as the CPT probe is advanced into the subsurface. To demonstrate how CPT measurements and and related metadata are stored and organized within the FROST server, we offer the following example of a simple CPT sounding where three propertis are measured:
 
 **GENERAL TEST INFORMATION**
 
-1. Test procedure used: ASTM D1586/D1586M-18e1 Standard Test Method for Standard Penetration Test (SPT) and Split-Barrel Sampling of Soils
-2. Location: Test run from 1.5 to 3 ft depth in borehole B-001-0-20
-3. Borehole is is 41 ft deep and its collar is located at lat/lon 39.47466/-81.796858, elevation 249.50928 meters (WGS84)
-4. Hammer used: CME Automatic
-5. Hammer Efficiency: 84%
+1. Test procedure: ASTM D3441-16, Standard Test Method for Mechanical Cone Penetration Testing of Soils
+2. Sounding info: C-10, 15.03 ft sounding depth, top of sounding located at lan/lon 39.475026/-81.795909,  elevation 252.61824 meters (WGS84).
+3. Cone Serial Number: 128.074
+4. Tip area: 15 cm2
+5. Distance between tip and sleeve transducers: 15 cm
+6. Probe Penetration Rate: 1 cm/s
+7. Net Area Ratio Correction: 0.8
 
 **OBSERVATIONS MADE DURING THE TEST**
 
-Drive Set Number|Blow Count|Penetration (ftUS)
----|---|---
-1|9|0.5
-2|8|0.5
-3|9|0.5
+Below is a sampling of the data generated. There are 263 sounding points total
 
-**FINAL REPORTED RESULTS**
-* **N-Value: 17**
-* **N<sub>1-60</sub>: 24**
-
-_Note: This example focuses only on the in-situ test procedure and its results; it does not provide any information regarding the recording of any material samples that may have been recovered as a result of the test. Use of the FROST plug-in for recording material sample information is discussed in [Approach for Atterberg limits](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Atterberg-Limits)_
+Depth (ft)|Tip Resistance (tsf)|Sleeve Friction (tsf)|u2 Pore Pressure (tsf)
+---|---|---|---
+0.153|16.1|0|0.06
+0.211|26.2|0|0.06
+0.292|41.8|0.35|0.07
+..|...|...|...
+3.357|32.2|1.2|-0.1
+**3.41**|**32**|**1.19**|**-0.1**
+3.461|31.9|1.19|-0.09
+3.516|31.6|1.16|-0.09
+...|...|...|...
+14.765|84.1|0.47|0.22
+14.824|84.6|0|0.23
+15.034|78.1|0|0.23
 
 ### Instance Diagram
-Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in are shown in the following object diagram:
+Object instances and the associations required to properly expose the example test data with the FROST Geotech Plug-in are shown in the following object diagram. This shows data for only sounding point at depth of 3.41 ft:
 
-[![SPT Example](https://github.com/opengeospatial/Geotech/assets/11915304/c08a1388-b710-42e4-b039-f18b6e01fe07)](https://umltool.ogc.org/index.php?m=7&o=2BF8B0EC-8F8F-435d-820E-561D6921C4EF)
+[![cpt](https://github.com/opengeospatial/Geotech/assets/17067226/922859b3-607b-4bcf-8464-a5f42b160e40)](https://umltool.ogc.org/index.php?m=7&o=09276BA8-5200-498c-8568-97E76DB25460)
 
 The following summarizes the various entities in the diagram:
 
 ### Sensor
-The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test. In this example, the hammer information and hammer efficiency data would be held in the properties object of the Sensor. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test, The general test data above (except for item 2) are all stored in the properties object of this Sensor instance. One Sensor instance is needed for all CPT tests conducted in one or more soundings provided that the same procedure, test parameters and test equipment is used for all tests.
 
 ### ObservedProperty
-The ObservedProperty object instances identify the properties that are observed by the SPT test. There are 5 ObservedProperty instances (top of diagram, below Sensor):
-* **2 properties observed that constitute the final reported summary results of the test:** 
-
-* 1. n_value (standard penetration resistance)
-* 2. n1_60 (standard penetration resistance corrected for hammer energy and overburden conditions
-
-* **3 properties observed as the test is being run**
-
-* 3. driveSetIndex (a counter for each set of hammer blows to drive the rod 150 cm)
-* 4. blowCount (number of blows during the drive set (increment)
-* 5. penetration (the distance the sampler travels during the drive set.
-
-As with Sensor, the ObservedProperty instances can be reused for multiple tests.
-
-### DataStream
-All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedProperty objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and the borehole.
-
-5 Datastream instances are needed, one for each ObservedProperty instance. 
-
-### BhCollarThing, BhTrajectoryThing and Location
-The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance, which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance.
-
-More detail about properties of BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
-
-### BhSampling and BhFeatureOfInterest
-Sampling in the context of an SPT test or any in-situ test is the act of observing properties in a segment of the hole. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of the test run (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
-
-BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the borehole (below the BhSampling object instance in the diagram).
-
-## Observation
-The remaining entities on the diagram are Observation instances that provide the results for their associated observed properties. Each Observation instance links to the BhFeatureOfInterest (sampling location) and to the Datastream instance associated with the appropriate ObservedProperty.
-
-This SPT test consists of 11 individual observations. Two of them (results for n_value and n1_60) are reported summary results that derive from the driveSet (blowCount and penetration) results that are observed directly during the test. The links shown in the diagram that relate observations to each other provide the means for distinguishing between the driveSet and summary/derived results.
-
-Each driveSet increment is a set of three observation results. These results are useless independently - for example, the blowCount in a driveSet has no meaning without the associated penetration result for that drivesetIndex, and vice versa. To model the driveSet, the driveSetIntex result is linked to its associated blowCount and penetration results, and the blowCount result is linked to its associated penetration result. These three observations, as a set, contribute to the determination of the final n_value result, and to model that association, the driveSetIndex observations are linked to the n-value observation. In this way, one can traverse from the n_value observation to access those blow count and penetration observations that contributed to the n_value result. 
-
-Finally, the n1_60 observation instance is linked to the n_value observation instance to demonstrate that the n1_60 result relies on n_value.
-
-To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations, as seen in the diagram.
-
-The current STA model does not provide for one-way links where an association role can be assigned. Such capability would be useful in modeling evem more complex geotechnical test results.
-
-
-# Instance diagram
-
-In the first diagram, we see a set of three Datastreams and Observations on a single Sounding Point FoI sampled from a BoreholeTrajectory, with the following ObservedProperties:
+The ObservedProperty object instances identify the properties that are observed by the CPT test. These are:
 - tip_resistance
 - sleeve_friction
 - pore_water_pressure_u2
 
-[![cpt](https://github.com/opengeospatial/Geotech/assets/17067226/922859b3-607b-4bcf-8464-a5f42b160e40)](https://umltool.ogc.org/index.php?m=7&o=09276BA8-5200-498c-8568-97E76DB25460)
+As with Sensor, the ObservedProperty instances can be reused for multiple tests.
 
-In the second diagram, we have added an additional sounding point (the next one in the depth series). This entails adding a new BH_Sampling and BH_FoI in addition to the three new Observations. These additions are shown in grey to distinguish them from the objects already displayed in the simpler diagram above.
+### DataStream
+All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedProperty objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and the sounding's trajectory.
+
+3 Datastream instances are needed, one for each ObservedProperty instance. 
+
+### BhCollarThing, BhTrajectoryThing and Location
+The DataStreams all link to the souinding via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the sounding's geometry and contains the sounding length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance, which represents the sounding as a whole. All general metadata about the sounding is contained in the BhCollarThing object instance; it's geometry is represented by an associated point Location object instance.
+
+More detail about properties of BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
+
+### BhSampling and BhFeatureOfInterest
+Sampling in the context of a CPT test or any in-situ test is the act of observing properties a a point or segment of the BhTrajectoryThing. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of this sounding point (atPosition=3.41) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
+
+BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the sounding (to the right of the BhSampling object instance in the diagram).
+
+## Observation
+The remaining entities on the diagram are Observation instances that provide the results for their associated observed properties. Each Observation instance links to the BhFeatureOfInterest (sampling location) and to the Datastream instance associated with the appropriate ObservedProperty. As the results of each observed property are independently measured by sensors on the CPT probe, they are independent and therefore there are no related observations.
+
+To add data from more sounding points, this requires adding a new BH_Sampling and BH_FoI in addition to the three new Observations for each sounding point. In the diagram below, we have added an additional sounding point (the next one in the depth series). These additions are shown in grey to distinguish them from the objects already displayed in the simpler diagram above.
 
 [![CPT 2 Obs](https://github.com/opengeospatial/Geotech/assets/11915304/517cb8ff-755a-4430-970c-696f0f7b06fa)](https://umltool.ogc.org/index.php?m=7&o=FCB89BE3-48F7-42ee-97C9-E185205960B4)
