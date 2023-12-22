@@ -1,32 +1,26 @@
 # What is an RiskZone?
 
-Discrete spatial objects representing a natural hazard.
+Discrete spatial objects representing the spatial extent of a combination of the consequences of an event (hazard) and the associated probability/likelihood of its occurrence.
+
 
 # Realizations
 
 |Data model|Concept name|Definition|
 |-|-|-|
-|OGC / INSPIRE Theme III: Natural Risk Zones|Hazard Area|Discrete spatial objects representing a natural hazard.|
-|[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|GeotechTypicalSection|See|
+|OGC / INSPIRE Theme III: Natural Risk Zones|RiskZone|Discrete spatial objects representing the spatial extent of a combination of the consequences of an event (hazard) and the associated probability/likelihood of its occurrence.
+|
+|[IFC](Conceptual-model#bsi-ifc-tunnel-proposal)|GeotechTypicalSection||
 
 Note : In IFC, Risks are infrastructructure (tunnel, bridge) focused and their expression is limited to the GeotechTypicalSection
 
 # Properties
 
-| PropertyName          | Definition                                                                                                                                                                                                                             |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| HazardType            | A generic classification and a specific classification of the type of hazard.                                                                                                                                                          |
-| LikelihoodOfOccurence | Likelihood is a general concept relating to the chance of an event occuring.                                                                                                                                                           |
-| LevelOfIntensity      | An expression of the magnitude or the intensity of a phenomenon.                                                                                                                                                                       |
-| validityPeriod        | Future finite time frame where the hazard applies                                                                                                                                                                                      |
-| DeterminationMethod   | Different ways to delineate the perimeter of a hazard                                                                                                                                                                                  
 
+|Property Name|Definition|
+|-|-|
+|LevelOrIntensity|The level of risk is an assessment of the combination of the consequences of an event (hazard) and the associated probability/likelihood of the occurrence of the event.
 
-# Existing codelist for HazardType
-
-|Source|Type|Link|Definition|
-|-|-|-|-|
-|INSPIRE|Codelist|https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue|A generic classification of types of natural hazards.|
+|
 
 # FAQ
 
