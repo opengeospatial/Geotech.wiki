@@ -17,9 +17,7 @@ Note : In IFC, Risks are infrastructructure (tunnel, bridge) focused and their e
 
 |Property Name|Definition|
 |-|-|
-|LevelOrIntensity|The level of risk is an assessment of the combination of the consequences of an event (hazard) and the associated probability/likelihood of the occurrence of the event.
-
-|
+|LevelOrIntensity|The level of risk is an assessment of the combination of the consequences of an event (hazard) and the associated probability/likelihood of the occurrence of the event.|
 
 # FAQ
 
