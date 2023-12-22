@@ -105,24 +105,20 @@ Object instances and the associations required to properly expose the example te
 The following summarizes the various entities in the diagram:
 
 ### Sensor
-The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, and equipment used. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
 
 ### ObservedProperty
 The ObservedProperty object instances identify the properties that are observed by the SPT test. There are 5 ObservedProperty instances (top of diagram, below Sensor):
 * **2 properties observed that constitute the final reported summary results of the test:** 
 
-* 1. n-value (standard penetration resistance)
-* 2. n1-60 (standard penetration resistance corrected for hammer energy and overburden conditions
+* 1. n_value (standard penetration resistance)
+* 2. n1_60 (standard penetration resistance corrected for hammer energy and overburden conditions
 
 * **3 properties observed as the test is being run                   **
 
 * 3. driveSetIndex (a counter for each set of hammer blows to drive the rod 150 cm)
 * 5. blowCount (number of blows during the drive set (increment)
 * 6. penetration (the distance the sampler travels during the drive set.
-
-* **2 properties* observed for the plastic limit measurements:**
-* 7. manualPlasticLimitTrialNumber (the Increment/Container Number column in the above table)
-* 8. plWaterContent
 
 As with Sensor, the ObservedProperty instances can be reused for multiple tests.
 
@@ -131,31 +127,25 @@ All of the object instances in the diagram are linked to the Sensor and Observed
 
 5 Datastream instances are needed, one for each ObservedProperty instance. 
 
-_Note: if the plWaterContent ObservedProperty were not used, there would still need to be 8 Datastream instances. Two DataStreams would link to the waterContent ObservedProperty instance. One of these DataStreams would link to the liquid limit water content Observation instances, the other to the plastic limit water content Observation instances._
-
 ### BhCollarThing, BhTrajectoryThing and Location
-The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance , which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance.
+The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance. BhTrajectoryThing is associated with a BhCollarThing instance, which represents the borehole as a whole. All general metadata about the borehole is contained in the BhCollarThing object instance; it's geometry is represented by a point Location object instance.
 
 More detail about properties of BhCollarThing and BhTrajectoryThing can be found in the [Borehole log discussion](https://github.com/opengeospatial/Geotech/wiki/Approach-for-Borehole-logs).
 
 ### BhSampling and BhFeatureOfInterest
-Sampling in the context of an SPT test or any in-situ test is the act of accessing a segment of the hole where the observations are being made. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of the test run (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
+Sampling in the context of an SPT test or any in-situ test is the act of observing properties in a segment of the hole. The single BhSampling object instance (below and to the right of the BhTrajectoryThing in the diagram) holds the depth information of the test run (fromPosition=1.5, toPosition=3) and links to BhTrajectoryThing in order to affix the linear referenced sampling positions to the trajectory geometry. 
 
-BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the borehole (below the BhSampling object instance).
+BhSampling produces a BhFeatureOfInterest object, which represents the sampling location within the borehole (below the BhSampling object instance in the diagram).
 
 ## Observation
 The remaining entities on the diagram are Observation instances that provide the results for their associated observed properties. Each Observation instance links to the BhFeatureOfInterest (sampling location) and to the Datastream instance associated with the appropriate ObservedProperty.
 
-This SPT test consists of 18 individual observations but only three of them (results for liquid limit, plastic limit and plasticity index) are the primary reportable results. The other observations are interim observations, made as part of the test procedure, that result in the determination of the primary results. The links shown in the diagram relating observations to each other provide the means for distinguishing among the various types of observations.
+This SPT test consists of 11 individual observations. Two of them (results for n_value and n1_60) are reported summary results that derive from the driveSet (blowCount and penetration) results that are observed directly during the test. The links shown in the diagram that relate observations to each other provide the means for distinguishing between the driveSet and summary/derived results.
 
-Starting with the Observation instances associated with the Casagrande liquid limit measurements, each test increment is a set of three observation results. These results are useless independently - for example, the blow count in a Casagrande trial has no meaning without the associated water content observation, and vice versa. To model the observation set, the increment result is linked to its associated blow count and water content results, and the blow count result is linked to its associated water content result. These three observations, as a set contribute to the determination of the final liquid limit result, and to  model that association, the increment observations are linked to the liquid limit observation. In this way, one can traverse from the liquid limit observation to access only those blow count and water content observations that contributed to the liquid limit result. 
+Each driveSet increment is a set of three observation results. These results are useless independently - for example, the blowCount in a driveSet has no meaning without the associated penetration result for that drivesetIndex, and vice versa. To model the driveSet, the driveSetIntex result is linked to its associated blowCount and penetration results, and the blowCount result is linked to its associated penetration result. These three observations, as a set, contribute to the determination of the final n_value result, and to model that association, the driveSetIndex observations are linked to the n-value observation. In this way, one can traverse from the n_value observation to access those blow count and penetration observations that contributed to the n_value result. 
 
-A similar link structure is also made for the interim water content observations that contribute to the plastic limit result.
+Finally, the n1_60 observation instance is linked to the n_value observation instances to demonstrate that the n1_60 result relies on n_value.
 
-Finally, the plasticity index observation instance is linked to both the liquid limit and plastic limit observation instances to demonstrate that plasticity index relies on those values for its results.
-
-Note that the liquid limit oand plastic limit observation instances are correctly not linked to show that those results are derived independently from each other.
-
-To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations as seen in the diagram.
+To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations, as seen in the diagram.
 
 The current STA model does not provide for one-way links where an association role can be assigned. Such capability would be useful in modeling evem more complex geotechnical test results.
