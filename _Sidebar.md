@@ -46,6 +46,7 @@
 ### Book C concepts
 - [About Book C](Book-C-organization-and-components)
 - [GeotechSynthesisModel](GeotechSynthesisModel)
+- [Alignment](Alignment)
 - [GeotechTypicalSection](GeotechTypicalSection)
 - [RiskZone](RiskZone)
 
@@ -57,7 +58,6 @@
 - [About the Borehole IE and Sampling Boreholes](Borehole-IE-and-Sampling-Boreholes)
 - [Geometry considerations](GeometryConsiderations)
 - [Features properties vs observations](Features-properties-vs-Observations)
-
 
 ### ISO19148 and ISO19156
 - [A brief introduction to ISO 19148 and ISO 19156](ISO19148-and-ISO19156-intro)
