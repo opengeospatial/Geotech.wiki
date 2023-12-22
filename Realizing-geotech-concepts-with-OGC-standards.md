@@ -9,7 +9,7 @@ Details about the mapping are then provided concept per concept.
 
 | AFTES Book | Geotech concept                     | OGC + EPOS + INSPIRE                                               | With OGC SensorThingsAPI                                           |
 | ---------- | ------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| A          | [Borehole](Borehole)                        | gsml:Borehole                                                      |                                                                    |
+| A          | [Borehole](Borehole)                        | gsml:Borehole                                                      |     Either     BhCollarThing or BhTrajectoryThing                                           |
 | A          | BoreholeCollar                  | gwml2:BoreCollar                                                   | BhCollarThing                                                      |
 | A          | BoreholeTrajectory              |                                                                    | BhTrajectoryThing                                                  |
 | A          | The whole borehole              |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Entirety)         |
