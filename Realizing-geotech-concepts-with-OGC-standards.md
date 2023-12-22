@@ -28,7 +28,7 @@ Details about the mapping are then provided concept per concept.
 | A          | [Sampling](Sampling)                        | [oms:Sampling](oms://Sampling/)                                    | BhSampling                                                         |
 | A          | TrialPit                        |                                                                    |                                                                    |
 | B          | [Geomodel](Geomodel)                        | epos:ModelView                                                     |                                                                    |
-| B          | [Geologic Unit](Geologic Unit)                   | gsml:GeologicUnit (with GeologicUnitType = LithoStratigraphicUnit) | BhFeatureOfInterest                                                |
+| B          | [Geologic Unit](GeologicUnit)                   | gsml:GeologicUnit (with GeologicUnitType = LithoStratigraphicUnit) | BhFeatureOfInterest                                                |
 | B          | [Contact](Contact)                         | gsml:Contact                                                       | BhFeatureOfInterest                                                |
 | B          | [Fold](Fold)                            | gsml:Fold                                                          | BhFeatureOfInterest                                                |
 | B          | [HydrogeoUnit](HydroGeoUnit)                    | gwml2:HydroGeoUnit                                                 | BhFeatureOfInterest                                                |
