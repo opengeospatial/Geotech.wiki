@@ -7,6 +7,7 @@ The specific kinds of data presented on geotechnical borehole logs varies greatl
 The following example shows a portion of a representative geotechnical borehole log produced for a landslide investigation by the US State of Ohio Department of Transportation (ODOT), and illustrates the types of information that may be included in such a log:
 ![alt-ODOT Borehole Log](https://github.com/opengeospatial/Geotech/assets/26747679/5c246338-4a49-4c3a-a65d-01a015f4e9d6)
 _Log courtesy of DataForensics, LLC and Ohio Department of Transportation. Project and location data have been anonymized._
+
 From the log, we can see that the borehole was advanced by a 3.25" diameter hollow stem auger with continuous Standard Penetration Test sampling to a depth of 21 feet, at which point the advancement method was switched to rotary drilling with continuous rock coring (NQ2). Material descriptions and RQD results were made by visual inspection of samples recovered from the hole while it was being advanced, and other information resulted from laboratory testing of the recovered samples. The log contains the following information:
 
 ### Properties and metadata that apply to entire borehole:
