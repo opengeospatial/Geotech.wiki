@@ -12,7 +12,6 @@
 #### Hole in the ground
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
-- [TrenchWall](TrenchWall)
 
 #### For the activity of observation and its results
 - [Observations](Observation)
