@@ -33,7 +33,7 @@ Details about the mapping are then provided concept per concept.
 | B          | [Fold](Fold)                            | gsml:Fold                                                          | BhFeatureOfInterest                                                |
 | B          | [HydrogeoUnit](HydroGeoUnit)                    | gwml2:HydroGeoUnit                                                 | BhFeatureOfInterest                                                |
 | B          | [FluidBody](FluidBody)                       | gwml2:FluidBody                                                    | BhFeatureOfInterest                                                |
-| B          | FluidBodySurface](FluidBodySurface)                | gwml2:FluidBodySurface                                             | BhFeatureOfInterest                                                |
+| B          | [FluidBodySurface](FluidBodySurface)                | gwml2:FluidBodySurface                                             | BhFeatureOfInterest                                                |
 | B          | [Fault](Fault)                           | gsml:ShearDisplacementStructure                                    | BhFeatureOfInterest                                                |
 | B          | [GeotechnicalUnit](GeotechUnit)                | gsml:GeologicUnit (with GeologicUnitType = GeotechUnit)            | BhFeatureOfInterest                                                |
 | B          | [DiscreteDiscontinuity](DiscreteDiscontinuity)         | gsml:Joint                                                         | BhFeatureOfInterest                                                |
