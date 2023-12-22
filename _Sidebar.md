@@ -61,7 +61,7 @@
 
 ### ISO19148 and ISO19156
 - [A brief introduction to ISO 19148 and ISO 19156](ISO19148-and-ISO19156-intro)
-- [Enabling linear referencing based observations](https://github.com/opengeospatial/Geotech/wiki/Bringing-OMS-(ISO-19156)-and-Linear-Referencing-(ISO-19148)-together)
+- [Enabling linear referencing based observations](Bringing-ISO-19156-and-ISO-19148-together)
 - [Conceptual Borehole Model](https://github.com/opengeospatial/Geotech/wiki/Conceptual-Borehole-Model)
 
 ### SensorThingsAPI datamodel
