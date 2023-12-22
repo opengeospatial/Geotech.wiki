@@ -20,8 +20,7 @@
 
 #### For the activity of sampling
 - [MaterialSample](MaterialSample)
-- [Sampling and Sampling Procedure](Sampling-and-SamplingProcedure)
-- [Preparation and PreparationProcedure](Preparation-and-PreparationProcedure)
+- [Sampling and Preparation](Sampling-and-Preparation)
 
 ### Book B concepts
 - [About Book B](Book-B-organization-and-components)
