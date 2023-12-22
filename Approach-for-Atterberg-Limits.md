@@ -59,6 +59,7 @@ To demonstrate how the final results, interim test information and related metad
 1. Test procedure used: ASTM D4318-17, Method A (multipoint method)
 2. Name of sample tested: 1
 3. Sample location: Collected from a depth of 1.5 to 3 ft from borehole B-001-0-20
+4. Borehole is is 41 ft deep and its collar is locatied at lat/lon 39.47466/-81.796858, elevation 249.50928 meters (WGS84)
 4. Device used to collect sample: Geoprobe Interlocking Split-spoon sampler
 5. Length of sample recovered from the hole: 1.08 ft (72% recovery).
 6. Specimen preparation method : Wet Preparation Method described in Sec. 10.1, ASTM Standard D4318-17
@@ -96,10 +97,41 @@ Object instances and the associations required to properly expose the example te
 The following summarizes the various entities in the diagram:
 
 ### Sensor
+The Sensor object serves as the observing procedure in STA. One instance is needed for this example (diggs_geo:AtterbergLimitsTest:Sensor, id=11, top center of diagram), and in this example holds the information about the test procedure used. One Sensor instance is needed for Atterberg limits tests and the test procedure is specified in its sensorType property and fully referenced in its metadata property. As constructed, this Sensor instance can be reused for multiple Atterberg tests.
 
-### ObservedProperty and DataStream
 
-### BhCollarThing and BhTrajectory
+### ObservedProperty
+The ObservedProperty object instances identify the properties that are observed by the Atterberg limits test. There are eight ObservedProperty instances (top of diagram, below Sensor):
+* **3 properties observed that constitute the final reported results of the test:** 
+
+* 1. liquid_limit
+* 2. plastic_limit
+* 3. plasticity_index
+
+* **3 properties* observed for the Casagrande (liquid limit) measurements:**
+
+* 4. manualCasagrandeTrialNumber (the Increment Number column in the above table)
+* 5. blowCount
+* 6. waterContent
+
+* **2 properties* observed for the plastic limit measurements:**
+* 7. manualPlasticLimitTrialNumber (the Increment/Container Njmber column in the above table
+* 8. plWaterContent
+
+_Note: This plWaterContent observed property is not necessary as it duplicates waterContent, but ijs included in this example to better distinguish the water contents determined for liquid limit from those for plastic limit_
+
+As with Sensor, the ObservedProperty instances can be reused for multiple tests.
+
+
+### DataStream
+All of the object instances in the diagram are linked to the Sensor and ObservedProperty instances via Datastream instances (below the ObservedPropoety objects on the diagram), which serve to associate observation results obtained from a feature of interest to its observed property, observing procedure, and then to the borehole.
+
+8 Datastream instances are needed, one for each ObservedProperty instance. 
+
+_Note: if the plWaterContent ObservedProperty were not used, there would still need to be 8 Datastream instances. Two DataStreams would link to the waterContent ObservedProperty instance. One of these DataStreams would link to the liquid limit water content Observation instances, the other to the plastic limit water content Observation instances._
+
+### BhCollarThing and BhTrajectoryThing and Location** 
+The DataStreams all link to the borehole via its BhTrajectoryThing object instance. BhTrajectoryThing (name: B-001-0-20 Trajectory, id = 11, left edge of diagram) represents the borehole's geometry and contains the borehole length and information for linear referencing. The trajectory's geometry is given in the associated Location instance (name: B-001-0-20 TrajectoryLocation, id = 11). BhTrajectoryThing is associated with BhCollarThing, which represents the borehole as a whole
 
 ### BhSampling and BhFeatureOfInterest
 
