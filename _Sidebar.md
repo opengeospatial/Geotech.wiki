@@ -9,10 +9,10 @@
 ### Book A concepts
 - [About Book A](Book-A-organization-and-components)
 
-#### Studied objects (Sampling Features)
+#### Hole in the ground
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
-- [MaterialSample](MaterialSample)
+- [TrenchWall](TrenchWall)
 
 #### For the activity of observation and its results
 - [Observations](Observation)
@@ -20,6 +20,7 @@
 - [Geotech Observable Properties (codelist)](ObservableProperties)
 
 #### For the activity of sampling
+- [MaterialSample](MaterialSample)
 - [Sampling and Sampling Procedure](Sampling-and-SamplingProcedure)
 - [Preparation and PreparationProcedure](Preparation-and-PreparationProcedure)
 
