@@ -15,11 +15,11 @@ Details about the mapping are then provided concept per concept.
 | A          | The whole borehole              |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Entirety)         |
 | A          | A part of the borehole          |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Segment)          |
 | A          | A location in the borehole      |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Point)            |
-| A          | [MaterialSample](MaterialSample)                  | [oms:MaterialSample](oms://MaterialSample/)                        | BhFeatureOfInterest                                                |
-| A          | Specimen                        |                                                                    | BhFeatureOfInterest (with BhFeatureType = Specimen)                |
-| A          | BoreholeCore                    |                                                                    | BhFeatureOfInterest (with BhFeatureType = Core & Entirety)         |
-| A          | A part of the borehole core     |                                                                    | BhFeatureOfInterest (with BhFeatureType = Core & Segment or Point) |
-| A          | A location of the borehole core |                                                                    | BhFeatureOfInterest (with BhFeatureType = Core & Point)            |
+| A          | [MaterialSample](MaterialSample)                  | [oms:MaterialSample](oms://MaterialSample/)                        | BhFeatureOfInterest                                                |[oms:MaterialSample](oms://MaterialSample/) 
+| A          | Specimen                        |     [oms:MaterialSample](oms://MaterialSample/)                                                                | BhFeatureOfInterest (with BhFeatureType = Specimen)                |
+| A          | BoreholeCore                    |    [oms:MaterialSample](oms://MaterialSample/)                                                                 | BhFeatureOfInterest (with BhFeatureType = Core & Entirety)         |
+| A          | A part of the borehole core     |    [oms:MaterialSample](oms://MaterialSample/)                                                                 | BhFeatureOfInterest (with BhFeatureType = Core & Segment or Point) |
+| A          | A location of the borehole core |   [oms:MaterialSample](oms://MaterialSample/)                                                                  | BhFeatureOfInterest (with BhFeatureType = Core & Point)            |
 | A          | EnvironmentalMonitoringFacility | ef:environmentalMonitoringFacility                                 | Sensor                                                             |
 | A          | [Observation](Observation)                     | oms:observation                                                    |                                                                    |
 | A          | Geotech test                    |                                                                    | Sensor                                                             |
