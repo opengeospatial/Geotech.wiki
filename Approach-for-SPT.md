@@ -73,7 +73,7 @@ The applicable US Standard is ASTM D1586/D1586M-18e1 Standard Test Method for St
 
 
 # Exposing SPT with the FROST Geotech Plugin
-To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single interval. Relevant data are:
+To demonstrate how the final results, interim test information and related metadata are stored and organized within the FROST server, we offer the following example SPT test for a single test interval. Relevant data are:
 
 **GENERAL TEST INFORMATION**
 
@@ -105,7 +105,7 @@ Object instances and the associations required to properly expose the example te
 The following summarizes the various entities in the diagram:
 
 ### Sensor
-The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
+The Sensor object serves as the observing procedure in STA. One object instance is needed for this example (top center of diagram), and in this example holds the information about the test procedure, test parameters, equipment used and other metadata about the test. In this example, the hammer information and hammer efficiency data would be held in the properties object of the Sensor. One Sensor instance is needed for all SPT tests conducted in one or more boreholes provided that the same procedure, test parameters and test equipment is used for all tests.
 
 ### ObservedProperty
 The ObservedProperty object instances identify the properties that are observed by the SPT test. There are 5 ObservedProperty instances (top of diagram, below Sensor):
