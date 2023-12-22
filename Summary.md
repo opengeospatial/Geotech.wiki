@@ -1,9 +1,5 @@
 This wiki is organized this way:
 
-
-
-# List and abstract of the pages
-
 ## Introduction
 - [Welcome](home): a brief introduction to the Geotech IE initiative
 - [Summary](Summary): this is where you are now :-)
@@ -98,7 +94,7 @@ This wiki is organized this way:
 - [A brief introduction to INSPIRE NZ](About-INSPIRE-NZ)
 - [Extending NZ:HazardArea](Extending-NZ-HazardArea)
 
-# Implementation guide, resources and examples
+## Implementation guide, resources and examples
 - [About implementation](Implementation)
 - [About OGC APIs](OGC-APIs)
 - [Data Sources](DataSources)
@@ -118,6 +114,6 @@ This wiki is organized this way:
 #### Vocabulary and codelist for geotech
 - [Geotech vocabularies and codelists](Vocabs)
 
-# Conclusions
+## Conclusions
 
 - [Future work](Future-Work)
