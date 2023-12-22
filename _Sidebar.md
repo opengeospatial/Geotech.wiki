@@ -20,9 +20,8 @@
 - [Geotech Observable Properties (codelist)](ObservableProperties)
 
 #### For the activity of sampling
-- [Sampling and Sampling Procedure](Sampling-and-Sampling-Procedure)
-- [SamplingProcedure](SamplingProcedure)
-- [PreparationProcedure](PreparationProcedure)
+- [Sampling and Sampling Procedure](Sampling-and-SamplingProcedure)
+- [Preparation and PreparationProcedure](Preparation-and-PreparationProcedure)
 
 ### Book B concepts
 - [About Book B](Book-B-organization-and-components)
