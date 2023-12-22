@@ -10,6 +10,23 @@ The Conceptual Model proposes:
 
 ## ISO 19148
 
+Linear Referencing Systems enable the specification of positions along linear objects. The approach is
+based upon the Generalized Model for Linear Referencing[12] first standardized within ISO 19133:2005.
+This document extends that which was included in ISO 19133, both in functionality and explanation.
+
+ISO 19109 supports features representing discrete objects with attributes with values which apply to the
+entire feature. ISO 19123 allows the attribute value to vary, depending upon the location within a feature,
+but does not support the assignment of attribute values to a single point or length along a linear feature.
+Linearly located events provide the mechanism for specifying attribution of linear objects when the
+attribute value varies along the length of a linear feature. A Linear Referencing System is used to specify
+where along the linear object each attribute value applies. The same mechanism can be used to specify
+where along a linear object another object is located, such as guardrail or a traffic accident.
+
+It is common practice to segment a linear object with linearly located events, based upon one or more of
+its attributes. The resultant linear segments are attributed with just the attributes used in the
+segmentation process, ensuring that the linear segments are homogeneous in value for these segmenting
+attributes.
+
 ## OGC Observations, Measurements and Samples / ISO 19156 v2
 
 This standard specifies an XML implementation for the OGC and ISO Observations and Measurements (O&M) conceptual model (OGC Observations and Measurements v2.0 also published as ISO/DIS 19156), including a schema for Sampling Features. This encoding is an essential dependency for the OGC Sensor Observation Service (SOS) Interface Standard. More specifically, this standard defines XML schemas for observations, and for features involved in sampling when making observations. These provide document models for the exchange of information describing observation acts and their results, both within and between different scientific and technical communities.
@@ -30,6 +47,11 @@ This standard describes a conceptual and logical model for the exchange of groun
 
 More details here: https://www.ogc.org/standards/gwml2
 
+## OGC LandInfra
+
+The scope of the Land and Infrastructure Conceptual Model is land and civil engineering infrastructure facilities. Anticipated subject areas include facilities, projects, alignment, road, railway, survey, land features, land division, and “wet” infrastructure (storm drainage, wastewater, and water distribution systems). The initial release of this standard is targeted to support all of these except wet infrastructure.
+
+More details here: https://www.ogc.org/standard/infragml/
 
 ## bSI IFC Tunnel proposal
 
