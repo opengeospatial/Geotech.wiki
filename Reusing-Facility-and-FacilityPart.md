@@ -16,6 +16,6 @@ InfraGML:Facility is identified to realize the geotech concept called [Surroundi
 InfraGML:FacilityPart is identified to realize the geotech concept called [GeotechTypicalSection](GeotechTypicalSection)
 
 
-# Geotechnical properties
+# Additionnal properties and constraints
 
 See [SurroundingConstruction](SurroundingConstruction) and [GeotechTypicalSection](GeotechTypicalSection) for properties to be added
