@@ -40,5 +40,5 @@ Details about the mapping are then provided concept per concept.
 | B          | [HazardArea](HazardArea)                      | nz:HazardArea                                                      | BhFeatureOfInterest                                                |
 | C          | Alignment                       | landinfra:Alignment                                                | BhFeatureOfInterest                                                |
 | C          | [GeotechSynthesisModel](GeotechSynthesisModel)           | gtml2:GeotechSynthesisModel                                        | BhFeatureOfInterest                                                |
-| C          | [eotechTypicalSection](GeotechTypicalSection)               | gtml2:GeotechTypicalSection                                        | BhFeatureOfInterest                                                |
+| C          | [GeotechTypicalSection](GeotechTypicalSection)               | gtml2:GeotechTypicalSection                                        | BhFeatureOfInterest                                                |
 | C          | [RiskZone](RiskZone)                        | nz:RiskZone                                                        | BhFeatureOfInterest                                                |
