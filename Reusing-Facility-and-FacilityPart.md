@@ -11,9 +11,11 @@ In InfraGML, a FacilityPart is defined as:
 
 # For which geotech concept do we want to use LandInfra:Alignment?
 
-LandInfra:Alignment is identified to realize the geotech concept called [Alignment](alignment).
+InfraGML:Facility is identified to realize the geotech concept called [SurroundingConstruction](SurroundingConstruction)
+
+InfraGML:FacilityPart is identified to realize the geotech concept called [GeotechTypicalSection](GeotechTypicalSection)
 
 
 # Geotechnical properties
 
-No additionnal geotechnical properties identified.
+See [SurroundingConstruction](SurroundingConstruction) and [GeotechTypicalSection](GeotechTypicalSection) for properties to be added
