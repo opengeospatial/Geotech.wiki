@@ -82,7 +82,7 @@ To demonstrate how the final results, interim test information and related metad
 4. Hammer used: CME Automatic
 5. Hammer Efficiency: 84%
 
-**OSERVATIONS MADE DURING THE TEST**
+**OBSERVATIONS MADE DURING THE TEST**
 
 Drive Set Number|Blow Count|Penetration (ftUS)
 ---|---|---
