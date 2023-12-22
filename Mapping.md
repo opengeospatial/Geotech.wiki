@@ -65,7 +65,33 @@ There is an alternative approach where some of the data that provides informatio
 
 *may also need to mention GEOL?
 
+### Mapping from DIGGS data
+
+Sample XML instances with proposed mapping of elements to the SensorThings API objects are provided [here](https://docs.google.com/spreadsheets/d/1x1lnBp-8UFnumxD-j6IvqgZ_4gD1Nu-DJcVN0vFxz4M/edit#gid=1851137299) for DIGGS Test objects (a type of DIGGS measurement) for CPT, SPT and Atterberg limits test. Although some effort has gone in to mapping a limited portion of DIGGS' ObservationSystems for category-based data to STA (specifically for Lithology observations), considerably more effort is needed. These observations ,as well as mapping to additonal test types such as compaction tests, and triaxial tests will continue to be developed.
+
+As can be seen from the mapping examples, the DIGGS Test object, which handles all in-situ and laboratory based measurements that are not time-domain measurements (those are handled in a similarly structured Monitor object) consist of three main components
+1. Measurement metadata with time of test and roles
+2. Outcome, which further is subdivided into: Location and ResultSet objects. The Location object carries the feature of interest's location  information while the result set holds the observed properties and observation results.
+3. A procedure property that can hold any number of Procedure objects that describe how the test was performed but also contain interim observations that are procedure=-specific.
+
+In general, for the Test object:
+*  Test metadata properties will map to Sensor, unless that information is provided in the procedure object.
+* Location information will map to BhSampling and BhFeatureOfInterest.
+* ResultSet properties map to Observed Property and Datastream (for units of measure)
+* ResultSet datavalues property maps to Observation
+* Procedure object maps to Sensor, except for included interim observations, where those elements will map to ObservedProperty and Observations
+
+As for other DIGGS objects
+* DiGGS linear sampling features such as boreholes and soundings map to properties in BhCollarThing, BhTrajectoryThing and the associated Location object
+* DIGGS SamplingActivity maps to BhSampling and BhSamplingProcedure
+* DIGGS Sample maps to BhFeatureOfInterest
+* DIGGS Specimen objects map to BhFeatureOfInterest
 
 
+**ISSUES**
 
+* OGC'S SensorThings API data model Geotech extension does not (yet) readily handle construction activity information (eg. grouting), or 2 or 3D things and releative referencing for those objects (necessary for some geophysical data)
 
+* In general, DIGGS tends to maintain hierarchichal XML objects that aggregate the OMS and STA data concepts an minimizes associative links except between major object classe. For example, DIGGS Test object holds inforamtion that mapss to almost every STA object. The effort to disaggregate DIGGS data into STA at times can be complex, especially where links must be built to ensure that interim observations maintain the appropriate context with respect to the primary test results.
+
+* DIGGS Test object can transmit Observation results without any procedural information (to support legacy data) and there may not be any real data to instantiate the required Sensor object in STA. This will requre generating a "fake" sensor to be able to transmit some DIGGS data into STA.
