@@ -144,7 +144,7 @@ This SPT test consists of 11 individual observations. Two of them (results for n
 
 Each driveSet increment is a set of three observation results. These results are useless independently - for example, the blowCount in a driveSet has no meaning without the associated penetration result for that drivesetIndex, and vice versa. To model the driveSet, the driveSetIntex result is linked to its associated blowCount and penetration results, and the blowCount result is linked to its associated penetration result. These three observations, as a set, contribute to the determination of the final n_value result, and to model that association, the driveSetIndex observations are linked to the n-value observation. In this way, one can traverse from the n_value observation to access those blow count and penetration observations that contributed to the n_value result. 
 
-Finally, the n1_60 observation instance is linked to the n_value observation instances to demonstrate that the n1_60 result relies on n_value.
+Finally, the n1_60 observation instance is linked to the n_value observation instance to demonstrate that the n1_60 result relies on n_value.
 
 To provide the most flexibility for querying, Datastream object instances associated with the Observations are linked in the same manner as their associated Observations, as seen in the diagram.
 
