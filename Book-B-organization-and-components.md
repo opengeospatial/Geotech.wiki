@@ -20,42 +20,21 @@ The Book B is organized in Geomodel which themselves are composents of different
 
 Including geology, hydrogeology and geotechnics.
 
-GeologicalFeature are common components of Geological Models: 
-They include:
-- GeologicUnit: https://github.com/opengeospatial/Geotech/wiki/GeologicUnit
-- Fault: https://github.com/opengeospatial/Geotech/wiki/Fault
-- Contact: https://github.com/opengeospatial/Geotech/wiki/Contact
-- Fold: https://github.com/opengeospatial/Geotech/wiki/Fold
-
-HydrogeologicalFeatures are common components of Hydrogeological Models:
-They include:
-- HydroGeoUnit: https://github.com/opengeospatial/Geotech/wiki/HydroGeoUnit
-- FluidBody: https://github.com/opengeospatial/Geotech/wiki/FluidBody
-- FluidBodySurface: https://github.com/opengeospatial/Geotech/wiki/FluidBodySurface
-- WaterBody: https://github.com/opengeospatial/Geotech/wiki/WaterBody
-
-GeotechnicalFeatures are common components of Geotechnical Models:  
-They include:
-- GeotechnicalUnit: https://github.com/opengeospatial/Geotech/wiki/GeotechnicalUnit
-- DiscreteDiscontinuity: https://github.com/opengeospatial/Geotech/wiki/DiscreteDiscontinuity
-- Void: https://github.com/opengeospatial/Geotech/wiki/Void
-
-## Secondary models and their components
-
-Including mutual impacts on / from the infrastructure and its environment. 
-
-GeohazardFeatures are common components of Geohazard Models:
-They include:
-- HazardArea: https://github.com/opengeospatial/Geotech/wiki/HazardArea
-
-Surrounding constructions can be any kind of existing construction from the built environment.
-They include:
-- Building,
-- Bridge,
-- Tunnel.
-- Road,
-- Railway.
-
-Environmental impact can be assessed on any natural environment object.
-- Surface water,
-- Land.
+- [Geomodel](Geomodel)
+#### For Geological Modeling
+- [GeologicUnit](GeologicUnit)
+- [Fault](Fault)
+- [Contact](Contact)
+- [Fold](Fold)
+#### For Hydrogeological Modeling
+- [HydrogeoUnit](HydroGeoUnit)
+- [FluidBody](FluidBody)
+- [FluidBodySurface](FluidBodySurface)
+- [WaterBody](WaterBody)
+#### For Geotechnical Modeling
+- [GeotechUnit](GeotechUnit)
+- [DiscreteDiscontinuity](DiscreteDiscontinuity)
+- [Void](Void)
+#### For Hazard Modeling
+- [HazardArea](HazardArea)
+- [SurroundingConstruction](SurroundingConstruction)
