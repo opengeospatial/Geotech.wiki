@@ -9,7 +9,7 @@ In InfraGML, a FacilityPart is defined as:
 > Land and Infrastructure facility, such as a road or bridge. A facility has a life cycle, including planning, design, construction, maintenance, operation, and removal phases The design and construction phases are typically performed as part of a project. There may be multiple such projects during the life cycle of the facility to enable phased construction and incremental improvement.
 
 
-# For which geotech concept do we want to use LandInfra:Alignment?
+# For which geotech concept do we want to use InfraGML:Facility and FacilityPart?
 
 InfraGML:Facility is identified to realize the geotech concept called [SurroundingConstruction](SurroundingConstruction)
 
