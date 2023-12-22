@@ -12,7 +12,7 @@ Details about the mapping are then provided concept per concept.
 | A          | Borehole                        | gsml:Borehole                                                      |                                                                    |
 | A          | BoreholeCollar                  | gwml2:BoreCollar                                                   | BhCollarThing                                                      |
 | A          | BoreholeTrajectory              |                                                                    | BhTrajectoryThing                                                  |
-|            | The whole borehole              |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Entirety)         |
+| A          | The whole borehole              |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Entirety)         |
 | A          | A part of the borehole          |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Segment)          |
 | A          | A location in the borehole      |                                                                    | BhFeatureOfInterest (with BhFeatureType = Hole & Point)            |
 | A          | MaterialSample                  | [oms:MaterialSample](oms://MaterialSample/)                        | BhFeatureOfInterest                                                |
