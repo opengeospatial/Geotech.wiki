@@ -201,10 +201,32 @@ There is differents variants of this kind of geotechnical test, depending mostly
 
 ### Sensor
 
+The PressumeterTest instance has to be declared as a Sensor with a SensorType refering to its nature, eg. https://data.geoscience.fr/ncl/Proc/94
+
 ### ObservedProperty and DataStream
+
+For each PressuremeterTest performed, one DataStream shall be declared per ObservedProperty.
 
 ### BhCollarThing and BhTrajectory
 
+BhCollarThing and BhTrajectory shall be used to respectively describe the Borehole and its trajectory
+
 ### BhSampling and BhFeatureOfInterest
 
+BhSampling enable to declare each depth at which a test has been performed.
+For example, if a test has been performed from the Depth 1m to the Depth 10m every 1m, then there shall be BhSampling for the Depth = 1m, 2m, ..., 9m, 10m.
+
+One BhFeatureOfInterest shall then be declared per Sampling.
+
+As a PressuremeterTest in an in-situ test with ponctual measures (at depth), the BhFeatureTypes that shall be declared are : Hole & Point
+
 ### Observation and result
+
+#### For intepreted or calculated values
+
+In this case, there shall be one Observation and Result per combination of DataStream / FeatureOfInterest.
+For example, if there are 3 DataStreams (the different ObservedProperties) and 10 FeaturesOfInterests (the different depth), then there shall be 30 Observations declared
+
+#### For raw measurements
+
+The Pressuremeter test imply several measurements of the same parameter at the same depth. Each measurement being associated to a 
