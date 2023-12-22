@@ -101,11 +101,10 @@
 # Implementation guide, resources and examples
 - [About implementation](Implementation)
 - [About OGC APIs](OGC-APIs)
-- [Data Sources](DataSources)
-
-### Exposing geotech investigation data with OGC SensorThings API
 - [About FROST](FROST)
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
+
+### Exposing geotech investigation data with OGC SensorThings API
 - [Approach for CPT](Approach-for-CPT)
 - [Approach for SPT](Approach-for-SPT)
 - [Approach for Atterberg limits](Approach-for-Atterberg-Limits)
