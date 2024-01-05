@@ -5,6 +5,7 @@
 - [Participants](Participants)
 
 # Geotech concepts
+- [About the data models](Conceptual-model)
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C)
 
 ### Book A concepts
@@ -51,7 +52,6 @@
 - [RiskZone](RiskZone)
 
 # GeoTech Model 
-- [About the conceptual model](Conceptual-model)
 - [Realization of the geotech concepts with ISO and OGC standards](Realizing-geotech-concepts-with-OGC-standards)
 
 ### General considerations
