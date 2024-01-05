@@ -11,20 +11,18 @@ This wiki is organized this way:
 #### Book A concepts
 - [About Book A](Book-A-organization-and-components)
 
-##### Studied objects (Sampling Features)
+##### Hole in the ground
 - [Borehole](Borehole)
 - [TrialPit](TrialPit)
-- [MaterialSample](MaterialSample)
 
 ##### For the activity of observation and its results
 - [Observations](Observation)
 - [Geotech Procedures (codelist)](ObservingProcedure)
 - [Geotech Observable Properties (codelist)](ObservableProperties)
 
-##### For the activity of sampling
-- [Sampling](Sampling)
-- [SamplingProcedure](SamplingProcedure)
-- [PreparationProcedure](PreparationProcedure)
+##### For the activity of sampling and preparation
+- [MaterialSample](MaterialSample)
+- [Sampling and Preparation](Sampling-and-Preparation)
 
 #### Book B concepts
 - [About Book B](Book-B-organization-and-components)
