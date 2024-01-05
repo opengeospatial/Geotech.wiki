@@ -1,6 +1,6 @@
 # General mapping
 
-This table propose an overview of how the geotech concepts are proposed to be realized with existing ISO and OGC standards (with a blue border) but also IFC (with a red border).
+These figures propose an overview of how the geotech concepts are proposed to be realized with existing ISO and OGC standards (with a blue border) but also IFC (with a red border).
 
 Details about the mapping are then provided concept per concept.
 
