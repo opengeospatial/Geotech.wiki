@@ -53,10 +53,10 @@ Details about the mapping are then provided concept per concept.
 | A          | Serie of observations           |  oms:observationCollection                                                                   | DataStream                                                         |
 | A          | Individual observation          |  oms:observation                                                                   | Observation                                                        |
 | A          | [Sampling](Sampling)                        | [oms:Sampling](oms://Sampling/)                                    | BhSampling                                                         |
-| B          | [Geomodel](Geomodel)                        | epos:ModelView                                                     |                                                                    |
-| B          | [Geologic Unit](GeologicUnit)                   | gsml:GeologicUnit (with GeologicUnitType = LithoStratigraphicUnit) | BhFeatureOfInterest                                                |
-| B          | [Contact](Contact)                         | gsml:Contact                                                       | BhFeatureOfInterest                                                |
-| B          | [Fold](Fold)                            | gsml:Fold                                                          | BhFeatureOfInterest                                                |
+| B          | [Geomodel](Geomodel)                        | [epos:ModelView](Extending-eposl-ModelView)|                                                                    |
+| B          | [Geologic Unit](GeologicUnit)                   | [gsml:GeologicUnit (with GeologicUnitType = LithoStratigraphicUnit)](Extending-gsml-GeologicUnit) | BhFeatureOfInterest                                                |
+| B          | [Contact](Contact)                         | [gsml:Contact](Extending-gsml-Contact)              | BhFeatureOfInterest                                                |
+| B          | [Fold](Fold)                            | [gsml:Fold](Extending-gsml-Fold)     | BhFeatureOfInterest                                                |
 | B          | [HydrogeoUnit](HydroGeoUnit)                    | gwml2:HydroGeoUnit                                                 | BhFeatureOfInterest                                                |
 | B          | [FluidBody](FluidBody)                       | gwml2:FluidBody                                                    | BhFeatureOfInterest                                                |
 | B          | [FluidBodySurface](FluidBodySurface)                | gwml2:FluidBodySurface                                             | BhFeatureOfInterest                                                |
