@@ -3,13 +3,14 @@ This wiki is organized this way:
 ## Introduction
 - [Welcome](home): a brief introduction to the Geotech IE initiative
 - [Summary](Summary): this is where you are now :-)
-- [Participants](Participants): a list of the participants and contributors to this effort
+- [Tips](Tips): to even more enjoy this wiki.
+- [Participants](Participants): a list of the participants and contributors to this effort.
 
 ## Geotech concepts
 - [Introduction to Book A, B and C](Geotechnics-is-simple-as-A,-B,--C): explanations about the A, B, C classification we use to categorize geotech data.
 
 #### Book A concepts
-- [About Book A](Book-A-organization-and-components)
+- [About Book A](Book-A-organization-and-components): an introduction to the Book A and its components
 
 ##### Hole in the ground
 - [Borehole](Borehole)
@@ -25,7 +26,7 @@ This wiki is organized this way:
 - [Sampling and Preparation](Sampling-and-Preparation)
 
 #### Book B concepts
-- [About Book B](Book-B-organization-and-components)
+- [About Book B](Book-B-organization-and-components): an introduction to the Book B and its components
 - [Geomodel](Geomodel)
 ##### For Geological Modeling
 - [GeologicUnit](GeologicUnit)
@@ -42,7 +43,7 @@ This wiki is organized this way:
 - [DiscreteDiscontinuity](DiscreteDiscontinuity)
 
 #### Book C concepts
-- [About Book C](Book-C-organization-and-components)
+- [About Book C](Book-C-organization-and-components): an introduction to the Book C and its components
 
 ## GeoTech Model 
 - [About the conceptual model](Conceptual-model)
