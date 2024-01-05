@@ -34,7 +34,6 @@
 - [HydrogeoUnit](HydroGeoUnit)
 - [FluidBody](FluidBody)
 - [FluidBodySurface](FluidBodySurface)
-- [WaterBody](WaterBody)
 #### For Geotechnical Modeling
 - [GeotechUnit](GeotechUnit)
 - [DiscreteDiscontinuity](DiscreteDiscontinuity)
