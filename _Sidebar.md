@@ -51,7 +51,7 @@
 - [GeotechTypicalSection](GeotechTypicalSection)
 - [RiskZone](RiskZone)
 
-# GeoTech Model 
+# ISO & OGC GeoTech Model 
 - [Realization of the geotech concepts with ISO and OGC standards](Realizing-geotech-concepts-with-OGC-standards)
 
 ### General considerations
