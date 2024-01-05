@@ -17,4 +17,4 @@ From the [OGC website](https://www.ogc.org/standard/infragml/):
 
 # Which existing concepts do we propose to reuse and extend for geotechnics?
 - [InfraGML:Alignment](Reusing-LandInfra-Alignment)
-- [InfraGML:Facility and FacilityPart](Reusing-Facility-and-FacilityPart)
+- [InfraGML:Facility and FacilityPart](Extending-Facility-and-FacilityPart)
