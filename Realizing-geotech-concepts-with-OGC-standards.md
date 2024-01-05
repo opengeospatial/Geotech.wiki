@@ -63,10 +63,10 @@ Details about the mapping are then provided concept per concept.
 | B          | [Fault](Fault)                           | [gsml:ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)                                    | BhFeatureOfInterest                                                |
 | B          | [GeotechnicalUnit](GeotechUnit)                | [gsml:GeologicUnit (with GeologicUnitType = GeotechUnit)](Adding-gsml-GeotechUnit)           | BhFeatureOfInterest                                                |
 | B          | [DiscreteDiscontinuity](DiscreteDiscontinuity)         | [gsml:Joint](Extending-gsml-Joint)     | BhFeatureOfInterest                                                |
-| B          | [Void](Void)                            | [gwml2:HydroGeoVoid]((Extending-gwml2-HydroGeoVoid)     | BhFeatureOfInterest                                                |
+| B          | [Void](Void)                            | [gwml2:HydroGeoVoid](Extending-gwml2-HydroGeoVoid)     | BhFeatureOfInterest                                                |
 | B          | [HazardArea](HazardArea)                      | [nz:HazardArea](Extending-NZ-HazardArea)                                                      | BhFeatureOfInterest                                                |
-| C          | [Alignment](Alignment)                       | landinfra:Alignment                                                | BhFeatureOfInterest                                                |
-| C          | [GeotechSynthesisModel](GeotechSynthesisModel)           | gtml2:GeotechSynthesisModel                                        | BhFeatureOfInterest                                                |
-| C          | [GeotechTypicalSection](GeotechTypicalSection)               | gtml2:GeotechTypicalSection                                        | BhFeatureOfInterest                                                |
-| C          | [RiskZone](RiskZone)                        | nz:RiskZone                                                        | BhFeatureOfInterest                                                |
+| C          | [Alignment](Alignment)                       | [landinfra:Alignment](Reusing-LandInfra-Alignment)           | BhFeatureOfInterest                                                |
+| C          | [GeotechSynthesisModel](GeotechSynthesisModel)           | [epos:ModelView](Extending-eposl-ModelView)                                        | BhFeatureOfInterest                                                |
+| C          | [GeotechTypicalSection](GeotechTypicalSection)               | [landinfra:FacilityPart](Reusing-Facility-and-FacilityPart)                                        | BhFeatureOfInterest                                                |
+| C          | [RiskZone](RiskZone)                        | [nz:RiskZone](Extending-NZ-RiskZone)                                                        | BhFeatureOfInterest                                                |
 
