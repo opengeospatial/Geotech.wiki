@@ -65,7 +65,7 @@ Details about the mapping are then provided concept per concept.
 | B          | [DiscreteDiscontinuity](DiscreteDiscontinuity)         | gsml:Joint                                                         | BhFeatureOfInterest                                                |
 | B          | [Void](Void)                            | gwml2:HydroGeoVoid                                                 | BhFeatureOfInterest                                                |
 | B          | [HazardArea](HazardArea)                      | nz:HazardArea                                                      | BhFeatureOfInterest                                                |
-| C          | Alignment                       | landinfra:Alignment                                                | BhFeatureOfInterest                                                |
+| C          | [Alignment](Alignment)                       | landinfra:Alignment                                                | BhFeatureOfInterest                                                |
 | C          | [GeotechSynthesisModel](GeotechSynthesisModel)           | gtml2:GeotechSynthesisModel                                        | BhFeatureOfInterest                                                |
 | C          | [GeotechTypicalSection](GeotechTypicalSection)               | gtml2:GeotechTypicalSection                                        | BhFeatureOfInterest                                                |
 | C          | [RiskZone](RiskZone)                        | nz:RiskZone                                                        | BhFeatureOfInterest                                                |
