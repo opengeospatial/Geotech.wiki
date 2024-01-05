@@ -18,8 +18,7 @@ And all other relevant facilities and construction the construction would like t
 
 | PropertyName          | Definition                                                                                                                                                                                                                             |
 | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| assessmentOfVulnerability            | Assessment of the vulnerability of the exposed element.
-                                                                                                                                                          |                                                                                                                                                                              
+| assessmentOfVulnerability            | Assessment of the vulnerability of the exposed element. |                                                                                                                                                                              
 
 
 # Existing codelist for HazardType
