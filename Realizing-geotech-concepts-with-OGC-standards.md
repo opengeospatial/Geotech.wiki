@@ -62,7 +62,7 @@ Details about the mapping are then provided concept per concept.
 | B          | [FluidBodySurface](FluidBodySurface)                | [gwml2:FluidBodySurface](Extending-gwml2-FluidBodySurface)                               | BhFeatureOfInterest                                                |
 | B          | [Fault](Fault)                           | [gsml:ShearDisplacementStructure](Extending-gsml-ShearDisplacementStructure)                                    | BhFeatureOfInterest                                                |
 | B          | [GeotechnicalUnit](GeotechUnit)                | [gsml:GeologicUnit (with GeologicUnitType = GeotechUnit)](Adding-gsml-GeotechUnit)           | BhFeatureOfInterest                                                |
-| B          | [DiscreteDiscontinuity](DiscreteDiscontinuity)         | gsml:Joint                                                         | BhFeatureOfInterest                                                |
+| B          | [DiscreteDiscontinuity](DiscreteDiscontinuity)         | [gsml:Joint](Extending-gsml-Joint)     | BhFeatureOfInterest                                                |
 | B          | [Void](Void)                            | gwml2:HydroGeoVoid                                                 | BhFeatureOfInterest                                                |
 | B          | [HazardArea](HazardArea)                      | nz:HazardArea                                                      | BhFeatureOfInterest                                                |
 | C          | [Alignment](Alignment)                       | landinfra:Alignment                                                | BhFeatureOfInterest                                                |
