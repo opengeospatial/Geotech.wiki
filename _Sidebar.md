@@ -105,11 +105,11 @@
 - [FROST plugin for Geotech](FROST-Plugin-for-Geotech)
 
 ### Exposing geotech investigation data with OGC SensorThings API
+- [Approach for Borehole logs](Approach-for-Borehole-logs)
 - [Approach for CPT](Approach-for-CPT)
 - [Approach for SPT](Approach-for-SPT)
-- [Approach for Atterberg limits](Approach-for-Atterberg-Limits)
 - [Approach for Pressuremeter](Approach-for-Pressuremeter)
-- [Approach for Borehole logs](Approach-for-Borehole-logs)
+- [Approach for Atterberg limits](Approach-for-Atterberg-Limits)
 - [Mappings from AGS and DIGGS](Mapping)
 - [EndPoints](STA-endpoints)
 - [Relevant queries to FROST for Geotech](Play-with-the-FROST-Geotech-plugin)
