@@ -1,7 +1,7 @@
 # Introduction
 - [Welcome](home)
 - [Summary - Wiki overview](Summary)
-- [Tips to even more enjoy this wiki](Tips)
+- [Tips](Tips)
 - [Participants](Participants)
 
 # Geotech concepts
