@@ -34,13 +34,6 @@ On the OGC side, this project is identified as the main contributor to leverage 
 ![geotech ie](https://github.com/opengeospatial/Geotech/assets/17067226/e0b84d58-49c4-4d7f-b12b-af36f1a36110)
 
 
-# Geotech IE deliverables
-
-- Conceptual model (Work in Progress): https://github.com/opengeospatial/Geotech/wiki/1-Conceptual-model
-- Guidance for the use of OGC APIs (Work in Progress): https://github.com/opengeospatial/Geotech/wiki/OGC-APIs
-- Guidance for the display of geotech information in software (TBD)
-
-
 # Tour operator
 
 Want to have an overview of all the things you can find in this wiki?
