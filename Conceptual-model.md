@@ -68,9 +68,8 @@ In 1991, the AGS set up a method for transferring data between industry organisa
 
 More details here: https://www.ags.org.uk/data-format/ags4-data-format/ags-4-1/
 
-## DIGGS 2.5.a
+## DIGGS 2.6
 
-DIGGS is an XML-based standard for the transfer of geotechnical data. This current version is limited to ground exploration data derived from boreholes, soundings, trenches and outcrops, including in-situ testing and monitoring, and laboratory test data. It is built from the AGS data dictionary, extending it for US practice, and leverages GML ad WITSML XML standards for describing spatial and geometric and unit of measurement symbology, respectively.
+DIGGS is an XML-based standard for the transfer of geotechnical data. While primarily devoted to ground exploration data derived from boreholes, soundings, trenches and outcrops, including in-situ testing and monitoring, and laboratory test data, recent extensions have been proposed to support processed geophysical data and grouting activities. It is built from the AGS data dictionary, extending it for US practice, and leverages GML ad WITSML XML standards for describing spatial and geometric and unit of measurement symbology, respectively.
 
-More details here: https://www.geoinstitute.org/special-projects/diggs/schema-tools
-
+More details here: https://diggsml.org
